@@ -1,0 +1,4 @@
+signal level = 0
+derive alarm = 3 < level
+event act(n)
+on act(n) { level = level + n print(alarm) }

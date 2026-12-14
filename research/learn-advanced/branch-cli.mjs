@@ -1,0 +1,4 @@
+// Separate process, read only trusted local files. No arbitrary code execution.
+import {readFileSync,writeFileSync} from 'node:fs';import {restoreCheckpoint,encodeCheckpoint} from '../checkpoint/checkpoint.mjs';import * as f from './flow.mjs';import * as j from './journal.mjs';
+const [kind,parentPath,pin,suffixPath,dest]=process.argv.slice(2);const parent=readFileSync(parentPath),suffix=JSON.parse(readFileSync(suffixPath,'utf8'));
+let data;if(kind==='flow'){const {session}=restoreCheckpoint(parent,pin);data=encodeCheckpoint(f.finish(session.forkAtBarrier(f.plan(suffix,session.position().frontier))));}else if(kind==='ts'){const p=j.restoreJournal(parent,pin),child=j.forkJournal(p,suffix);data=j.encodeJournal(child.scenario,child.policy);}else throw Error('kind');writeFileSync(dest,data,{flag:'wx'});

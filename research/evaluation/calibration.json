@@ -1,0 +1,378 @@
+{
+  "scope": "developer-curated-calibration-not-AI-study",
+  "references": [
+    {
+      "task": "reactive-diamond",
+      "format": "flow",
+      "passed": 8,
+      "total": 8
+    },
+    {
+      "task": "reactive-diamond",
+      "format": "ir",
+      "passed": 8,
+      "total": 8
+    },
+    {
+      "task": "event-order",
+      "format": "flow",
+      "passed": 8,
+      "total": 8
+    },
+    {
+      "task": "event-order",
+      "format": "ir",
+      "passed": 8,
+      "total": 8
+    },
+    {
+      "task": "temporal-boundaries",
+      "format": "flow",
+      "passed": 8,
+      "total": 8
+    },
+    {
+      "task": "temporal-boundaries",
+      "format": "ir",
+      "passed": 8,
+      "total": 8
+    },
+    {
+      "task": "transaction-rollback",
+      "format": "flow",
+      "passed": 8,
+      "total": 8
+    },
+    {
+      "task": "transaction-rollback",
+      "format": "ir",
+      "passed": 8,
+      "total": 8
+    },
+    {
+      "task": "alternative-effects",
+      "format": "flow",
+      "passed": 8,
+      "total": 8
+    },
+    {
+      "task": "alternative-effects",
+      "format": "ir",
+      "passed": 8,
+      "total": 8
+    }
+  ],
+  "mutations": [
+    {
+      "id": "wrong-operator",
+      "task": "reactive-diamond",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 1,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 2,
+      "passed": 1,
+      "total": 8
+    },
+    {
+      "id": "wrong-initial",
+      "task": "reactive-diamond",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 0,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 0,
+      "passed": 0,
+      "total": 8
+    },
+    {
+      "id": "wrong-derived",
+      "task": "reactive-diamond",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 0,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 0,
+      "passed": 0,
+      "total": 8
+    },
+    {
+      "id": "ignore-input",
+      "task": "reactive-diamond",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 2,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 2,
+      "passed": 2,
+      "total": 8
+    },
+    {
+      "id": "final-correct-output-wrong",
+      "task": "reactive-diamond",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 1,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 2,
+      "passed": 1,
+      "total": 8
+    },
+    {
+      "id": "extra-output",
+      "task": "reactive-diamond",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 1,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 2,
+      "passed": 1,
+      "total": 8
+    },
+    {
+      "id": "extra-future-work",
+      "task": "reactive-diamond",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 1,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": null,
+      "passed": 1,
+      "total": 8
+    },
+    {
+      "id": "handler-order",
+      "task": "event-order",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 1,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 2,
+      "passed": 1,
+      "total": 8
+    },
+    {
+      "id": "missing-event",
+      "task": "event-order",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 1,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 3,
+      "passed": 1,
+      "total": 8
+    },
+    {
+      "id": "duplicate-event",
+      "task": "event-order",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 1,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 4,
+      "passed": 1,
+      "total": 8
+    },
+    {
+      "id": "stale-capture",
+      "task": "event-order",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 1,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 3,
+      "passed": 1,
+      "total": 8
+    },
+    {
+      "id": "wrong-read",
+      "task": "event-order",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 1,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 3,
+      "passed": 1,
+      "total": 8
+    },
+    {
+      "id": "timer-early",
+      "task": "temporal-boundaries",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 0,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 3,
+      "passed": 0,
+      "total": 8
+    },
+    {
+      "id": "timer-late",
+      "task": "temporal-boundaries",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 0,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 3,
+      "passed": 0,
+      "total": 8
+    },
+    {
+      "id": "duration-zero",
+      "task": "temporal-boundaries",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 0,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 2,
+      "passed": 0,
+      "total": 8
+    },
+    {
+      "id": "repeated-timer",
+      "task": "temporal-boundaries",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 0,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 3,
+      "passed": 0,
+      "total": 8
+    },
+    {
+      "id": "wrong-final-same-path",
+      "task": "temporal-boundaries",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 0,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 2,
+      "passed": 0,
+      "total": 8
+    },
+    {
+      "id": "avoid-required-fault",
+      "task": "transaction-rollback",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 1,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 0,
+      "passed": 0,
+      "total": 8
+    },
+    {
+      "id": "wrong-fault-code",
+      "task": "transaction-rollback",
+      "status": "RUNTIME_ERROR",
+      "detected": true,
+      "witness": 1,
+      "witnessStatus": "RUNTIME_ERROR",
+      "firstDifferentRecord": 2,
+      "passed": 0,
+      "total": 8
+    },
+    {
+      "id": "split-atomicity",
+      "task": "transaction-rollback",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 0,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 3,
+      "passed": 2,
+      "total": 8
+    },
+    {
+      "id": "no-rollback-witness-output",
+      "task": "transaction-rollback",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 0,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 2,
+      "passed": 2,
+      "total": 8
+    },
+    {
+      "id": "wrong-payload",
+      "task": "alternative-effects",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 0,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 2,
+      "passed": 0,
+      "total": 8
+    },
+    {
+      "id": "wrong-response",
+      "task": "alternative-effects",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 0,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 3,
+      "passed": 1,
+      "total": 8
+    },
+    {
+      "id": "ignore-failure",
+      "task": "alternative-effects",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 2,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 3,
+      "passed": 5,
+      "total": 8
+    },
+    {
+      "id": "wrong-effect-timing",
+      "task": "alternative-effects",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 0,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 2,
+      "passed": 0,
+      "total": 8
+    },
+    {
+      "id": "duplicate-request",
+      "task": "alternative-effects",
+      "status": "FAIL",
+      "detected": true,
+      "witness": 0,
+      "witnessStatus": "FAIL",
+      "firstDifferentRecord": 2,
+      "passed": 0,
+      "total": 8
+    }
+  ],
+  "detected": 26,
+  "total": 26,
+  "equivalentControls": [
+    {
+      "task": "reactive-diamond",
+      "status": "PASS"
+    },
+    {
+      "task": "event-order",
+      "status": "PASS"
+    },
+    {
+      "task": "temporal-boundaries",
+      "status": "PASS"
+    },
+    {
+      "task": "transaction-rollback",
+      "status": "PASS"
+    },
+    {
+      "task": "alternative-effects",
+      "status": "PASS"
+    }
+  ],
+  "score": 1
+}

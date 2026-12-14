@@ -1,0 +1,15 @@
+{
+  "version": "flow-worlds-1-preview",
+  "source": "signal level = 10\nsignal rate = 1\nderive reserve = level * 3\nevent setRate(n)\non setRate(n) { rate = n }\nevery 1 ms { level = level - rate print(level) }",
+  "prefix": [{"until": 2, "inputs": []}],
+  "worlds": [
+    {"name": "baseline", "suffix": [{"until": 5, "inputs": []}]},
+    {"name": "faster", "suffix": [{"until": 5, "inputs": [{"kind":"inject","name":"setRate","args":[3],"at":3}]}]},
+    {"name": "overload", "suffix": [{"until": 5, "inputs": [{"kind":"inject","name":"setRate","args":[5],"at":3}]}]}
+  ],
+  "checks": [
+    {"id":"baseline_safe","world":"baseline","scope":"commits","field":"memory","name":"level","op":"gte","value":0},
+    {"id":"faster_safe","world":"faster","scope":"commits","field":"memory","name":"level","op":"gte","value":0},
+    {"id":"overload_safe","world":"overload","scope":"commits","field":"memory","name":"level","op":"gte","value":0}
+  ]
+}

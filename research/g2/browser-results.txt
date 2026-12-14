@@ -1,0 +1,5 @@
+Digital circuit: PASS (step/run/pause, read-only cursor, export/import, replay continuation)
+Virtual companion: PASS (step/run/pause, read-only cursor, export/import, replay continuation)
+Density & rollback: PASS (step/run/pause, read-only cursor, export/import, replay continuation)
+Effect calibration: PASS (step/run/pause, read-only cursor, export/import, replay continuation)
+Chromium 144.0.7559.96; page errors: 0

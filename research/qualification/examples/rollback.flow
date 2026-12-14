@@ -1,0 +1,4 @@
+signal stock = 10
+derive twice = stock * 2
+event adjust(n)
+on adjust(n) { stock = stock + n print(twice) stock = stock / 0 }

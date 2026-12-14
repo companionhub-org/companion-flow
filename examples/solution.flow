@@ -1,0 +1,17 @@
+// Virtual solution mixing: observations occur only after a successful event.
+signal volume = 10
+signal solute = 20
+derive concentration = solute / volume
+event sample(v, s)
+event observed()
+on sample(v, s) {
+    volume = v
+    solute = s
+    emit observed()
+    print(concentration)
+}
+on observed() { print("sample committed") }
+after 5 ms { emit sample(5, 30) }
+after 5 ms { print("same-time timer") }
+after 10 ms { emit sample(0, 99) }
+after 15 ms { print("future work") }

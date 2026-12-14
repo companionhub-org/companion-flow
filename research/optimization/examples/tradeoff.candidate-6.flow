@@ -1,0 +1,7 @@
+signal x = 0
+signal y = 0
+signal z = 0
+derive goal = x
+derive cost = (y * y)
+event set(v)
+on set(v) { x = v; y = (v + v); z = v; }

@@ -1,0 +1,35 @@
+{
+  "requirement": "triple",
+  "target": {
+    "kind": "expression",
+    "path": [
+      "handlers",
+      0,
+      "body",
+      1,
+      "value"
+    ],
+    "expected": {
+      "op": "*",
+      "left": {
+        "ref": "v"
+      },
+      "right": {
+        "lit": 4
+      }
+    }
+  },
+  "grammar": {
+    "kind": "expression",
+    "references": [
+      "v"
+    ],
+    "literals": [],
+    "operators": [
+      "+"
+    ],
+    "maxNodes": 5
+  },
+  "maxCandidates": 8,
+  "preserve": []
+}

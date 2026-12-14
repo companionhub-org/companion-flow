@@ -1,0 +1,34 @@
+{
+  "requirement": "nonnegative",
+  "target": {
+    "kind": "expression",
+    "path": [
+      "handlers",
+      0,
+      "body",
+      1,
+      "body",
+      0,
+      "value"
+    ],
+    "expected": {
+      "op": "-",
+      "left": {
+        "lit": 0
+      },
+      "right": {
+        "ref": "amount"
+      }
+    }
+  },
+  "alternatives": [
+    {
+      "id": "positive",
+      "replacement": {
+        "ref": "amount"
+      }
+    }
+  ],
+  "maxCandidates": 1,
+  "preserve": []
+}

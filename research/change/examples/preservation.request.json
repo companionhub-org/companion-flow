@@ -1,0 +1,37 @@
+{
+  "requirement": "safe",
+  "target": {
+    "kind": "expression",
+    "path": [
+      "handlers",
+      0,
+      "body",
+      0,
+      "value"
+    ],
+    "expected": {
+      "op": "*",
+      "left": {
+        "ref": "n"
+      },
+      "right": {
+        "lit": 2
+      }
+    }
+  },
+  "alternatives": [
+    {
+      "id": "change_charge",
+      "replacement": {
+        "ref": "n"
+      }
+    }
+  ],
+  "maxCandidates": 1,
+  "preserve": [
+    {
+      "scope": "all",
+      "channel": "outputValues"
+    }
+  ]
+}

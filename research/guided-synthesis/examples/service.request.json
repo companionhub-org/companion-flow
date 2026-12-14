@@ -1,0 +1,30 @@
+{
+  "requirement": "timely",
+  "target": {
+    "kind": "duration",
+    "path": [
+      "handlers",
+      0,
+      "body",
+      1,
+      "after"
+    ],
+    "expected": 4
+  },
+  "maxCandidates": 8,
+  "preserve": [
+    {
+      "scope": "all",
+      "channel": "final"
+    },
+    {
+      "scope": "all",
+      "channel": "outputValues"
+    }
+  ],
+  "grammar": {
+    "kind": "duration",
+    "min": 1,
+    "max": 6
+  }
+}

@@ -1,0 +1,9 @@
+signal x = 10
+signal factor = 1
+signal ignored = 0
+event arm(n)
+event spend(n)
+event noise()
+on arm(n) { factor = n }
+on noise() { ignored = ignored + 1 }
+on spend(n) { x = x - n }

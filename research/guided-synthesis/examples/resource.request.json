@@ -1,0 +1,48 @@
+{
+  "requirement": "nonnegative",
+  "target": {
+    "kind": "expression",
+    "path": [
+      "handlers",
+      2,
+      "body",
+      0,
+      "value"
+    ],
+    "expected": {
+      "op": "-",
+      "left": {
+        "ref": "x"
+      },
+      "right": {
+        "op": "*",
+        "left": {
+          "ref": "factor"
+        },
+        "right": {
+          "ref": "n"
+        }
+      }
+    }
+  },
+  "maxCandidates": 8,
+  "preserve": [
+    {
+      "scope": "all",
+      "channel": "outputs"
+    }
+  ],
+  "grammar": {
+    "kind": "expression",
+    "references": [
+      "x",
+      "n",
+      "factor"
+    ],
+    "literals": [],
+    "operators": [
+      "-"
+    ],
+    "maxNodes": 3
+  }
+}

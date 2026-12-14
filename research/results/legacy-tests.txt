@@ -1,0 +1,624 @@
+
+> companion-flow@0.1.0-alpha.3 test
+> npm run build && node --test "tests/*.test.mjs" audit/conformance.test.mjs
+
+
+> companion-flow@0.1.0-alpha.3 build
+> tsc -p tsconfig.json
+
+TAP version 13
+# Subtest: A01: generated rollback with pending work, derived reads and fault replay (40 cases)
+ok 1 - A01: generated rollback with pending work, derived reads and fault replay (40 cases)
+  ---
+  duration_ms: 196.87765
+  type: 'test'
+  ...
+# Subtest: A02: rescheduling overflow rolls back a repeating timer firing
+ok 2 - A02: rescheduling overflow rolls back a repeating timer firing
+  ---
+  duration_ms: 2.613267
+  type: 'test'
+  ...
+# Subtest: A03: queue overflow rolls back newly scheduled work but preserves old work
+ok 3 - A03: queue overflow rolls back newly scheduled work but preserves old work
+  ---
+  duration_ms: 1.017493
+  type: 'test'
+  ...
+# Subtest: A04: zero-delay timer is ordered after current-tag work
+ok 4 - A04: zero-delay timer is ordered after current-tag work
+  ---
+  duration_ms: 1.379889
+  type: 'test'
+  ...
+# Subtest: A05: terminal diagnostic honors configured encoded record size (C20)
+ok 5 - A05: terminal diagnostic honors configured encoded record size (C20)
+  ---
+  duration_ms: 0.47145
+  type: 'test'
+  ...
+# Subtest: A06: idle driver actions cannot grow history without a budget
+ok 6 - A06: idle driver actions cannot grow history without a budget
+  ---
+  duration_ms: 0.333843
+  type: 'test'
+  ...
+# Subtest: A07: sparse host payload is rejected without changing state or trace
+ok 7 - A07: sparse host payload is rejected without changing state or trace
+  ---
+  duration_ms: 0.93589
+  type: 'test'
+  ...
+# Subtest: A08: replay rejects malformed sparse arrays instead of conflating them with empty arrays
+ok 8 - A08: replay rejects malformed sparse arrays instead of conflating them with empty arrays
+  ---
+  duration_ms: 0.830642
+  type: 'test'
+  ...
+# Subtest: A09: unknown signal target is detected before a ready instance is exposed
+ok 9 - A09: unknown signal target is detected before a ready instance is exposed
+  ---
+  duration_ms: 0.65705
+  type: 'test'
+  ...
+# Subtest: A10: independent runtime inputs and returned trace have value isolation
+ok 10 - A10: independent runtime inputs and returned trace have value isolation
+  ---
+  duration_ms: 0.968689
+  type: 'test'
+  ...
+# Subtest: BUG-004: near-limit exact duration literals, invalid nonzero tails and bounds
+ok 11 - BUG-004: near-limit exact duration literals, invalid nonzero tails and bounds
+  ---
+  duration_ms: 31.041125
+  type: 'test'
+  ...
+# Subtest: BUG-005: rejected injection preserves committed output and trace
+ok 12 - BUG-005: rejected injection preserves committed output and trace
+  ---
+  duration_ms: 166.949296
+  type: 'test'
+  ...
+# Subtest: BUG-005: rejected response after a committed timer preserves prefix
+ok 13 - BUG-005: rejected response after a committed timer preserves prefix
+  ---
+  duration_ms: 220.786207
+  type: 'test'
+  ...
+# Subtest: BUG-005: rejected horizon after progress and without optional flags
+ok 14 - BUG-005: rejected horizon after progress and without optional flags
+  ---
+  duration_ms: 308.773373
+  type: 'test'
+  ...
+# Subtest: BUG-005: terminal fault publishes committed prefix only
+ok 15 - BUG-005: terminal fault publishes committed prefix only
+  ---
+  duration_ms: 152.082781
+  type: 'test'
+  ...
+# Subtest: RV-01: state projection is not a complete checkpoint
+ok 16 - RV-01: state projection is not a complete checkpoint
+  ---
+  duration_ms: 24.756003
+  type: 'test'
+  ...
+# Subtest: RV-03: horizon splitting is not generally behavior preserving
+ok 17 - RV-03: horizon splitting is not generally behavior preserving
+  ---
+  duration_ms: 1.419368
+  type: 'test'
+  ...
+# Subtest: CF-BUG-001: exact audit reproducer and persisted replay
+ok 18 - CF-BUG-001: exact audit reproducer and persisted replay
+  ---
+  duration_ms: 687.76637
+  type: 'test'
+  ...
+# Subtest: CF-BUG-002: exact decimal time conversion
+ok 19 - CF-BUG-002: exact decimal time conversion
+  ---
+  duration_ms: 23.501102
+  type: 'test'
+  ...
+# Subtest: CF-BUG-002: rejects fractional, out-of-range and unknown durations
+ok 20 - CF-BUG-002: rejects fractional, out-of-range and unknown durations
+  ---
+  duration_ms: 3.766734
+  type: 'test'
+  ...
+# Subtest: CF-BUG-003: only literal syntax allowed in signal initializer
+ok 21 - CF-BUG-003: only literal syntax allowed in signal initializer
+  ---
+  duration_ms: 0.566093
+  type: 'test'
+  ...
+# Subtest: trace envelope: exact depth boundary for records and faulted bootstrap
+ok 22 - trace envelope: exact depth boundary for records and faulted bootstrap
+  ---
+  duration_ms: 465.00264
+  type: 'test'
+  ...
+# Subtest: trace envelope: reject deeper structures and explicit node/char overruns
+ok 23 - trace envelope: reject deeper structures and explicit node/char overruns
+  ---
+  duration_ms: 4.187298
+  type: 'test'
+  ...
+# Subtest: trace envelope: record, history, state, action and output limits round-trip
+ok 24 - trace envelope: record, history, state, action and output limits round-trip
+  ---
+  duration_ms: 101.891832
+  type: 'test'
+  ...
+# Subtest: trace envelope: large aggregate history with custom maximum size limits
+ok 25 - trace envelope: large aggregate history with custom maximum size limits
+  ---
+  duration_ms: 119.699197
+  type: 'test'
+  ...
+# Subtest: trace envelope: replay rejects tampered deepest record and version
+ok 26 - trace envelope: replay rejects tampered deepest record and version
+  ---
+  duration_ms: 328.052755
+  type: 'test'
+  ...
+# Subtest: exact time: generated millisecond results with seconds and minutes
+ok 27 - exact time: generated millisecond results with seconds and minutes
+  ---
+  duration_ms: 2.259584
+  type: 'test'
+  ...
+# Subtest: trace envelope: history at maximum configured capacity with terminal diagnostic
+ok 28 - trace envelope: history at maximum configured capacity with terminal diagnostic
+  ---
+  duration_ms: 1563.214347
+  type: 'test'
+  ...
+# Subtest: parser: diagnostics identify the offending source offset
+ok 29 - parser: diagnostics identify the offending source offset
+  ---
+  duration_ms: 0.687756
+  type: 'test'
+  ...
+# Subtest: C10 staged request, signal and output all roll back on later failure
+ok 30 - C10 staged request, signal and output all roll back on later failure
+  ---
+  duration_ms: 27.213895
+  type: 'test'
+  ...
+# Subtest: C11 denied capability is fail-stop, even for inherited property names
+ok 31 - C11 denied capability is fail-stop, even for inherited property names
+  ---
+  duration_ms: 60.14858
+  type: 'test'
+  ...
+# Subtest: C17 response admission is exactly once in the internal model
+ok 32 - C17 response admission is exactly once in the internal model
+  ---
+  duration_ms: 21.979851
+  type: 'test'
+  ...
+# Subtest: C24 result consumed even when its handler faults; other pending work survives
+ok 33 - C24 result consumed even when its handler faults; other pending work survives
+  ---
+  duration_ms: 10.219415
+  type: 'test'
+  ...
+# Subtest: failure response is data, not a rollback of the committed request
+ok 34 - failure response is data, not a rollback of the committed request
+  ---
+  duration_ms: 7.246146
+  type: 'test'
+  ...
+# Subtest: capabilities validate payload type and grant configuration
+ok 35 - capabilities validate payload type and grant configuration
+  ---
+  duration_ms: 2.015196
+  type: 'test'
+  ...
+# Subtest: all scalar capability types including null
+ok 36 - all scalar capability types including null
+  ---
+  duration_ms: 16.462709
+  type: 'test'
+  ...
+# Subtest: result event cannot be forged by emit or inject; reply arity is fixed
+ok 37 - result event cannot be forged by emit or inject; reply arity is fixed
+  ---
+  duration_ms: 5.229488
+  type: 'test'
+  ...
+# Subtest: unknown, invalid, past and oversized responses reject atomically
+ok 38 - unknown, invalid, past and oversized responses reject atomically
+  ---
+  duration_ms: 7.279156
+  type: 'test'
+  ...
+# Subtest: capability grants and request snapshots are isolated from caller mutation
+ok 39 - capability grants and request snapshots are isolated from caller mutation
+  ---
+  duration_ms: 20.684109
+  type: 'test'
+  ...
+# Subtest: pending cap rolls back whole batch; responded requests occupy capacity until dequeue
+ok 40 - pending cap rolls back whole batch; responded requests occupy capacity until dequeue
+  ---
+  duration_ms: 12.396514
+  type: 'test'
+  ...
+# Subtest: queue-full response rejected without marking request responded
+ok 41 - queue-full response rejected without marking request responded
+  ---
+  duration_ms: 1.881715
+  type: 'test'
+  ...
+# Subtest: journal capacity failure never publishes request
+ok 42 - journal capacity failure never publishes request
+  ---
+  duration_ms: 1.109231
+  type: 'test'
+  ...
+# Subtest: same-time responses use admission order; nested requests get unique IDs
+ok 43 - same-time responses use admission order; nested requests get unique IDs
+  ---
+  duration_ms: 9.563136
+  type: 'test'
+  ...
+# Subtest: trace tampering in effect request, response action, grant or format is rejected
+ok 44 - trace tampering in effect request, response action, grant or format is rejected
+  ---
+  duration_ms: 10.520318
+  type: 'test'
+  ...
+# Subtest: output character budget and staged queue size fault before commit
+ok 45 - output character budget and staged queue size fault before commit
+  ---
+  duration_ms: 3.612052
+  type: 'test'
+  ...
+# Subtest: boundary admission consumes fuel; insufficient fuel rejects without mutation
+ok 46 - boundary admission consumes fuel; insufficient fuel rejects without mutation
+  ---
+  duration_ms: 1.251655
+  type: 'test'
+  ...
+# Subtest: generated response schedules match independent sort and arithmetic (100 cases)
+ok 47 - generated response schedules match independent sort and arithmetic (100 cases)
+  ---
+  duration_ms: 1735.337858
+  type: 'test'
+  ...
+# Subtest: source-level calibration script and CLI default deny
+ok 48 - source-level calibration script and CLI default deny
+  ---
+  duration_ms: 342.215471
+  type: 'test'
+  ...
+# Subtest: H01 malformed IR rejected even in unexecuted handler
+ok 49 - H01 malformed IR rejected even in unexecuted handler
+  ---
+  duration_ms: 3.084236
+  type: 'test'
+  ...
+# Subtest: H02 declaration namespaces and limit keys validated
+ok 50 - H02 declaration namespaces and limit keys validated
+  ---
+  duration_ms: 0.284319
+  type: 'test'
+  ...
+# Subtest: H03 canonical rejects hidden properties and cycles without native stack error
+ok 51 - H03 canonical rejects hidden properties and cycles without native stack error
+  ---
+  duration_ms: 0.529618
+  type: 'test'
+  ...
+# Subtest: H04 deep left-associative text rejected predictably
+ok 52 - H04 deep left-associative text rejected predictably
+  ---
+  duration_ms: 4.883497
+  type: 'test'
+  ...
+# Subtest: H05 decorated input array is rejected atomically
+ok 53 - H05 decorated input array is rejected atomically
+  ---
+  duration_ms: 2.570602
+  type: 'test'
+  ...
+# Subtest: H06 replay rejects extra fields and malformed envelopes
+ok 54 - H06 replay rejects extra fields and malformed envelopes
+  ---
+  duration_ms: 0.685572
+  type: 'test'
+  ...
+# Subtest: H07 cumulative history limit faults and final state is replay-checked
+ok 55 - H07 cumulative history limit faults and final state is replay-checked
+  ---
+  duration_ms: 11.498181
+  type: 'test'
+  ...
+# Subtest: H08 program and state budgets enforce predictable rejection
+ok 56 - H08 program and state budgets enforce predictable rejection
+  ---
+  duration_ms: 0.681737
+  type: 'test'
+  ...
+# Subtest: H09 budget exhaustion rolls back signal changes and replays fault
+ok 57 - H09 budget exhaustion rolls back signal changes and replays fault
+  ---
+  duration_ms: 2.618764
+  type: 'test'
+  ...
+# Subtest: H10 incompatible version and changed final state rejected
+ok 58 - H10 incompatible version and changed final state rejected
+  ---
+  duration_ms: 3.655697
+  type: 'test'
+  ...
+# Subtest: H11 delayed reactive fault rolls back previous writes
+ok 59 - H11 delayed reactive fault rolls back previous writes
+  ---
+  duration_ms: 3.96994
+  type: 'test'
+  ...
+# Subtest: H12 parser seeded malformed input never produces native RangeError
+ok 60 - H12 parser seeded malformed input never produces native RangeError
+  ---
+  duration_ms: 6.634294
+  type: 'test'
+  ...
+# Subtest: H13 mixing simulation: same-time ordering, error rollback and replay
+ok 61 - H13 mixing simulation: same-time ordering, error rollback and replay
+  ---
+  duration_ms: 33.868836
+  type: 'test'
+  ...
+# Subtest: precedence and scalar literals
+ok 62 - precedence and scalar literals
+  ---
+  duration_ms: 12.613371
+  type: 'test'
+  ...
+# Subtest: reactive event and virtual time
+ok 63 - reactive event and virtual time
+  ---
+  duration_ms: 5.075226
+  type: 'test'
+  ...
+# Subtest: repeating timers
+ok 64 - repeating timers
+  ---
+  duration_ms: 32.260297
+  type: 'test'
+  ...
+# Subtest: invalid source rejected
+ok 65 - invalid source rejected
+  ---
+  duration_ms: 0.648627
+  type: 'test'
+  ...
+# Subtest: semantic rejection
+ok 66 - semantic rejection
+  ---
+  duration_ms: 0.887317
+  type: 'test'
+  ...
+# Subtest: CLI sample
+ok 67 - CLI sample
+  ---
+  duration_ms: 139.066057
+  type: 'test'
+  ...
+# Subtest: release: help, version and public package entry point
+ok 68 - release: help, version and public package entry point
+  ---
+  duration_ms: 180.79924
+  type: 'test'
+  ...
+# Subtest: release: CLI sensor output and trace round trip
+ok 69 - release: CLI sensor output and trace round trip
+  ---
+  duration_ms: 113.387404
+  type: 'test'
+  ...
+# Subtest: release: CLI authorized and denied simulated request
+ok 70 - release: CLI authorized and denied simulated request
+  ---
+  duration_ms: 259.613186
+  type: 'test'
+  ...
+# Subtest: release: fault CLI returns nonzero, no uncommitted output and trace replays
+ok 71 - release: fault CLI returns nonzero, no uncommitted output and trace replays
+  ---
+  duration_ms: 157.800163
+  type: 'test'
+  ...
+# Subtest: release: CLI path with spaces, invalid source, invalid flags
+ok 72 - release: CLI path with spaces, invalid source, invalid flags
+  ---
+  duration_ms: 623.266447
+  type: 'test'
+  ...
+# Subtest: release: independent reservoir reference agrees on output, state and logical output tags
+ok 73 - release: independent reservoir reference agrees on output, state and logical output tags
+  ---
+  duration_ms: 31.829949
+  type: 'test'
+  ...
+# Subtest: release: virtual companion example runs without hardware
+ok 74 - release: virtual companion example runs without hardware
+  ---
+  duration_ms: 16.837224
+  type: 'test'
+  ...
+# Subtest: release: host negative zero timestamps and request IDs normalize before JSON replay
+ok 75 - release: host negative zero timestamps and request IDs normalize before JSON replay
+  ---
+  duration_ms: 7.989426
+  type: 'test'
+  ...
+# Subtest: release: persisted effect trace round trip and tampered response rejection
+ok 76 - release: persisted effect trace round trip and tampered response rejection
+  ---
+  duration_ms: 10.329451
+  type: 'test'
+  ...
+# Subtest: C01 diamond consistent commit
+ok 77 - C01 diamond consistent commit
+  ---
+  duration_ms: 15.7985
+  type: 'test'
+  ...
+# Subtest: C02 read your writes
+ok 78 - C02 read your writes
+  ---
+  duration_ms: 3.327252
+  type: 'test'
+  ...
+# Subtest: C03 registration order
+ok 79 - C03 registration order
+  ---
+  duration_ms: 3.145909
+  type: 'test'
+  ...
+# Subtest: C04 whole event rollback; future queue preserved; fuel and sequence not refunded
+ok 80 - C04 whole event rollback; future queue preserved; fuel and sequence not refunded
+  ---
+  duration_ms: 3.055413
+  type: 'test'
+  ...
+# Subtest: C05 emitted event runs after commit
+ok 81 - C05 emitted event runs after commit
+  ---
+  duration_ms: 3.230747
+  type: 'test'
+  ...
+# Subtest: C06 same-time timers before nested event
+ok 82 - C06 same-time timers before nested event
+  ---
+  duration_ms: 1.585479
+  type: 'test'
+  ...
+# Subtest: C07 static cycle including inactive branch
+ok 83 - C07 static cycle including inactive branch
+  ---
+  duration_ms: 0.469868
+  type: 'test'
+  ...
+# Subtest: C09 zero time loop bounded
+ok 84 - C09 zero time loop bounded
+  ---
+  duration_ms: 1.14139
+  type: 'test'
+  ...
+# Subtest: C12 independent traces and replay
+ok 85 - C12 independent traces and replay
+  ---
+  duration_ms: 13.205464
+  type: 'test'
+  ...
+# Subtest: C13 altered transition, action or program rejected
+ok 86 - C13 altered transition, action or program rejected
+  ---
+  duration_ms: 10.153475
+  type: 'test'
+  ...
+# Subtest: C15 no early timer dispatch
+ok 87 - C15 no early timer dispatch
+  ---
+  duration_ms: 6.044195
+  type: 'test'
+  ...
+# Subtest: C16 invalid timer delay and period
+ok 88 - C16 invalid timer delay and period
+  ---
+  duration_ms: 0.887246
+  type: 'test'
+  ...
+# Subtest: C18 fixed repeat times
+ok 89 - C18 fixed repeat times
+  ---
+  duration_ms: 6.680494
+  type: 'test'
+  ...
+# Subtest: C19 conservative branch dependencies
+ok 90 - C19 conservative branch dependencies
+  ---
+  duration_ms: 1.203153
+  type: 'test'
+  ...
+# Subtest: C20 journal and output limit no partial commit (fault-record size deferred)
+ok 91 - C20 journal and output limit no partial commit (fault-record size deferred)
+  ---
+  duration_ms: 0.837642
+  type: 'test'
+  ...
+# Subtest: C21 same timestamp host admission increments microstep
+ok 92 - C21 same timestamp host admission increments microstep
+  ---
+  duration_ms: 0.331339
+  type: 'test'
+  ...
+# Subtest: C22 past input rejected without mutation
+ok 93 - C22 past input rejected without mutation
+  ---
+  duration_ms: 1.897798
+  type: 'test'
+  ...
+# Subtest: C23 idle advance
+ok 94 - C23 idle advance
+  ---
+  duration_ms: 0.241363
+  type: 'test'
+  ...
+# Subtest: seeded DAGs compare with full recomputation (100 cases)
+ok 95 - seeded DAGs compare with full recomputation (100 cases)
+  ---
+  duration_ms: 153.80198
+  type: 'test'
+  ...
+# Subtest: seeded schedules compare with sorted independent keys (50 cases)
+ok 96 - seeded schedules compare with sorted independent keys (50 cases)
+  ---
+  duration_ms: 1022.969532
+  type: 'test'
+  ...
+# Subtest: strict values and independent returned snapshots
+ok 97 - strict values and independent returned snapshots
+  ---
+  duration_ms: 0.548647
+  type: 'test'
+  ...
+# Subtest: stress: 64 pending requests, 64 response admissions, reverse order, replay
+ok 98 - stress: 64 pending requests, 64 response admissions, reverse order, replay
+  ---
+  duration_ms: 1014.281064
+  type: 'test'
+  ...
+# Subtest: stress: zero-time chain stops at configured microstep cap despite horizon 10000
+ok 99 - stress: zero-time chain stops at configured microstep cap despite horizon 10000
+  ---
+  duration_ms: 58.99432
+  type: 'test'
+  ...
+# Subtest: stress: 10000 idle requests do not grow history
+ok 100 - stress: 10000 idle requests do not grow history
+  ---
+  duration_ms: 2.482369
+  type: 'test'
+  ...
+# Subtest: independent JS scenario oracle agrees with Flow state and output
+ok 101 - independent JS scenario oracle agrees with Flow state and output
+  ---
+  duration_ms: 29.939972
+  type: 'test'
+  ...
+1..101
+# tests 101
+# suites 0
+# pass 101
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4658.267176

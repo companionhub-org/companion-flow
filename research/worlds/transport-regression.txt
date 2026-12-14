@@ -1,0 +1,8 @@
+v1 generation exit=0
+51452600 /tmp/cf-worlds-v1-check/v1.json
+{"status":"error","code":"E_EVIDENCE","path":null,"message":"Evidence file too large"}
+v1 verify exit=1
+v2 generation exit=0
+3551634 /tmp/cf-worlds-v1-check/v2.json
+verified pass true
+v2 verifier pipeline status=0 0

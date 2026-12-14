@@ -1,0 +1,37 @@
+{
+  "status": "verified",
+  "scope": "bound-finite-pareto-consistency",
+  "summary": {
+    "termination": "no-feasible-candidate-in-pool",
+    "domainSize": 4,
+    "poolSize": 7,
+    "poolCoversGrammar": false,
+    "attempted": 7,
+    "untried": 0,
+    "poolExhausted": true,
+    "ranked": 0,
+    "unscored": 0,
+    "unresolved": 0,
+    "invalidEdits": 0,
+    "duplicates": 0,
+    "frontierSize": 0,
+    "frontierEstablishedInPool": false,
+    "frontierEstablishedInDeclaredGrammar": false,
+    "protectedScenarios": [
+      0
+    ],
+    "targetScenarios": [
+      1,
+      2,
+      3
+    ],
+    "baselineRuns": 4,
+    "candidateRuns": 14,
+    "learnedIndices": [
+      1
+    ],
+    "globalCorrectnessEstablished": false
+  },
+  "referenceCandidateRuns": 28,
+  "frontier": []
+}

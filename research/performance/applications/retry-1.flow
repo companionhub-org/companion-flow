@@ -1,0 +1,3 @@
+signal attempts = 0
+event act(n)
+on act(n) { attempts = attempts + 1 after 2 ms { attempts = attempts + 1 after 2 ms { attempts = attempts + 2 } } }

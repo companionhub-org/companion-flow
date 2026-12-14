@@ -1,0 +1,511 @@
+{
+  "version": "flow-exploration-1-preview",
+  "baseline": "signal level = 10\nsignal rate = 1\nsignal refill = 0\nderive reserve = level * 3\nevent setRate(n)\non setRate(n) { rate = n }\nevent add(n)\non add(n) { level = level + n refill = refill + n }\nevery 1 ms { level = level - rate print(level) }",
+  "prefix": [
+    {
+      "until": 2,
+      "inputs": []
+    }
+  ],
+  "suffix": [
+    {
+      "until": 5,
+      "inputs": []
+    },
+    {
+      "until": 8,
+      "inputs": []
+    }
+  ],
+  "axes": [
+    {
+      "name": "consumption",
+      "stage": 0,
+      "choices": [
+        {
+          "label": "r1",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                1
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r2",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                2
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r3",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                3
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r4",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                4
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r5",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                5
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r6",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                6
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r7",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                7
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r8",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                8
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r9",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                9
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r10",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                10
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r11",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                11
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r12",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                12
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r13",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                13
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r14",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                14
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r15",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                15
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r16",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                16
+              ],
+              "at": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "replenishment",
+      "stage": 1,
+      "choices": [
+        {
+          "label": "a0",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "add",
+              "args": [
+                0
+              ],
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "a1",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "add",
+              "args": [
+                1
+              ],
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "a2",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "add",
+              "args": [
+                2
+              ],
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "a3",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "add",
+              "args": [
+                3
+              ],
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "a4",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "add",
+              "args": [
+                4
+              ],
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "a5",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "add",
+              "args": [
+                5
+              ],
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "a6",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "add",
+              "args": [
+                6
+              ],
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "a7",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "add",
+              "args": [
+                7
+              ],
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "a8",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "add",
+              "args": [
+                8
+              ],
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "a9",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "add",
+              "args": [
+                9
+              ],
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "a10",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "add",
+              "args": [
+                10
+              ],
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "a11",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "add",
+              "args": [
+                11
+              ],
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "a12",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "add",
+              "args": [
+                12
+              ],
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "a13",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "add",
+              "args": [
+                13
+              ],
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "a14",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "add",
+              "args": [
+                14
+              ],
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "a15",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "add",
+              "args": [
+                15
+              ],
+              "at": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observe": [
+    "level",
+    "reserve",
+    "refill"
+  ],
+  "requirements": [
+    {
+      "id": "nonnegative",
+      "scope": "commits",
+      "predicate": {
+        "op": "gte",
+        "left": {
+          "ref": "level"
+        },
+        "right": {
+          "lit": 0
+        }
+      }
+    },
+    {
+      "id": "capacity",
+      "scope": "commits",
+      "predicate": {
+        "op": "lte",
+        "left": {
+          "ref": "level"
+        },
+        "right": {
+          "lit": 12
+        }
+      }
+    },
+    {
+      "id": "nonnegative_reserve",
+      "scope": "final",
+      "predicate": {
+        "any": [
+          {
+            "op": "gt",
+            "left": {
+              "ref": "reserve"
+            },
+            "right": {
+              "lit": 0
+            }
+          },
+          {
+            "op": "eq",
+            "left": {
+              "ref": "reserve"
+            },
+            "right": {
+              "lit": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "maxScenarios": 128,
+  "maxWitnesses": 1
+}

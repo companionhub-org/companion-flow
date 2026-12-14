@@ -1,0 +1,29 @@
+{
+  "status": "verified",
+  "scope": "bound-multi-site-and-exhaustive-consistency",
+  "summary": {
+    "termination": "accepted-in-finite-domain",
+    "domainSize": 2,
+    "poolSize": 3,
+    "poolCoversGrammar": true,
+    "attempted": 3,
+    "untried": 0,
+    "poolExhausted": true,
+    "unresolved": 0,
+    "duplicates": 0,
+    "protectedScenarios": [
+      0
+    ],
+    "targetScenarios": [
+      1
+    ],
+    "selected": 3,
+    "baselineRuns": 2,
+    "candidateRuns": 6,
+    "learnedIndices": [
+      1
+    ],
+    "globalCorrectnessEstablished": false
+  },
+  "referenceCandidateRuns": 6
+}

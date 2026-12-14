@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {parse,BatchSession,canonical,replayBatch} from '../g2/dist/session.js';
+import {sites,printProgram} from '../change/ast.mjs';
+const chain=n=>'derive x='+Array(n+1).fill('1').join('+');
+const plan=[{until:0,inputs:[]}];
+const nested=n=>'after 1 ms {'.repeat(n)+'print(1)'+'}'.repeat(n);
+test('left-associative chain bounded before structural tools traverse it',()=>{assert.throws(()=>parse(chain(65)),/Expression too deep/);assert.throws(()=>sites(chain(10000)),/Expression too deep/);});
+test('depth 64 remains accepted by parser, structural printer, kernel and replay',()=>{const p=parse(chain(64));assert.equal(canonical(parse(printProgram(p))),canonical(p));const s=new BatchSession(p,plan);while(s.position().status==='paused')s.advance(1);assert.equal(s.state().derived.x,65);assert.equal(canonical(replayBatch(s.trace()).trace()),canonical(s.trace()));});
+test('mixed and unary AST depth counted, redundant grouping not AST depth',()=>{assert.throws(()=>parse('derive x=('+Array(65).fill('1').join('+')+')*2'),/Expression too deep/);assert.throws(()=>parse('derive x='+'-'.repeat(65)+'1'),/Expression too deep/);assert.equal(parse('derive x='+'('.repeat(70)+'1'+')'.repeat(70)).derives[0].expr.lit,1);});
+test('timer block depth bounded before kernel; boundary still parses',()=>{assert.doesNotThrow(()=>parse(nested(32)));assert.throws(()=>parse(nested(33)),/Block too deep/);});

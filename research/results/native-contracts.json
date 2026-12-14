@@ -1,0 +1,533 @@
+{
+  "method": "native Future Contracts; identity predicate; no structural rule; nonclosed cuts may be inconclusive",
+  "rows": [
+    {
+      "task": "deposit",
+      "scenario": 0,
+      "historyComparison": "unchanged",
+      "probe": "pass",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "pass"
+    },
+    {
+      "task": "deposit",
+      "scenario": 1,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "deposit",
+      "scenario": 2,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "deposit",
+      "scenario": 3,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "stock",
+      "scenario": 0,
+      "historyComparison": "unchanged",
+      "probe": "pass",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "pass"
+    },
+    {
+      "task": "stock",
+      "scenario": 1,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "stock",
+      "scenario": 2,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "stock",
+      "scenario": 3,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "threshold",
+      "scenario": 0,
+      "historyComparison": "unchanged",
+      "probe": "pass",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "pass"
+    },
+    {
+      "task": "threshold",
+      "scenario": 1,
+      "historyComparison": "unchanged",
+      "probe": "pass",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "pass"
+    },
+    {
+      "task": "threshold",
+      "scenario": 2,
+      "historyComparison": "unchanged",
+      "probe": "pass",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "pass"
+    },
+    {
+      "task": "threshold",
+      "scenario": 3,
+      "historyComparison": "unchanged",
+      "probe": "pass",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "pass"
+    },
+    {
+      "task": "usage",
+      "scenario": 0,
+      "historyComparison": "unchanged",
+      "probe": "pass",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "pass"
+    },
+    {
+      "task": "usage",
+      "scenario": 1,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "usage",
+      "scenario": 2,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "usage",
+      "scenario": 3,
+      "historyComparison": "unchanged",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "lease",
+      "scenario": 0,
+      "historyComparison": "unchanged",
+      "probe": "pass",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "pass"
+    },
+    {
+      "task": "lease",
+      "scenario": 1,
+      "historyComparison": "unchanged",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "lease",
+      "scenario": 2,
+      "historyComparison": "unchanged",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "lease",
+      "scenario": 3,
+      "historyComparison": "unchanged",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "reminder",
+      "scenario": 0,
+      "historyComparison": "unchanged",
+      "probe": "pass",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "pass"
+    },
+    {
+      "task": "reminder",
+      "scenario": 1,
+      "historyComparison": "unchanged",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "reminder",
+      "scenario": 2,
+      "historyComparison": "unchanged",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "reminder",
+      "scenario": 3,
+      "historyComparison": "unchanged",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "retry",
+      "scenario": 0,
+      "historyComparison": "unchanged",
+      "probe": "pass",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "pass"
+    },
+    {
+      "task": "retry",
+      "scenario": 1,
+      "historyComparison": "unchanged",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "retry",
+      "scenario": 2,
+      "historyComparison": "unchanged",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "retry",
+      "scenario": 3,
+      "historyComparison": "unchanged",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "dispatch",
+      "scenario": 0,
+      "historyComparison": "unchanged",
+      "probe": "pass",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "pass"
+    },
+    {
+      "task": "dispatch",
+      "scenario": 1,
+      "historyComparison": "unchanged",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "dispatch",
+      "scenario": 2,
+      "historyComparison": "unchanged",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "dispatch",
+      "scenario": 3,
+      "historyComparison": "unchanged",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "sample",
+      "scenario": 0,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "sample",
+      "scenario": 1,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "sample",
+      "scenario": 2,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "sample",
+      "scenario": 3,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "cascade",
+      "scenario": 0,
+      "historyComparison": "unchanged",
+      "probe": "pass",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "pass"
+    },
+    {
+      "task": "cascade",
+      "scenario": 1,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "cascade",
+      "scenario": 2,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "cascade",
+      "scenario": 3,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "convert",
+      "scenario": 0,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "convert",
+      "scenario": 1,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "convert",
+      "scenario": 2,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "convert",
+      "scenario": 3,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "rollback",
+      "scenario": 0,
+      "historyComparison": "unchanged",
+      "probe": "pass",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "pass"
+    },
+    {
+      "task": "rollback",
+      "scenario": 1,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "rollback",
+      "scenario": 2,
+      "historyComparison": "changed",
+      "probe": "fail",
+      "cut": {
+        "baseline": "complete",
+        "candidate": "complete"
+      },
+      "status": "fail"
+    },
+    {
+      "task": "rollback",
+      "scenario": 3,
+      "historyComparison": "indeterminate",
+      "probe": "inconclusive",
+      "cut": {
+        "baseline": "faulted",
+        "candidate": "complete"
+      },
+      "status": "inconclusive"
+    }
+  ]
+}

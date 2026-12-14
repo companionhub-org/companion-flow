@@ -1,0 +1,5 @@
+signal value = 10
+signal divisor = 2
+derive result = value / divisor
+event act(n)
+on act(n) { value = value + 2 divisor = n print(result) }

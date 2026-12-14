@@ -1,0 +1,19 @@
+signal stock = 30
+signal backlog = 0
+signal shipped = 0
+signal reorders = 0
+signal auditCount = 0
+derive low = stock < 8
+event act(n)
+event supply(n)
+event cancel(n)
+on act(n) {
+  auditCount = auditCount + 2
+  backlog = backlog + if(stock < n, n, 0)
+  shipped = shipped + if(stock < n, 0, n)
+  stock = stock - if(stock < n, 0, n)
+  reorders = reorders + if(low, 1, 0)
+  after 5 ms { stock = stock + 4 print(stock) }
+}
+on supply(n) { stock = stock + n }
+on cancel(n) { backlog = if(backlog < n, 0, backlog - n) }

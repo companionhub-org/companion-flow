@@ -1,0 +1,4 @@
+{
+  "format": "flow",
+  "program": "signal stock=10\nderive double=stock*2\nevent adjust(delta)\non adjust(delta){stock=stock+delta print(double)}"
+}

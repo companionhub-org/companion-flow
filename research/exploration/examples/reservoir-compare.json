@@ -1,0 +1,213 @@
+{
+  "version": "flow-exploration-1-preview",
+  "baseline": "signal level = 10\nsignal rate = 1\nsignal refill = 0\nderive reserve = level * 3\nevent setRate(n)\non setRate(n) { rate = n }\nevent add(n)\non add(n) { level = level + n refill = refill + n }\nevery 1 ms { level = level - rate print(level) }",
+  "candidate": "signal level = 10\nsignal rate = 1\nsignal refill = 0\nderive reserve = level * 3\nevent setRate(n)\non setRate(n) { rate = n }\nevent add(n)\non add(n) { level = level + n refill = refill + n }\nevery 1 ms { level = level - rate / 2 print(level) }",
+  "prefix": [
+    {
+      "until": 2,
+      "inputs": []
+    }
+  ],
+  "suffix": [
+    {
+      "until": 5,
+      "inputs": []
+    },
+    {
+      "until": 8,
+      "inputs": []
+    }
+  ],
+  "axes": [
+    {
+      "name": "consumption",
+      "stage": 0,
+      "choices": [
+        {
+          "label": "r1",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                1
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r2",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                2
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r3",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                3
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r4",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                4
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r5",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                5
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "r6",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "setRate",
+              "args": [
+                6
+              ],
+              "at": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "replenishment",
+      "stage": 1,
+      "choices": [
+        {
+          "label": "a0",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "add",
+              "args": [
+                0
+              ],
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "a4",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "add",
+              "args": [
+                4
+              ],
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "a8",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "add",
+              "args": [
+                8
+              ],
+              "at": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observe": [
+    "level",
+    "reserve",
+    "refill"
+  ],
+  "requirements": [
+    {
+      "id": "nonnegative",
+      "scope": "commits",
+      "predicate": {
+        "op": "gte",
+        "left": {
+          "ref": "level"
+        },
+        "right": {
+          "lit": 0
+        }
+      }
+    },
+    {
+      "id": "capacity",
+      "scope": "commits",
+      "predicate": {
+        "op": "lte",
+        "left": {
+          "ref": "level"
+        },
+        "right": {
+          "lit": 12
+        }
+      }
+    },
+    {
+      "id": "nonnegative_reserve",
+      "scope": "final",
+      "predicate": {
+        "any": [
+          {
+            "op": "gt",
+            "left": {
+              "ref": "reserve"
+            },
+            "right": {
+              "lit": 0
+            }
+          },
+          {
+            "op": "eq",
+            "left": {
+              "ref": "reserve"
+            },
+            "right": {
+              "lit": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "maxScenarios": 18,
+  "maxWitnesses": 2
+}

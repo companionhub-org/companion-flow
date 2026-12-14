@@ -1,0 +1,5 @@
+import {readFileSync,statSync} from 'node:fs';
+import {analyze,encode,verify,witness} from './future.mjs';
+import {MAX_BYTES} from '../exploration/engine.mjs';
+function load(file,limit=1000000){const stat=statSync(file);if(!stat.isFile()||stat.size>limit)throw Error('E_FILE_SIZE');const bytes=readFileSync(file);if(bytes.length>limit)throw Error('E_FILE_SIZE');return JSON.parse(bytes.toString('utf8'));}
+try{const [cmd,...args]=process.argv.slice(2);let text;if(cmd==='run'&&args.length===2){const [s,q]=args.map(x=>load(x));text=encode(s,q,analyze(s,q));}else if(cmd==='verify'&&args.length===3)text=JSON.stringify(verify(load(args[0],MAX_BYTES),load(args[1]),load(args[2])),null,2);else if(cmd==='witness'&&args.length===4&&/^(0|[1-9][0-9]*)$/.test(args[2]))text=JSON.stringify(witness(load(args[0]),load(args[1]),Number(args[2]),args[3]));else throw Error('Usage: run SPEC REQUEST | verify EVIDENCE TRUSTED_SPEC TRUSTED_REQUEST | witness SPEC REQUEST INDEX PROBE_ID');if(Buffer.byteLength(text,'utf8')>MAX_BYTES)throw Error('E_EVIDENCE_SIZE');process.stdout.write(text+'\n');}catch(e){console.error(JSON.stringify({status:'error',message:e.message}));process.exitCode=1;}

@@ -1,0 +1,7 @@
+12 examples run and replay: PASS
+project/trace export/import and tamper rejection: PASS
+recursive event bounded: PASS
+deep AST and oversized source rejected: PASS
+rollback fault: PASS
+opt-in/export/reset session counters: PASS
+page errors=0; external HTTP(S) requests=0

@@ -1,0 +1,5698 @@
+{
+  "node": "v22.16.0",
+  "tasks": 12,
+  "scenarios": 4,
+  "pairedObservations": 192,
+  "replayChecks": 192,
+  "rows": [
+    {
+      "task": "deposit",
+      "scenario": 0,
+      "prefix": false,
+      "final": false,
+      "flowBaseline": [
+        {
+          "memory": {
+            "balance": 10
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "balance": 10
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "balance": 10
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "balance": 10
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "balance": 10
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "balance": 10
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "balance": 10
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "balance": 10
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "deposit",
+      "scenario": 1,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "balance": 11
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              11
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "balance": 11
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              11
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "balance": 12
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              12
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "balance": 12
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              12
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "balance": 11
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              11
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "balance": 11
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              11
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "balance": 12
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              12
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "balance": 12
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              12
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "deposit",
+      "scenario": 2,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "balance": 16
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              12
+            ],
+            [
+              2,
+              16
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "balance": 16
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              12
+            ],
+            [
+              2,
+              16
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "balance": 18
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              13
+            ],
+            [
+              2,
+              18
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "balance": 18
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              13
+            ],
+            [
+              2,
+              18
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "balance": 16
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              12
+            ],
+            [
+              2,
+              16
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "balance": 16
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              12
+            ],
+            [
+              2,
+              16
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "balance": 18
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              13
+            ],
+            [
+              2,
+              18
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "balance": 18
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              13
+            ],
+            [
+              2,
+              18
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "deposit",
+      "scenario": 3,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "balance": 10
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              10
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "balance": 13
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              10
+            ],
+            [
+              5,
+              13
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "balance": 11
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              11
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "balance": 15
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              11
+            ],
+            [
+              5,
+              15
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "balance": 10
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              10
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "balance": 13
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              10
+            ],
+            [
+              5,
+              13
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "balance": 11
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              11
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "balance": 15
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              11
+            ],
+            [
+              5,
+              15
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "stock",
+      "scenario": 0,
+      "prefix": false,
+      "final": false,
+      "flowBaseline": [
+        {
+          "memory": {
+            "stock": 20
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "stock": 20
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "stock": 20
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "stock": 20
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "stock": 20
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "stock": 20
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "stock": 20
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "stock": 20
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "stock",
+      "scenario": 1,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "stock": 21
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "stock": 21
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "stock": 20
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "stock": 20
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "stock": 21
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "stock": 21
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "stock": 20
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "stock": 20
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "stock",
+      "scenario": 2,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "stock": 16
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "stock": 18
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "stock": 15
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "stock": 16
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "stock": 16
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "stock": 18
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "stock": 15
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "stock": 16
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "stock",
+      "scenario": 3,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "stock": 22
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "stock": 21
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "stock": 21
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "stock": 19
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "stock": 22
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "stock": 21
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "stock": 21
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "stock": 19
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "threshold",
+      "scenario": 0,
+      "prefix": false,
+      "final": false,
+      "flowBaseline": [
+        {
+          "memory": {
+            "level": 0
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "level": 0
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "level": 0
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "level": 0
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "level": 0
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "level": 0
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "level": 0
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "level": 0
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "threshold",
+      "scenario": 1,
+      "prefix": false,
+      "final": false,
+      "flowBaseline": [
+        {
+          "memory": {
+            "level": 1
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "level": 1
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "level": 1
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "level": 1
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "level": 1
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "level": 1
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "level": 1
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "level": 1
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "threshold",
+      "scenario": 2,
+      "prefix": false,
+      "final": false,
+      "flowBaseline": [
+        {
+          "memory": {
+            "level": 6
+          },
+          "derived": {
+            "alarm": true
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ],
+            [
+              2,
+              true
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "level": 6
+          },
+          "derived": {
+            "alarm": true
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ],
+            [
+              2,
+              true
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "level": 6
+          },
+          "derived": {
+            "alarm": true
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ],
+            [
+              2,
+              true
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "level": 6
+          },
+          "derived": {
+            "alarm": true
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ],
+            [
+              2,
+              true
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "level": 6
+          },
+          "derived": {
+            "alarm": true
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ],
+            [
+              2,
+              true
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "level": 6
+          },
+          "derived": {
+            "alarm": true
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ],
+            [
+              2,
+              true
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "level": 6
+          },
+          "derived": {
+            "alarm": true
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ],
+            [
+              2,
+              true
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "level": 6
+          },
+          "derived": {
+            "alarm": true
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ],
+            [
+              2,
+              true
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "threshold",
+      "scenario": 3,
+      "prefix": false,
+      "final": false,
+      "flowBaseline": [
+        {
+          "memory": {
+            "level": 0
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "level": 3
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ],
+            [
+              5,
+              false
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "level": 0
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "level": 3
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ],
+            [
+              5,
+              false
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "level": 0
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "level": 3
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ],
+            [
+              5,
+              false
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "level": 0
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "level": 3
+          },
+          "derived": {
+            "alarm": false
+          },
+          "outputs": [
+            [
+              1,
+              false
+            ],
+            [
+              5,
+              false
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "usage",
+      "scenario": 0,
+      "prefix": false,
+      "final": false,
+      "flowBaseline": [
+        {
+          "memory": {
+            "usage": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "usage": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "usage": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "usage": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "usage": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "usage": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "usage": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "usage": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "usage",
+      "scenario": 1,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "usage": 2
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "usage": 2
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "usage": 3
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              3
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "usage": 3
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              3
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "usage": 2
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "usage": 2
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "usage": 3
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              3
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "usage": 3
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              3
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "usage",
+      "scenario": 2,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "usage": 12
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              12
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "usage": 12
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              12
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "usage": 18
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              18
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "usage": 18
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              18
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "usage": 12
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              12
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "usage": 12
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              12
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "usage": 18
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              18
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "usage": 18
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              18
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "usage",
+      "scenario": 3,
+      "prefix": false,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "usage": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              0
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "usage": 6
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              0
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "usage": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              0
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "usage": 9
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              0
+            ],
+            [
+              5,
+              9
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "usage": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              0
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "usage": 6
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              0
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "usage": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              0
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "usage": 9
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              0
+            ],
+            [
+              5,
+              9
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "lease",
+      "scenario": 0,
+      "prefix": false,
+      "final": false,
+      "flowBaseline": [
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "lease",
+      "scenario": 1,
+      "prefix": false,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "active": 1
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              6,
+              0
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "active": 1
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              8,
+              0
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "active": 1
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              6,
+              0
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "active": 1
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              8,
+              0
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "lease",
+      "scenario": 2,
+      "prefix": false,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "active": 2
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              6,
+              1
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "active": 2
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "active": 2
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              6,
+              1
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "active": 2
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "lease",
+      "scenario": 3,
+      "prefix": false,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "active": 1
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              6,
+              1
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "active": 1
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              8,
+              1
+            ],
+            [
+              12,
+              0
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "active": 1
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              6,
+              1
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "active": 1
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "active": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              8,
+              1
+            ],
+            [
+              12,
+              0
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "reminder",
+      "scenario": 0,
+      "prefix": false,
+      "final": false,
+      "flowBaseline": [
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "reminder",
+      "scenario": 1,
+      "prefix": false,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "pending": 1
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              5,
+              "remind"
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "pending": 1
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              5,
+              "cancel"
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "pending": 1
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              5,
+              "remind"
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "pending": 1
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              5,
+              "cancel"
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "reminder",
+      "scenario": 2,
+      "prefix": false,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "pending": 2
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              5,
+              "remind"
+            ],
+            [
+              6,
+              "remind"
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "pending": 2
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              5,
+              "cancel"
+            ],
+            [
+              6,
+              "cancel"
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "pending": 2
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              5,
+              "remind"
+            ],
+            [
+              6,
+              "remind"
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "pending": 2
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              5,
+              "cancel"
+            ],
+            [
+              6,
+              "cancel"
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "reminder",
+      "scenario": 3,
+      "prefix": false,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "pending": 1
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              5,
+              "remind"
+            ],
+            [
+              9,
+              "remind"
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "pending": 1
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              5,
+              "cancel"
+            ],
+            [
+              9,
+              "cancel"
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "pending": 1
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              5,
+              "remind"
+            ],
+            [
+              9,
+              "remind"
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "pending": 1
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "pending": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              5,
+              "cancel"
+            ],
+            [
+              9,
+              "cancel"
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "retry",
+      "scenario": 0,
+      "prefix": false,
+      "final": false,
+      "flowBaseline": [
+        {
+          "memory": {
+            "attempts": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "attempts": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "attempts": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "attempts": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "attempts": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "attempts": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "attempts": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "attempts": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "retry",
+      "scenario": 1,
+      "prefix": false,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "attempts": 2
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "attempts": 3
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "attempts": 2
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "attempts": 4
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "attempts": 2
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "attempts": 3
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "attempts": 2
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "attempts": 4
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "retry",
+      "scenario": 2,
+      "prefix": false,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "attempts": 4
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "attempts": 6
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "attempts": 4
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "attempts": 8
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "attempts": 4
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "attempts": 6
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "attempts": 4
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "attempts": 8
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "retry",
+      "scenario": 3,
+      "prefix": false,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "attempts": 2
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "attempts": 6
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "attempts": 2
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "attempts": 8
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "attempts": 2
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "attempts": 6
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "attempts": 2
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "attempts": 8
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "dispatch",
+      "scenario": 0,
+      "prefix": false,
+      "final": false,
+      "flowBaseline": [
+        {
+          "memory": {
+            "queued": 0,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "queued": 0,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "queued": 0,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "queued": 0,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "queued": 0,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "queued": 0,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "queued": 0,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "queued": 0,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "dispatch",
+      "scenario": 1,
+      "prefix": false,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "queued": 1,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "queued": 1,
+            "delivered": 1
+          },
+          "derived": {},
+          "outputs": [
+            [
+              7,
+              1
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "queued": 1,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "queued": 1,
+            "delivered": 2
+          },
+          "derived": {},
+          "outputs": [
+            [
+              7,
+              2
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "queued": 1,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "queued": 1,
+            "delivered": 1
+          },
+          "derived": {},
+          "outputs": [
+            [
+              7,
+              1
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "queued": 1,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "queued": 1,
+            "delivered": 2
+          },
+          "derived": {},
+          "outputs": [
+            [
+              7,
+              2
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "dispatch",
+      "scenario": 2,
+      "prefix": false,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "queued": 6,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "queued": 6,
+            "delivered": 2
+          },
+          "derived": {},
+          "outputs": [
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "queued": 6,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "queued": 6,
+            "delivered": 4
+          },
+          "derived": {},
+          "outputs": [
+            [
+              7,
+              2
+            ],
+            [
+              8,
+              4
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "queued": 6,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "queued": 6,
+            "delivered": 2
+          },
+          "derived": {},
+          "outputs": [
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "queued": 6,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "queued": 6,
+            "delivered": 4
+          },
+          "derived": {},
+          "outputs": [
+            [
+              7,
+              2
+            ],
+            [
+              8,
+              4
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "dispatch",
+      "scenario": 3,
+      "prefix": false,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "queued": 0,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "queued": 3,
+            "delivered": 2
+          },
+          "derived": {},
+          "outputs": [
+            [
+              7,
+              1
+            ],
+            [
+              11,
+              2
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "queued": 0,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "queued": 3,
+            "delivered": 4
+          },
+          "derived": {},
+          "outputs": [
+            [
+              7,
+              2
+            ],
+            [
+              11,
+              4
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "queued": 0,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "queued": 3,
+            "delivered": 2
+          },
+          "derived": {},
+          "outputs": [
+            [
+              7,
+              1
+            ],
+            [
+              11,
+              2
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "queued": 0,
+            "delivered": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "queued": 3,
+            "delivered": 4
+          },
+          "derived": {},
+          "outputs": [
+            [
+              7,
+              2
+            ],
+            [
+              11,
+              4
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "sample",
+      "scenario": 0,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "reading": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              3,
+              0
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "reading": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              3,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              12,
+              0
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "reading": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              4,
+              0
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "reading": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              4,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              12,
+              0
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "reading": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              3,
+              0
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "reading": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              3,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              12,
+              0
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "reading": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              4,
+              0
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "reading": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              4,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              12,
+              0
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "sample",
+      "scenario": 1,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "reading": 1
+          },
+          "derived": {},
+          "outputs": [
+            [
+              3,
+              1
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "reading": 1
+          },
+          "derived": {},
+          "outputs": [
+            [
+              3,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              12,
+              1
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "reading": 1
+          },
+          "derived": {},
+          "outputs": [
+            [
+              4,
+              1
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "reading": 1
+          },
+          "derived": {},
+          "outputs": [
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              12,
+              1
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "reading": 1
+          },
+          "derived": {},
+          "outputs": [
+            [
+              3,
+              1
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "reading": 1
+          },
+          "derived": {},
+          "outputs": [
+            [
+              3,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              12,
+              1
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "reading": 1
+          },
+          "derived": {},
+          "outputs": [
+            [
+              4,
+              1
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "reading": 1
+          },
+          "derived": {},
+          "outputs": [
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              12,
+              1
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "sample",
+      "scenario": 2,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "reading": 4
+          },
+          "derived": {},
+          "outputs": [
+            [
+              3,
+              4
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "reading": 4
+          },
+          "derived": {},
+          "outputs": [
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              12,
+              4
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "reading": 4
+          },
+          "derived": {},
+          "outputs": [
+            [
+              4,
+              4
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "reading": 4
+          },
+          "derived": {},
+          "outputs": [
+            [
+              4,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              12,
+              4
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "reading": 4
+          },
+          "derived": {},
+          "outputs": [
+            [
+              3,
+              4
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "reading": 4
+          },
+          "derived": {},
+          "outputs": [
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              12,
+              4
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "reading": 4
+          },
+          "derived": {},
+          "outputs": [
+            [
+              4,
+              4
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "reading": 4
+          },
+          "derived": {},
+          "outputs": [
+            [
+              4,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              12,
+              4
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "sample",
+      "scenario": 3,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "reading": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              3,
+              0
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "reading": 3
+          },
+          "derived": {},
+          "outputs": [
+            [
+              3,
+              0
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              12,
+              3
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "reading": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              4,
+              0
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "reading": 3
+          },
+          "derived": {},
+          "outputs": [
+            [
+              4,
+              0
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              12,
+              3
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "reading": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              3,
+              0
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "reading": 3
+          },
+          "derived": {},
+          "outputs": [
+            [
+              3,
+              0
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              12,
+              3
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "reading": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              4,
+              0
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "reading": 3
+          },
+          "derived": {},
+          "outputs": [
+            [
+              4,
+              0
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              12,
+              3
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "cascade",
+      "scenario": 0,
+      "prefix": false,
+      "final": false,
+      "flowBaseline": [
+        {
+          "memory": {
+            "total": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "total": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "total": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "total": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "total": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "total": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "total": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "total": 0
+          },
+          "derived": {},
+          "outputs": [],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "cascade",
+      "scenario": 1,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "total": 1
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              1
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "total": 1
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              1
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "total": 2
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "total": 2
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "total": 1
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              1
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "total": 1
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              1
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "total": 2
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "total": 2
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "cascade",
+      "scenario": 2,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "total": 6
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "total": 6
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "total": 8
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "total": 8
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "total": 6
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "total": 6
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "total": 8
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "total": 8
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "cascade",
+      "scenario": 3,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "total": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              0
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "total": 3
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "total": 1
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              1
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "total": 5
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "total": 0
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              0
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "total": 3
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "total": 1
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              1
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "total": 5
+          },
+          "derived": {},
+          "outputs": [
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "convert",
+      "scenario": 0,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "units": 1
+          },
+          "derived": {
+            "converted": 10
+          },
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "units": 1
+          },
+          "derived": {
+            "converted": 10
+          },
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "units": 1
+          },
+          "derived": {
+            "converted": 11
+          },
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "units": 1
+          },
+          "derived": {
+            "converted": 11
+          },
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "units": 1
+          },
+          "derived": {
+            "converted": 10
+          },
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "units": 1
+          },
+          "derived": {
+            "converted": 10
+          },
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "units": 1
+          },
+          "derived": {
+            "converted": 11
+          },
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "units": 1
+          },
+          "derived": {
+            "converted": 11
+          },
+          "outputs": [],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "convert",
+      "scenario": 1,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "units": 1
+          },
+          "derived": {
+            "converted": 10
+          },
+          "outputs": [
+            [
+              1,
+              10
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "units": 1
+          },
+          "derived": {
+            "converted": 10
+          },
+          "outputs": [
+            [
+              1,
+              10
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "units": 1
+          },
+          "derived": {
+            "converted": 11
+          },
+          "outputs": [
+            [
+              1,
+              11
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "units": 1
+          },
+          "derived": {
+            "converted": 11
+          },
+          "outputs": [
+            [
+              1,
+              11
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "units": 1
+          },
+          "derived": {
+            "converted": 10
+          },
+          "outputs": [
+            [
+              1,
+              10
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "units": 1
+          },
+          "derived": {
+            "converted": 10
+          },
+          "outputs": [
+            [
+              1,
+              10
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "units": 1
+          },
+          "derived": {
+            "converted": 11
+          },
+          "outputs": [
+            [
+              1,
+              11
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "units": 1
+          },
+          "derived": {
+            "converted": 11
+          },
+          "outputs": [
+            [
+              1,
+              11
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "convert",
+      "scenario": 2,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "units": 4
+          },
+          "derived": {
+            "converted": 40
+          },
+          "outputs": [
+            [
+              1,
+              20
+            ],
+            [
+              2,
+              40
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "units": 4
+          },
+          "derived": {
+            "converted": 40
+          },
+          "outputs": [
+            [
+              1,
+              20
+            ],
+            [
+              2,
+              40
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "units": 4
+          },
+          "derived": {
+            "converted": 44
+          },
+          "outputs": [
+            [
+              1,
+              22
+            ],
+            [
+              2,
+              44
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "units": 4
+          },
+          "derived": {
+            "converted": 44
+          },
+          "outputs": [
+            [
+              1,
+              22
+            ],
+            [
+              2,
+              44
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "units": 4
+          },
+          "derived": {
+            "converted": 40
+          },
+          "outputs": [
+            [
+              1,
+              20
+            ],
+            [
+              2,
+              40
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "units": 4
+          },
+          "derived": {
+            "converted": 40
+          },
+          "outputs": [
+            [
+              1,
+              20
+            ],
+            [
+              2,
+              40
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "units": 4
+          },
+          "derived": {
+            "converted": 44
+          },
+          "outputs": [
+            [
+              1,
+              22
+            ],
+            [
+              2,
+              44
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "units": 4
+          },
+          "derived": {
+            "converted": 44
+          },
+          "outputs": [
+            [
+              1,
+              22
+            ],
+            [
+              2,
+              44
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "convert",
+      "scenario": 3,
+      "prefix": false,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "units": 0
+          },
+          "derived": {
+            "converted": 0
+          },
+          "outputs": [
+            [
+              1,
+              0
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "units": 3
+          },
+          "derived": {
+            "converted": 30
+          },
+          "outputs": [
+            [
+              1,
+              0
+            ],
+            [
+              5,
+              30
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "units": 0
+          },
+          "derived": {
+            "converted": 0
+          },
+          "outputs": [
+            [
+              1,
+              0
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "units": 3
+          },
+          "derived": {
+            "converted": 33
+          },
+          "outputs": [
+            [
+              1,
+              0
+            ],
+            [
+              5,
+              33
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "units": 0
+          },
+          "derived": {
+            "converted": 0
+          },
+          "outputs": [
+            [
+              1,
+              0
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "units": 3
+          },
+          "derived": {
+            "converted": 30
+          },
+          "outputs": [
+            [
+              1,
+              0
+            ],
+            [
+              5,
+              30
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "units": 0
+          },
+          "derived": {
+            "converted": 0
+          },
+          "outputs": [
+            [
+              1,
+              0
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "units": 3
+          },
+          "derived": {
+            "converted": 33
+          },
+          "outputs": [
+            [
+              1,
+              0
+            ],
+            [
+              5,
+              33
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "rollback",
+      "scenario": 0,
+      "prefix": false,
+      "final": false,
+      "flowBaseline": [
+        {
+          "memory": {
+            "value": 10,
+            "divisor": 2
+          },
+          "derived": {
+            "result": 5
+          },
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "value": 10,
+            "divisor": 2
+          },
+          "derived": {
+            "result": 5
+          },
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "value": 10,
+            "divisor": 2
+          },
+          "derived": {
+            "result": 5
+          },
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "value": 10,
+            "divisor": 2
+          },
+          "derived": {
+            "result": 5
+          },
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "value": 10,
+            "divisor": 2
+          },
+          "derived": {
+            "result": 5
+          },
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "value": 10,
+            "divisor": 2
+          },
+          "derived": {
+            "result": 5
+          },
+          "outputs": [],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "value": 10,
+            "divisor": 2
+          },
+          "derived": {
+            "result": 5
+          },
+          "outputs": [],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "value": 10,
+            "divisor": 2
+          },
+          "derived": {
+            "result": 5
+          },
+          "outputs": [],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "rollback",
+      "scenario": 1,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "value": 12,
+            "divisor": 1
+          },
+          "derived": {
+            "result": 12
+          },
+          "outputs": [
+            [
+              1,
+              12
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "value": 12,
+            "divisor": 1
+          },
+          "derived": {
+            "result": 12
+          },
+          "outputs": [
+            [
+              1,
+              12
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "value": 12,
+            "divisor": 2
+          },
+          "derived": {
+            "result": 6
+          },
+          "outputs": [
+            [
+              1,
+              6
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "value": 12,
+            "divisor": 2
+          },
+          "derived": {
+            "result": 6
+          },
+          "outputs": [
+            [
+              1,
+              6
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "value": 12,
+            "divisor": 1
+          },
+          "derived": {
+            "result": 12
+          },
+          "outputs": [
+            [
+              1,
+              12
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "value": 12,
+            "divisor": 1
+          },
+          "derived": {
+            "result": 12
+          },
+          "outputs": [
+            [
+              1,
+              12
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "value": 12,
+            "divisor": 2
+          },
+          "derived": {
+            "result": 6
+          },
+          "outputs": [
+            [
+              1,
+              6
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "value": 12,
+            "divisor": 2
+          },
+          "derived": {
+            "result": 6
+          },
+          "outputs": [
+            [
+              1,
+              6
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "rollback",
+      "scenario": 2,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "value": 14,
+            "divisor": 4
+          },
+          "derived": {
+            "result": 3.5
+          },
+          "outputs": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              3.5
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "value": 14,
+            "divisor": 4
+          },
+          "derived": {
+            "result": 3.5
+          },
+          "outputs": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              3.5
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "value": 14,
+            "divisor": 5
+          },
+          "derived": {
+            "result": 2.8
+          },
+          "outputs": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              2.8
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "value": 14,
+            "divisor": 5
+          },
+          "derived": {
+            "result": 2.8
+          },
+          "outputs": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              2.8
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "value": 14,
+            "divisor": 4
+          },
+          "derived": {
+            "result": 3.5
+          },
+          "outputs": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              3.5
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "value": 14,
+            "divisor": 4
+          },
+          "derived": {
+            "result": 3.5
+          },
+          "outputs": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              3.5
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "value": 14,
+            "divisor": 5
+          },
+          "derived": {
+            "result": 2.8
+          },
+          "outputs": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              2.8
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "value": 14,
+            "divisor": 5
+          },
+          "derived": {
+            "result": 2.8
+          },
+          "outputs": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              2.8
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    },
+    {
+      "task": "rollback",
+      "scenario": 3,
+      "prefix": true,
+      "final": true,
+      "flowBaseline": [
+        {
+          "memory": {
+            "value": 10,
+            "divisor": 2
+          },
+          "derived": {
+            "result": 5
+          },
+          "outputs": [],
+          "status": "faulted"
+        },
+        {
+          "memory": {
+            "value": 10,
+            "divisor": 2
+          },
+          "derived": {
+            "result": 5
+          },
+          "outputs": [],
+          "status": "faulted"
+        }
+      ],
+      "flowMutation": [
+        {
+          "memory": {
+            "value": 12,
+            "divisor": 1
+          },
+          "derived": {
+            "result": 12
+          },
+          "outputs": [
+            [
+              1,
+              12
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "value": 14,
+            "divisor": 4
+          },
+          "derived": {
+            "result": 3.5
+          },
+          "outputs": [
+            [
+              1,
+              12
+            ],
+            [
+              5,
+              3.5
+            ]
+          ],
+          "status": "complete"
+        }
+      ],
+      "jsBaseline": [
+        {
+          "memory": {
+            "value": 10,
+            "divisor": 2
+          },
+          "derived": {
+            "result": 5
+          },
+          "outputs": [],
+          "status": "faulted"
+        },
+        {
+          "memory": {
+            "value": 10,
+            "divisor": 2
+          },
+          "derived": {
+            "result": 5
+          },
+          "outputs": [],
+          "status": "faulted"
+        }
+      ],
+      "jsMutation": [
+        {
+          "memory": {
+            "value": 12,
+            "divisor": 1
+          },
+          "derived": {
+            "result": 12
+          },
+          "outputs": [
+            [
+              1,
+              12
+            ]
+          ],
+          "status": "complete"
+        },
+        {
+          "memory": {
+            "value": 14,
+            "divisor": 4
+          },
+          "derived": {
+            "result": 3.5
+          },
+          "outputs": [
+            [
+              1,
+              12
+            ],
+            [
+              5,
+              3.5
+            ]
+          ],
+          "status": "complete"
+        }
+      ]
+    }
+  ],
+  "timings": [
+    {
+      "repeat": 1,
+      "flow": 73.077407,
+      "js": 0.739545000000021
+    },
+    {
+      "repeat": 2,
+      "js": 0.7124640000000682,
+      "flow": 72.73452800000007
+    },
+    {
+      "repeat": 3,
+      "flow": 76.32403199999999,
+      "js": 0.7621990000000096
+    },
+    {
+      "repeat": 4,
+      "js": 0.8017779999998993,
+      "flow": 68.37305300000003
+    },
+    {
+      "repeat": 5,
+      "flow": 66.12750000000005,
+      "js": 0.8172819999999774
+    }
+  ],
+  "sizes": [
+    {
+      "task": "deposit",
+      "flowBytes": 83,
+      "flowLines": 3,
+      "jsHandlerBytes": 52,
+      "jsHandlerLines": 1
+    },
+    {
+      "task": "stock",
+      "flowBytes": 95,
+      "flowLines": 3,
+      "jsHandlerBytes": 55,
+      "jsHandlerLines": 1
+    },
+    {
+      "task": "threshold",
+      "flowBytes": 99,
+      "flowLines": 4,
+      "jsHandlerBytes": 48,
+      "jsHandlerLines": 1
+    },
+    {
+      "task": "usage",
+      "flowBytes": 78,
+      "flowLines": 3,
+      "jsHandlerBytes": 48,
+      "jsHandlerLines": 1
+    },
+    {
+      "task": "lease",
+      "flowBytes": 113,
+      "flowLines": 3,
+      "jsHandlerBytes": 73,
+      "jsHandlerLines": 1
+    },
+    {
+      "task": "reminder",
+      "flowBytes": 120,
+      "flowLines": 3,
+      "jsHandlerBytes": 80,
+      "jsHandlerLines": 1
+    },
+    {
+      "task": "retry",
+      "flowBytes": 148,
+      "flowLines": 3,
+      "jsHandlerBytes": 90,
+      "jsHandlerLines": 1
+    },
+    {
+      "task": "dispatch",
+      "flowBytes": 143,
+      "flowLines": 4,
+      "jsHandlerBytes": 83,
+      "jsHandlerLines": 1
+    },
+    {
+      "task": "sample",
+      "flowBytes": 87,
+      "flowLines": 4,
+      "jsHandlerBytes": 24,
+      "jsHandlerLines": 1
+    },
+    {
+      "task": "cascade",
+      "flowBytes": 113,
+      "flowLines": 5,
+      "jsHandlerBytes": 60,
+      "jsHandlerLines": 1
+    },
+    {
+      "task": "convert",
+      "flowBytes": 100,
+      "flowLines": 4,
+      "jsHandlerBytes": 41,
+      "jsHandlerLines": 1
+    },
+    {
+      "task": "rollback",
+      "flowBytes": 139,
+      "flowLines": 5,
+      "jsHandlerBytes": 108,
+      "jsHandlerLines": 1
+    }
+  ]
+}

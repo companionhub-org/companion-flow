@@ -1,0 +1,45 @@
+{
+  "status": "verified",
+  "scope": "bound-finite-pareto-consistency",
+  "summary": {
+    "termination": "budget-exhausted",
+    "domainSize": 4,
+    "poolSize": 7,
+    "poolCoversGrammar": false,
+    "attempted": 4,
+    "untried": 3,
+    "poolExhausted": false,
+    "ranked": 1,
+    "unscored": 0,
+    "unresolved": 0,
+    "invalidEdits": 0,
+    "duplicates": 0,
+    "frontierSize": 1,
+    "frontierEstablishedInPool": false,
+    "frontierEstablishedInDeclaredGrammar": false,
+    "protectedScenarios": [
+      0
+    ],
+    "targetScenarios": [
+      1,
+      2,
+      3
+    ],
+    "baselineRuns": 4,
+    "candidateRuns": 10,
+    "learnedIndices": [
+      1
+    ],
+    "globalCorrectnessEstablished": false
+  },
+  "referenceCandidateRuns": 16,
+  "frontier": [
+    {
+      "id": 4,
+      "values": [
+        224,
+        24
+      ]
+    }
+  ]
+}

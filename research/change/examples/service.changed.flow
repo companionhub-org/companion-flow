@@ -1,0 +1,3 @@
+signal served = 0
+event ask()
+on ask() { print("request"); after 3 ms { served = (served + 1); print("response"); }; }

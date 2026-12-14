@@ -1,0 +1,15 @@
+{
+  "experiments": 60,
+  "branches": 138,
+  "exactMatches": 60,
+  "counts": {
+    "prefixes": {
+      "complete": 56,
+      "infrastructure-abort": 4
+    },
+    "worlds": {
+      "complete": 104,
+      "infrastructure-abort": 34
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "requirement": "tripleY",
+  "sites": [
+    {
+      "target": {
+        "kind": "expression",
+        "path": [
+          "handlers",
+          0,
+          "body",
+          1,
+          "value"
+        ],
+        "expected": {
+          "op": "*",
+          "left": {
+            "ref": "v"
+          },
+          "right": {
+            "lit": 4
+          }
+        }
+      },
+      "grammar": {
+        "kind": "expression",
+        "references": [
+          "v"
+        ],
+        "literals": [],
+        "operators": [
+          "+"
+        ],
+        "maxNodes": 5
+      },
+      "maxAlternatives": 3
+    },
+    {
+      "target": {
+        "kind": "expression",
+        "path": [
+          "handlers",
+          0,
+          "body",
+          2,
+          "value"
+        ],
+        "expected": {
+          "op": "*",
+          "left": {
+            "ref": "v"
+          },
+          "right": {
+            "lit": 5
+          }
+        }
+      },
+      "grammar": {
+        "kind": "expression",
+        "references": [
+          "v"
+        ],
+        "literals": [],
+        "operators": [
+          "+"
+        ],
+        "maxNodes": 5
+      },
+      "maxAlternatives": 3
+    }
+  ],
+  "maxCandidates": 64,
+  "preserve": [
+    {
+      "scope": "all",
+      "channel": "outputs"
+    }
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "contract": "learn-policy-v1",
+  "publicCases": 64,
+  "generatedCases": 100,
+  "versions": [
+    {
+      "threshold": 2,
+      "cases": 164,
+      "flowPass": 164,
+      "tsPass": 164
+    },
+    {
+      "threshold": 3,
+      "cases": 164,
+      "flowPass": 164,
+      "tsPass": 164
+    }
+  ],
+  "mutants": [
+    {
+      "variant": "duplicate",
+      "flowDetected": 32,
+      "tsDetected": 32,
+      "first": {
+        "index": 0,
+        "actions": [
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 1,
+            "score": 1
+          },
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 2,
+            "score": 1
+          },
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 2,
+            "score": 1
+          },
+          {
+            "kind": "ask"
+          }
+        ],
+        "step": 7,
+        "input": {
+          "kind": "ask"
+        },
+        "expected": {
+          "state": {
+            "level": 3,
+            "progress": 2,
+            "streak": 0,
+            "active": 3,
+            "serial": 3
+          },
+          "output": 3
+        },
+        "actual": {
+          "state": {
+            "level": 3,
+            "progress": 2,
+            "streak": 0,
+            "active": 4,
+            "serial": 4
+          },
+          "output": 4
+        }
+      }
+    },
+    {
+      "variant": "wrong-id",
+      "flowDetected": 38,
+      "tsDetected": 38,
+      "first": {
+        "index": 0,
+        "actions": [
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 1,
+            "score": 1
+          },
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 2,
+            "score": 1
+          },
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 2,
+            "score": 1
+          }
+        ],
+        "step": 6,
+        "input": {
+          "kind": "grade",
+          "id": 2,
+          "score": 1
+        },
+        "expected": {
+          "state": {
+            "level": 3,
+            "progress": 2,
+            "streak": 0,
+            "active": 3,
+            "serial": 3
+          },
+          "output": false
+        },
+        "actual": {
+          "state": {
+            "level": 3,
+            "progress": 3,
+            "streak": 1,
+            "active": 0,
+            "serial": 3
+          },
+          "output": true
+        }
+      }
+    },
+    {
+      "variant": "invalid-score",
+      "flowDetected": 10,
+      "tsDetected": 10,
+      "first": {
+        "index": 4,
+        "actions": [
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 1,
+            "score": 1
+          },
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 2,
+            "score": 1
+          },
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 3,
+            "score": 2
+          }
+        ],
+        "step": 6,
+        "input": {
+          "kind": "grade",
+          "id": 3,
+          "score": 2
+        },
+        "expected": {
+          "state": {
+            "level": 3,
+            "progress": 2,
+            "streak": 0,
+            "active": 3,
+            "serial": 3
+          },
+          "output": false
+        },
+        "actual": {
+          "state": {
+            "level": 2,
+            "progress": 2,
+            "streak": 0,
+            "active": 0,
+            "serial": 3
+          },
+          "output": true
+        }
+      }
+    },
+    {
+      "variant": "lost-progress",
+      "flowDetected": 18,
+      "tsDetected": 18,
+      "first": {
+        "index": 2,
+        "actions": [
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 1,
+            "score": 1
+          },
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 2,
+            "score": 1
+          },
+          {
+            "kind": "grade",
+            "id": 2,
+            "score": 0
+          },
+          {
+            "kind": "cancel",
+            "id": 2
+          },
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 3,
+            "score": 0
+          }
+        ],
+        "step": 8,
+        "input": {
+          "kind": "grade",
+          "id": 3,
+          "score": 0
+        },
+        "expected": {
+          "state": {
+            "level": 2,
+            "progress": 2,
+            "streak": 0,
+            "active": 0,
+            "serial": 3
+          },
+          "output": true
+        },
+        "actual": {
+          "state": {
+            "level": 2,
+            "progress": 1,
+            "streak": 0,
+            "active": 0,
+            "serial": 3
+          },
+          "output": true
+        }
+      }
+    },
+    {
+      "variant": "uncapped",
+      "flowDetected": 3,
+      "tsDetected": 3,
+      "first": {
+        "index": 5,
+        "actions": [
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 1,
+            "score": 1
+          },
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 2,
+            "score": 1
+          },
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 3,
+            "score": 1
+          },
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 4,
+            "score": 1
+          },
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 5,
+            "score": 1
+          },
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 6,
+            "score": 1
+          }
+        ],
+        "step": 12,
+        "input": {
+          "kind": "grade",
+          "id": 6,
+          "score": 1
+        },
+        "expected": {
+          "state": {
+            "level": 4,
+            "progress": 6,
+            "streak": 0,
+            "active": 0,
+            "serial": 6
+          },
+          "output": true
+        },
+        "actual": {
+          "state": {
+            "level": 5,
+            "progress": 6,
+            "streak": 0,
+            "active": 0,
+            "serial": 6
+          },
+          "output": true
+        }
+      }
+    },
+    {
+      "variant": "wrong-cancel",
+      "flowDetected": 10,
+      "tsDetected": 10,
+      "first": {
+        "index": 11,
+        "actions": [
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 1,
+            "score": 1
+          },
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "cancel",
+            "id": 1
+          }
+        ],
+        "step": 5,
+        "input": {
+          "kind": "cancel",
+          "id": 1
+        },
+        "expected": {
+          "state": {
+            "level": 2,
+            "progress": 1,
+            "streak": 1,
+            "active": 2,
+            "serial": 2
+          },
+          "output": false
+        },
+        "actual": {
+          "state": {
+            "level": 2,
+            "progress": 1,
+            "streak": 1,
+            "active": 0,
+            "serial": 2
+          },
+          "output": true
+        }
+      }
+    },
+    {
+      "variant": "missing-output",
+      "flowDetected": 63,
+      "tsDetected": 63,
+      "first": {
+        "index": 0,
+        "actions": [
+          {
+            "kind": "ask"
+          },
+          {
+            "kind": "grade",
+            "id": 1,
+            "score": 1
+          }
+        ],
+        "step": 2,
+        "input": {
+          "kind": "grade",
+          "id": 1,
+          "score": 1
+        },
+        "expected": {
+          "state": {
+            "level": 2,
+            "progress": 1,
+            "streak": 1,
+            "active": 0,
+            "serial": 1
+          },
+          "output": true
+        },
+        "actual": {
+          "state": {
+            "level": 2,
+            "progress": 1,
+            "streak": 1,
+            "active": 0,
+            "serial": 1
+          },
+          "output": null
+        }
+      }
+    }
+  ],
+  "equivalent": {
+    "flowPassed": 64,
+    "domain": 64
+  },
+  "policyChange": {
+    "changed": 33,
+    "unchanged": 31,
+    "progressPreserved": true,
+    "assignmentsAndOutputsPreserved": true,
+    "first": {
+      "i": 0,
+      "diff": {
+        "step": 4,
+        "input": {
+          "kind": "grade",
+          "id": 2,
+          "score": 1
+        },
+        "expected": {
+          "state": {
+            "level": 3,
+            "progress": 2,
+            "streak": 0,
+            "active": 0,
+            "serial": 2
+          },
+          "output": true
+        },
+        "actual": {
+          "state": {
+            "level": 2,
+            "progress": 2,
+            "streak": 2,
+            "active": 0,
+            "serial": 2
+          },
+          "output": true
+        }
+      }
+    }
+  }
+}

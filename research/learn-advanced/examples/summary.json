@@ -1,0 +1,147 @@
+{
+  "policy": {
+    "threshold": 2,
+    "timeout": 4
+  },
+  "parent": {
+    "horizon": 8,
+    "state": {
+      "A": {
+        "active": 1,
+        "deadline": 11,
+        "expired": 0,
+        "level": 2,
+        "progress": 0,
+        "serial": 1,
+        "streak": 0
+      },
+      "B": {
+        "active": 1,
+        "deadline": 12,
+        "expired": 0,
+        "level": 2,
+        "progress": 0,
+        "serial": 1,
+        "streak": 0
+      }
+    },
+    "flow": {
+      "id": "1bd5a64b59cb597e82f04233fbaea47e96250518026bade768b5ebe79f7bf2f8",
+      "bytes": 44796
+    },
+    "ts": {
+      "id": "21905e72a6ff369a3825cf4ab97539d2bd5ef2c90b79ee00bf0380cf86935e5b",
+      "bytes": 2495
+    }
+  },
+  "branches": [
+    {
+      "name": "timely",
+      "suffix": {
+        "horizon": 12,
+        "actions": [
+          {
+            "at": 9,
+            "track": "A",
+            "kind": "grade",
+            "id": 1,
+            "score": 1
+          },
+          {
+            "at": 10,
+            "track": "B",
+            "kind": "grade",
+            "id": 1,
+            "score": 1
+          }
+        ]
+      },
+      "final": {
+        "A": {
+          "active": 0,
+          "deadline": 0,
+          "expired": 0,
+          "level": 2,
+          "progress": 1,
+          "serial": 1,
+          "streak": 1
+        },
+        "B": {
+          "active": 0,
+          "deadline": 0,
+          "expired": 0,
+          "level": 2,
+          "progress": 1,
+          "serial": 1,
+          "streak": 1
+        }
+      },
+      "outputs": [
+        true,
+        true
+      ],
+      "flow": {
+        "id": "8b38762413b65cda47968f5ec085ce269d51b9d04c6784ca92c017dfa24b32db",
+        "bytes": 63540
+      },
+      "ts": {
+        "id": "00fc384f49c5dc4605017f47db5aa6da87f6f2e4bbc076aaf75272dc13551215",
+        "bytes": 3826
+      }
+    },
+    {
+      "name": "late",
+      "suffix": {
+        "horizon": 12,
+        "actions": [
+          {
+            "at": 11,
+            "track": "A",
+            "kind": "grade",
+            "id": 1,
+            "score": 1
+          },
+          {
+            "at": 12,
+            "track": "B",
+            "kind": "grade",
+            "id": 1,
+            "score": 1
+          }
+        ]
+      },
+      "final": {
+        "A": {
+          "active": 0,
+          "deadline": 0,
+          "expired": 1,
+          "level": 2,
+          "progress": 0,
+          "serial": 1,
+          "streak": 0
+        },
+        "B": {
+          "active": 0,
+          "deadline": 0,
+          "expired": 1,
+          "level": 2,
+          "progress": 0,
+          "serial": 1,
+          "streak": 0
+        }
+      },
+      "outputs": [
+        false,
+        false
+      ],
+      "flow": {
+        "id": "955f5684a55ccaf2c98f1901e1b062f6705b91e3255e20061c6e827ba9596e89",
+        "bytes": 63561
+      },
+      "ts": {
+        "id": "3a6d47cbceaca764b4edcebac81415339296c3fd8b159d85e4baf093495d80a0",
+        "bytes": 3833
+      }
+    }
+  ]
+}

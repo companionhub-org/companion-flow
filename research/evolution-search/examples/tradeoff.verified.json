@@ -1,0 +1,19 @@
+{
+  "status": "verified",
+  "scope": "bound-current-policy-and-finite-search",
+  "summary": {
+    "termination": "frontier-established-in-pool",
+    "domainSize": 4,
+    "poolSize": 3,
+    "poolCoversGrammar": true,
+    "attempted": 3,
+    "untried": 0,
+    "unresolved": 0,
+    "duplicates": 0,
+    "rejected": 0,
+    "ranked": 4,
+    "frontierEstablishedInPool": true,
+    "frontierEstablishedInDeclaredGrammar": true,
+    "globalCorrectnessEstablished": false
+  }
+}

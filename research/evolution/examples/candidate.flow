@@ -1,0 +1,1 @@
+signal x=0 event go(n) on go(n){x=n*3 print("done")}

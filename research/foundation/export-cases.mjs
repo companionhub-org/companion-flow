@@ -1,0 +1,10 @@
+import {writeFileSync,mkdirSync} from 'node:fs';
+import {warehouse,service,scheduling,oracleInput} from './cases.mjs';
+import {sites} from '../change/ast.mjs';
+const dir=new URL('./examples/',import.meta.url);mkdirSync(dir,{recursive:true});
+const save=(name,data)=>writeFileSync(new URL(name,dir),JSON.stringify(data,null,2)+'\n');
+for(const [name,s] of Object.entries({warehouse,service,scheduling}))save(`${name}.spec.json`,s);
+save('oracle-input.json',oracleInput);
+const targets=sites(scheduling.baseline);
+const search={requirement:'amount',sites:[{target:targets.find(t=>JSON.stringify(t.path)===JSON.stringify(['handlers',0,'body',1,'value','right'])),grammar:{kind:'expression',references:[],literals:[1,2,3],operators:[],maxNodes:1},maxAlternatives:3},{target:targets.find(t=>t.kind==='duration'),grammar:{kind:'duration',min:1,max:3},maxAlternatives:3}],maxCandidates:64,preserve:[]};
+save('scheduling.request.json',{search,objectives:[{id:'work',direction:'max',aggregate:'sum',metric:{kind:'final',name:'work'}},{id:'latency',direction:'min',aggregate:'max',metric:{kind:'lastOutputTime'}}]});

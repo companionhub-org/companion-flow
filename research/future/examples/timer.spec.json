@@ -1,0 +1,58 @@
+{
+  "version": "flow-exploration-2-preview",
+  "baseline": "signal x=0 event go(n) on go(n){x=n}",
+  "candidate": "signal x=0 event go(n) on go(n){x=n after 20 ms {x=0}}",
+  "prefix": [
+    {
+      "until": 0,
+      "inputs": []
+    }
+  ],
+  "suffix": [
+    {
+      "until": 4,
+      "inputs": []
+    }
+  ],
+  "axes": [
+    {
+      "name": "work",
+      "stage": 0,
+      "choices": [
+        {
+          "label": "go",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "go",
+              "args": [
+                2
+              ],
+              "at": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observe": [
+    "x"
+  ],
+  "requirements": [
+    {
+      "id": "value",
+      "scope": "final",
+      "predicate": {
+        "op": "eq",
+        "left": {
+          "ref": "x"
+        },
+        "right": {
+          "lit": 2
+        }
+      }
+    }
+  ],
+  "maxScenarios": 1,
+  "maxWitnesses": 1
+}

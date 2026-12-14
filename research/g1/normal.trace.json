@@ -1,0 +1,1626 @@
+{
+  "version": "tstm-poc-4",
+  "program": {
+    "signals": {
+      "level": 10,
+      "rate": 2,
+      "scale": 1
+    },
+    "derives": [
+      {
+        "name": "reserve",
+        "expr": {
+          "op": "*",
+          "left": {
+            "ref": "level"
+          },
+          "right": {
+            "ref": "scale"
+          }
+        }
+      },
+      {
+        "name": "low",
+        "expr": {
+          "op": "<",
+          "left": {
+            "ref": "level"
+          },
+          "right": {
+            "lit": 8
+          }
+        }
+      },
+      {
+        "name": "ratio",
+        "expr": {
+          "op": "/",
+          "left": {
+            "lit": 100
+          },
+          "right": {
+            "ref": "level"
+          }
+        }
+      }
+    ],
+    "events": {
+      "refill": [
+        "amount"
+      ],
+      "calibrated": [
+        "id",
+        "ok",
+        "value"
+      ]
+    },
+    "handlers": [
+      {
+        "event": "refill",
+        "body": [
+          {
+            "set": "level",
+            "value": {
+              "op": "+",
+              "left": {
+                "ref": "level"
+              },
+              "right": {
+                "ref": "amount"
+              }
+            }
+          },
+          {
+            "print": {
+              "lit": "refilled"
+            }
+          },
+          {
+            "print": {
+              "ref": "reserve"
+            }
+          }
+        ]
+      },
+      {
+        "event": "calibrated",
+        "body": [
+          {
+            "set": "scale",
+            "value": {
+              "ref": "value"
+            }
+          },
+          {
+            "print": {
+              "ref": "ok"
+            }
+          },
+          {
+            "print": {
+              "ref": "reserve"
+            }
+          }
+        ]
+      }
+    ],
+    "bootstrap": [
+      {
+        "after": 2,
+        "body": [
+          {
+            "set": "level",
+            "value": {
+              "op": "-",
+              "left": {
+                "ref": "level"
+              },
+              "right": {
+                "ref": "rate"
+              }
+            }
+          },
+          {
+            "print": {
+              "ref": "level"
+            }
+          },
+          {
+            "print": {
+              "ref": "low"
+            }
+          }
+        ],
+        "repeat": true
+      },
+      {
+        "after": 4,
+        "body": [
+          {
+            "emit": "refill",
+            "args": [
+              {
+                "lit": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "after": 3,
+        "body": [
+          {
+            "request": "calibrate",
+            "payload": {
+              "ref": "level"
+            },
+            "reply": "calibrated"
+          }
+        ]
+      },
+      {
+        "after": 8,
+        "body": [
+          {
+            "print": {
+              "lit": "checkpoint"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "limits": {
+    "fuel": 100000,
+    "perTransaction": 10000,
+    "queue": 1000,
+    "microstep": 1000,
+    "string": 4096,
+    "journal": 1000,
+    "outputs": 1000,
+    "recordChars": 500000,
+    "historyChars": 8000000,
+    "programChars": 500000,
+    "stateChars": 500000,
+    "pendingEffects": 128,
+    "outputChars": 100000
+  },
+  "capabilities": {
+    "calibrate": "number"
+  },
+  "records": [
+    {
+      "kind": "initialize",
+      "status": "commit",
+      "outputs": [],
+      "state": {
+        "memory": {
+          "level": 10,
+          "rate": 2,
+          "scale": 1
+        },
+        "derived": {
+          "reserve": 10,
+          "low": false,
+          "ratio": 10
+        },
+        "queue": [],
+        "time": [
+          0,
+          0
+        ],
+        "next": 0,
+        "fuel": 99976,
+        "lifecycle": "ready"
+      }
+    },
+    {
+      "kind": "bootstrap",
+      "status": "commit",
+      "outputs": [],
+      "state": {
+        "memory": {
+          "level": 10,
+          "rate": 2,
+          "scale": 1
+        },
+        "derived": {
+          "reserve": 10,
+          "low": false,
+          "ratio": 10
+        },
+        "queue": [
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "set": "level",
+                "value": {
+                  "op": "-",
+                  "left": {
+                    "ref": "level"
+                  },
+                  "right": {
+                    "ref": "rate"
+                  }
+                }
+              },
+              {
+                "print": {
+                  "ref": "level"
+                }
+              },
+              {
+                "print": {
+                  "ref": "low"
+                }
+              }
+            ],
+            "period": 2,
+            "key": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "request": "calibrate",
+                "payload": {
+                  "ref": "level"
+                },
+                "reply": "calibrated"
+              }
+            ],
+            "key": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "emit": "refill",
+                "args": [
+                  {
+                    "lit": 5
+                  }
+                ]
+              }
+            ],
+            "key": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "print": {
+                  "lit": "checkpoint"
+                }
+              }
+            ],
+            "key": [
+              8,
+              0,
+              3
+            ]
+          }
+        ],
+        "time": [
+          0,
+          0
+        ],
+        "next": 4,
+        "fuel": 99946,
+        "lifecycle": "ready"
+      }
+    },
+    {
+      "kind": "transition",
+      "status": "commit",
+      "item": {
+        "kind": "timer",
+        "body": [
+          {
+            "set": "level",
+            "value": {
+              "op": "-",
+              "left": {
+                "ref": "level"
+              },
+              "right": {
+                "ref": "rate"
+              }
+            }
+          },
+          {
+            "print": {
+              "ref": "level"
+            }
+          },
+          {
+            "print": {
+              "ref": "low"
+            }
+          }
+        ],
+        "period": 2,
+        "key": [
+          2,
+          0,
+          0
+        ]
+      },
+      "outputs": [
+        8,
+        false
+      ],
+      "state": {
+        "memory": {
+          "level": 8,
+          "rate": 2,
+          "scale": 1
+        },
+        "derived": {
+          "reserve": 8,
+          "low": false,
+          "ratio": 12.5
+        },
+        "queue": [
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "request": "calibrate",
+                "payload": {
+                  "ref": "level"
+                },
+                "reply": "calibrated"
+              }
+            ],
+            "key": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "emit": "refill",
+                "args": [
+                  {
+                    "lit": 5
+                  }
+                ]
+              }
+            ],
+            "key": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "set": "level",
+                "value": {
+                  "op": "-",
+                  "left": {
+                    "ref": "level"
+                  },
+                  "right": {
+                    "ref": "rate"
+                  }
+                }
+              },
+              {
+                "print": {
+                  "ref": "level"
+                }
+              },
+              {
+                "print": {
+                  "ref": "low"
+                }
+              }
+            ],
+            "period": 2,
+            "key": [
+              4,
+              0,
+              4
+            ]
+          },
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "print": {
+                  "lit": "checkpoint"
+                }
+              }
+            ],
+            "key": [
+              8,
+              0,
+              3
+            ]
+          }
+        ],
+        "time": [
+          2,
+          0
+        ],
+        "next": 5,
+        "fuel": 99885,
+        "lifecycle": "ready"
+      }
+    },
+    {
+      "kind": "transition",
+      "status": "commit",
+      "item": {
+        "kind": "timer",
+        "body": [
+          {
+            "request": "calibrate",
+            "payload": {
+              "ref": "level"
+            },
+            "reply": "calibrated"
+          }
+        ],
+        "key": [
+          3,
+          0,
+          2
+        ]
+      },
+      "outputs": [],
+      "requests": [
+        {
+          "id": 5,
+          "capability": "calibrate",
+          "payload": 8,
+          "reply": "calibrated",
+          "status": "pending"
+        }
+      ],
+      "state": {
+        "memory": {
+          "level": 8,
+          "rate": 2,
+          "scale": 1
+        },
+        "derived": {
+          "reserve": 8,
+          "low": false,
+          "ratio": 12.5
+        },
+        "queue": [
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "emit": "refill",
+                "args": [
+                  {
+                    "lit": 5
+                  }
+                ]
+              }
+            ],
+            "key": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "set": "level",
+                "value": {
+                  "op": "-",
+                  "left": {
+                    "ref": "level"
+                  },
+                  "right": {
+                    "ref": "rate"
+                  }
+                }
+              },
+              {
+                "print": {
+                  "ref": "level"
+                }
+              },
+              {
+                "print": {
+                  "ref": "low"
+                }
+              }
+            ],
+            "period": 2,
+            "key": [
+              4,
+              0,
+              4
+            ]
+          },
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "print": {
+                  "lit": "checkpoint"
+                }
+              }
+            ],
+            "key": [
+              8,
+              0,
+              3
+            ]
+          }
+        ],
+        "time": [
+          3,
+          0
+        ],
+        "next": 6,
+        "fuel": 99861,
+        "lifecycle": "ready",
+        "pending": [
+          {
+            "id": 5,
+            "capability": "calibrate",
+            "payload": 8,
+            "reply": "calibrated",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "boundary",
+      "status": "accepted",
+      "action": {
+        "kind": "respond",
+        "id": 5,
+        "ok": true,
+        "value": 3,
+        "at": 4
+      },
+      "state": {
+        "memory": {
+          "level": 8,
+          "rate": 2,
+          "scale": 1
+        },
+        "derived": {
+          "reserve": 8,
+          "low": false,
+          "ratio": 12.5
+        },
+        "queue": [
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "emit": "refill",
+                "args": [
+                  {
+                    "lit": 5
+                  }
+                ]
+              }
+            ],
+            "key": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "set": "level",
+                "value": {
+                  "op": "-",
+                  "left": {
+                    "ref": "level"
+                  },
+                  "right": {
+                    "ref": "rate"
+                  }
+                }
+              },
+              {
+                "print": {
+                  "ref": "level"
+                }
+              },
+              {
+                "print": {
+                  "ref": "low"
+                }
+              }
+            ],
+            "period": 2,
+            "key": [
+              4,
+              0,
+              4
+            ]
+          },
+          {
+            "kind": "result",
+            "id": 5,
+            "ok": true,
+            "value": 3,
+            "key": [
+              4,
+              0,
+              6
+            ]
+          },
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "print": {
+                  "lit": "checkpoint"
+                }
+              }
+            ],
+            "key": [
+              8,
+              0,
+              3
+            ]
+          }
+        ],
+        "time": [
+          3,
+          0
+        ],
+        "next": 7,
+        "fuel": 99852,
+        "lifecycle": "ready",
+        "pending": [
+          {
+            "id": 5,
+            "capability": "calibrate",
+            "payload": 8,
+            "reply": "calibrated",
+            "status": "responded"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "transition",
+      "status": "commit",
+      "item": {
+        "kind": "timer",
+        "body": [
+          {
+            "emit": "refill",
+            "args": [
+              {
+                "lit": 5
+              }
+            ]
+          }
+        ],
+        "key": [
+          4,
+          0,
+          1
+        ]
+      },
+      "outputs": [],
+      "state": {
+        "memory": {
+          "level": 8,
+          "rate": 2,
+          "scale": 1
+        },
+        "derived": {
+          "reserve": 8,
+          "low": false,
+          "ratio": 12.5
+        },
+        "queue": [
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "set": "level",
+                "value": {
+                  "op": "-",
+                  "left": {
+                    "ref": "level"
+                  },
+                  "right": {
+                    "ref": "rate"
+                  }
+                }
+              },
+              {
+                "print": {
+                  "ref": "level"
+                }
+              },
+              {
+                "print": {
+                  "ref": "low"
+                }
+              }
+            ],
+            "period": 2,
+            "key": [
+              4,
+              0,
+              4
+            ]
+          },
+          {
+            "kind": "result",
+            "id": 5,
+            "ok": true,
+            "value": 3,
+            "key": [
+              4,
+              0,
+              6
+            ]
+          },
+          {
+            "kind": "event",
+            "name": "refill",
+            "args": [
+              5
+            ],
+            "key": [
+              4,
+              1,
+              7
+            ]
+          },
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "print": {
+                  "lit": "checkpoint"
+                }
+              }
+            ],
+            "key": [
+              8,
+              0,
+              3
+            ]
+          }
+        ],
+        "time": [
+          4,
+          0
+        ],
+        "next": 8,
+        "fuel": 99824,
+        "lifecycle": "ready",
+        "pending": [
+          {
+            "id": 5,
+            "capability": "calibrate",
+            "payload": 8,
+            "reply": "calibrated",
+            "status": "responded"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "transition",
+      "status": "commit",
+      "item": {
+        "kind": "timer",
+        "body": [
+          {
+            "set": "level",
+            "value": {
+              "op": "-",
+              "left": {
+                "ref": "level"
+              },
+              "right": {
+                "ref": "rate"
+              }
+            }
+          },
+          {
+            "print": {
+              "ref": "level"
+            }
+          },
+          {
+            "print": {
+              "ref": "low"
+            }
+          }
+        ],
+        "period": 2,
+        "key": [
+          4,
+          0,
+          4
+        ]
+      },
+      "outputs": [
+        6,
+        true
+      ],
+      "state": {
+        "memory": {
+          "level": 6,
+          "rate": 2,
+          "scale": 1
+        },
+        "derived": {
+          "reserve": 6,
+          "low": true,
+          "ratio": 16.666666666666668
+        },
+        "queue": [
+          {
+            "kind": "result",
+            "id": 5,
+            "ok": true,
+            "value": 3,
+            "key": [
+              4,
+              0,
+              6
+            ]
+          },
+          {
+            "kind": "event",
+            "name": "refill",
+            "args": [
+              5
+            ],
+            "key": [
+              4,
+              1,
+              7
+            ]
+          },
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "set": "level",
+                "value": {
+                  "op": "-",
+                  "left": {
+                    "ref": "level"
+                  },
+                  "right": {
+                    "ref": "rate"
+                  }
+                }
+              },
+              {
+                "print": {
+                  "ref": "level"
+                }
+              },
+              {
+                "print": {
+                  "ref": "low"
+                }
+              }
+            ],
+            "period": 2,
+            "key": [
+              6,
+              0,
+              8
+            ]
+          },
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "print": {
+                  "lit": "checkpoint"
+                }
+              }
+            ],
+            "key": [
+              8,
+              0,
+              3
+            ]
+          }
+        ],
+        "time": [
+          4,
+          0
+        ],
+        "next": 9,
+        "fuel": 99762,
+        "lifecycle": "ready",
+        "pending": [
+          {
+            "id": 5,
+            "capability": "calibrate",
+            "payload": 8,
+            "reply": "calibrated",
+            "status": "responded"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "transition",
+      "status": "commit",
+      "item": {
+        "kind": "result",
+        "id": 5,
+        "ok": true,
+        "value": 3,
+        "key": [
+          4,
+          0,
+          6
+        ]
+      },
+      "outputs": [
+        true,
+        18
+      ],
+      "state": {
+        "memory": {
+          "level": 6,
+          "rate": 2,
+          "scale": 3
+        },
+        "derived": {
+          "reserve": 18,
+          "low": true,
+          "ratio": 16.666666666666668
+        },
+        "queue": [
+          {
+            "kind": "event",
+            "name": "refill",
+            "args": [
+              5
+            ],
+            "key": [
+              4,
+              1,
+              7
+            ]
+          },
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "set": "level",
+                "value": {
+                  "op": "-",
+                  "left": {
+                    "ref": "level"
+                  },
+                  "right": {
+                    "ref": "rate"
+                  }
+                }
+              },
+              {
+                "print": {
+                  "ref": "level"
+                }
+              },
+              {
+                "print": {
+                  "ref": "low"
+                }
+              }
+            ],
+            "period": 2,
+            "key": [
+              6,
+              0,
+              8
+            ]
+          },
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "print": {
+                  "lit": "checkpoint"
+                }
+              }
+            ],
+            "key": [
+              8,
+              0,
+              3
+            ]
+          }
+        ],
+        "time": [
+          4,
+          0
+        ],
+        "next": 9,
+        "fuel": 99721,
+        "lifecycle": "ready",
+        "pending": []
+      }
+    },
+    {
+      "kind": "transition",
+      "status": "commit",
+      "item": {
+        "kind": "event",
+        "name": "refill",
+        "args": [
+          5
+        ],
+        "key": [
+          4,
+          1,
+          7
+        ]
+      },
+      "outputs": [
+        "refilled",
+        33
+      ],
+      "state": {
+        "memory": {
+          "level": 11,
+          "rate": 2,
+          "scale": 3
+        },
+        "derived": {
+          "reserve": 33,
+          "low": false,
+          "ratio": 9.090909090909092
+        },
+        "queue": [
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "set": "level",
+                "value": {
+                  "op": "-",
+                  "left": {
+                    "ref": "level"
+                  },
+                  "right": {
+                    "ref": "rate"
+                  }
+                }
+              },
+              {
+                "print": {
+                  "ref": "level"
+                }
+              },
+              {
+                "print": {
+                  "ref": "low"
+                }
+              }
+            ],
+            "period": 2,
+            "key": [
+              6,
+              0,
+              8
+            ]
+          },
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "print": {
+                  "lit": "checkpoint"
+                }
+              }
+            ],
+            "key": [
+              8,
+              0,
+              3
+            ]
+          }
+        ],
+        "time": [
+          4,
+          1
+        ],
+        "next": 9,
+        "fuel": 99664,
+        "lifecycle": "ready",
+        "pending": []
+      }
+    },
+    {
+      "kind": "transition",
+      "status": "commit",
+      "item": {
+        "kind": "timer",
+        "body": [
+          {
+            "set": "level",
+            "value": {
+              "op": "-",
+              "left": {
+                "ref": "level"
+              },
+              "right": {
+                "ref": "rate"
+              }
+            }
+          },
+          {
+            "print": {
+              "ref": "level"
+            }
+          },
+          {
+            "print": {
+              "ref": "low"
+            }
+          }
+        ],
+        "period": 2,
+        "key": [
+          6,
+          0,
+          8
+        ]
+      },
+      "outputs": [
+        9,
+        false
+      ],
+      "state": {
+        "memory": {
+          "level": 9,
+          "rate": 2,
+          "scale": 3
+        },
+        "derived": {
+          "reserve": 27,
+          "low": false,
+          "ratio": 11.11111111111111
+        },
+        "queue": [
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "print": {
+                  "lit": "checkpoint"
+                }
+              }
+            ],
+            "key": [
+              8,
+              0,
+              3
+            ]
+          },
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "set": "level",
+                "value": {
+                  "op": "-",
+                  "left": {
+                    "ref": "level"
+                  },
+                  "right": {
+                    "ref": "rate"
+                  }
+                }
+              },
+              {
+                "print": {
+                  "ref": "level"
+                }
+              },
+              {
+                "print": {
+                  "ref": "low"
+                }
+              }
+            ],
+            "period": 2,
+            "key": [
+              8,
+              0,
+              9
+            ]
+          }
+        ],
+        "time": [
+          6,
+          0
+        ],
+        "next": 10,
+        "fuel": 99609,
+        "lifecycle": "ready",
+        "pending": []
+      }
+    },
+    {
+      "kind": "transition",
+      "status": "commit",
+      "item": {
+        "kind": "timer",
+        "body": [
+          {
+            "print": {
+              "lit": "checkpoint"
+            }
+          }
+        ],
+        "key": [
+          8,
+          0,
+          3
+        ]
+      },
+      "outputs": [
+        "checkpoint"
+      ],
+      "state": {
+        "memory": {
+          "level": 9,
+          "rate": 2,
+          "scale": 3
+        },
+        "derived": {
+          "reserve": 27,
+          "low": false,
+          "ratio": 11.11111111111111
+        },
+        "queue": [
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "set": "level",
+                "value": {
+                  "op": "-",
+                  "left": {
+                    "ref": "level"
+                  },
+                  "right": {
+                    "ref": "rate"
+                  }
+                }
+              },
+              {
+                "print": {
+                  "ref": "level"
+                }
+              },
+              {
+                "print": {
+                  "ref": "low"
+                }
+              }
+            ],
+            "period": 2,
+            "key": [
+              8,
+              0,
+              9
+            ]
+          }
+        ],
+        "time": [
+          8,
+          0
+        ],
+        "next": 10,
+        "fuel": 99590,
+        "lifecycle": "ready",
+        "pending": []
+      }
+    },
+    {
+      "kind": "transition",
+      "status": "commit",
+      "item": {
+        "kind": "timer",
+        "body": [
+          {
+            "set": "level",
+            "value": {
+              "op": "-",
+              "left": {
+                "ref": "level"
+              },
+              "right": {
+                "ref": "rate"
+              }
+            }
+          },
+          {
+            "print": {
+              "ref": "level"
+            }
+          },
+          {
+            "print": {
+              "ref": "low"
+            }
+          }
+        ],
+        "period": 2,
+        "key": [
+          8,
+          0,
+          9
+        ]
+      },
+      "outputs": [
+        7,
+        true
+      ],
+      "state": {
+        "memory": {
+          "level": 7,
+          "rate": 2,
+          "scale": 3
+        },
+        "derived": {
+          "reserve": 21,
+          "low": true,
+          "ratio": 14.285714285714286
+        },
+        "queue": [
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "set": "level",
+                "value": {
+                  "op": "-",
+                  "left": {
+                    "ref": "level"
+                  },
+                  "right": {
+                    "ref": "rate"
+                  }
+                }
+              },
+              {
+                "print": {
+                  "ref": "level"
+                }
+              },
+              {
+                "print": {
+                  "ref": "low"
+                }
+              }
+            ],
+            "period": 2,
+            "key": [
+              10,
+              0,
+              10
+            ]
+          }
+        ],
+        "time": [
+          8,
+          0
+        ],
+        "next": 11,
+        "fuel": 99537,
+        "lifecycle": "ready",
+        "pending": []
+      }
+    },
+    {
+      "kind": "transition",
+      "status": "commit",
+      "item": {
+        "kind": "timer",
+        "body": [
+          {
+            "set": "level",
+            "value": {
+              "op": "-",
+              "left": {
+                "ref": "level"
+              },
+              "right": {
+                "ref": "rate"
+              }
+            }
+          },
+          {
+            "print": {
+              "ref": "level"
+            }
+          },
+          {
+            "print": {
+              "ref": "low"
+            }
+          }
+        ],
+        "period": 2,
+        "key": [
+          10,
+          0,
+          10
+        ]
+      },
+      "outputs": [
+        5,
+        true
+      ],
+      "state": {
+        "memory": {
+          "level": 5,
+          "rate": 2,
+          "scale": 3
+        },
+        "derived": {
+          "reserve": 15,
+          "low": true,
+          "ratio": 20
+        },
+        "queue": [
+          {
+            "kind": "timer",
+            "body": [
+              {
+                "set": "level",
+                "value": {
+                  "op": "-",
+                  "left": {
+                    "ref": "level"
+                  },
+                  "right": {
+                    "ref": "rate"
+                  }
+                }
+              },
+              {
+                "print": {
+                  "ref": "level"
+                }
+              },
+              {
+                "print": {
+                  "ref": "low"
+                }
+              }
+            ],
+            "period": 2,
+            "key": [
+              12,
+              0,
+              11
+            ]
+          }
+        ],
+        "time": [
+          10,
+          0
+        ],
+        "next": 12,
+        "fuel": 99484,
+        "lifecycle": "ready",
+        "pending": []
+      }
+    }
+  ],
+  "actions": [
+    {
+      "kind": "runUntil",
+      "horizon": 3
+    },
+    {
+      "kind": "respond",
+      "id": 5,
+      "ok": true,
+      "value": 3,
+      "at": 4
+    },
+    {
+      "kind": "runUntil",
+      "horizon": 10
+    }
+  ],
+  "finalState": {
+    "memory": {
+      "level": 5,
+      "rate": 2,
+      "scale": 3
+    },
+    "derived": {
+      "reserve": 15,
+      "low": true,
+      "ratio": 20
+    },
+    "queue": [
+      {
+        "kind": "timer",
+        "body": [
+          {
+            "set": "level",
+            "value": {
+              "op": "-",
+              "left": {
+                "ref": "level"
+              },
+              "right": {
+                "ref": "rate"
+              }
+            }
+          },
+          {
+            "print": {
+              "ref": "level"
+            }
+          },
+          {
+            "print": {
+              "ref": "low"
+            }
+          }
+        ],
+        "period": 2,
+        "key": [
+          12,
+          0,
+          11
+        ]
+      }
+    ],
+    "time": [
+      10,
+      0
+    ],
+    "next": 12,
+    "fuel": 99484,
+    "lifecycle": "ready",
+    "pending": []
+  }
+}

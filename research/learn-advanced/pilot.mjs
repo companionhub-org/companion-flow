@@ -1,0 +1,11 @@
+import {execFileSync} from 'node:child_process';import {fileURLToPath} from 'node:url';import {isDeepStrictEqual as eq} from 'node:util';
+import {cases,early,late,generated,mutants,policies} from './cases.mjs';import * as flow from './flow.mjs';import * as ts from './ordinary.js';
+export const oracle=(cases,policy)=>JSON.parse(execFileSync('python3',[fileURLToPath(new URL('./oracle.py',import.meta.url))],{input:JSON.stringify({cases,policy}),encoding:'utf8',maxBuffer:32_000_000}));
+export function firstDiff(expected,actual){for(let i=0;i<Math.max(expected.length,actual.length);i++)if(!eq(expected[i],actual[i]))return {at:i+1,expected:expected[i]??null,actual:actual[i]??null};return null;}
+export function evaluate(){const result={version:'learn-advanced-pilot-1',publicCases:cases.length,generatedCases:generated.length,versions:[],mutants:[],policyChanges:[]};const all=[...cases,...generated],baseline=oracle(cases,policies[0]);
+ for(const policy of policies){const expected=oracle(all,policy);let flowPass=0,tsPass=0;for(let i=0;i<all.length;i++){if(!firstDiff(expected[i],flow.run(all[i],policy)))flowPass++;if(!firstDiff(expected[i],ts.run(all[i],policy)))tsPass++;}result.versions.push({policy,cases:all.length,flowPass,tsPass});}
+ for(const variant of mutants){const row={variant,flowDetected:0,tsDetected:0,first:null};for(let i=0;i<cases.length;i++){const a=firstDiff(baseline[i],flow.run(cases[i],policies[0],variant));const b=firstDiff(baseline[i],ts.run(cases[i],policies[0],variant));if(a){row.flowDetected++;if(!row.first)row.first={case:i,...a};}if(b)row.tsDetected++;}result.mutants.push(row);}
+ for(const policy of policies.slice(1)){const next=oracle(cases,policy);let changes=0;for(let i=0;i<cases.length;i++)if(firstDiff(baseline[i],next[i]))changes++;result.policyChanges.push({policy,changed:changes,unchanged:cases.length-changes});}
+ return result;}
+export function flowShared(policy=policies[0]){return early.flatMap(a=>{const parent=flow.session({horizon:8,actions:a},policy);return late.map(b=>flow.project(flow.finish(parent.forkAtBarrier(flow.plan({horizon:20,actions:b},8)))));});}
+export function tsShared(policy=policies[0]){return early.flatMap(a=>{const rows=ts.run({horizon:8,actions:a},policy);return late.map(b=>[...rows,...ts.run({horizon:20,actions:b},policy,'normal',8,rows.at(-1).state)]);});}

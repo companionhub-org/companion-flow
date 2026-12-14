@@ -1,0 +1,44 @@
+{
+  "status": "verified",
+  "scope": "finite-experiment-consistency",
+  "summary": {
+    "domainSize": 6,
+    "visited": 6,
+    "unvisited": 0,
+    "enumerationComplete": true,
+    "interestingScenarios": 6,
+    "witnessesRetained": 3,
+    "witnessesOmitted": 3,
+    "baseline": {
+      "visited": 6,
+      "branchesExecuted": 6,
+      "complete": 6,
+      "faulted": 0,
+      "rejected": 0,
+      "archiveAbort": 0,
+      "violating": 2,
+      "passing": 3,
+      "verdict": "violations-found"
+    },
+    "candidate": {
+      "visited": 6,
+      "branchesExecuted": 6,
+      "complete": 6,
+      "faulted": 0,
+      "rejected": 0,
+      "archiveAbort": 0,
+      "violating": 6,
+      "passing": 0,
+      "verdict": "violations-found"
+    },
+    "comparison": {
+      "unchanged": 2,
+      "changed": 4,
+      "indeterminate": 0,
+      "newViolationScenarios": 4,
+      "resolvedViolationScenarios": 0,
+      "newExecutionFailures": 0,
+      "resolvedExecutionFailures": 0
+    }
+  }
+}

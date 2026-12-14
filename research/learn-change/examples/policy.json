@@ -1,0 +1,261 @@
+{
+  "spec": {
+    "version": "flow-exploration-3-preview",
+    "baseline": "signal pendingA=0 signal pendingB=0 signal doneA=0 signal doneB=0\n event submitA() event submitB() event auditA() event auditB()\n on submitA(){pendingA=pendingA+1 print(\"requestA\") after 2 ms {pendingA=pendingA-1 doneA=doneA+1 print(\"doneA\")}}\n on submitB(){pendingB=pendingB+1 print(\"requestB\") after 2 ms {pendingB=pendingB-1 doneB=doneB+1 print(\"doneB\")}}\n on auditA(){print(doneA)} on auditB(){print(doneB)}",
+    "prefix": [
+      {
+        "until": 0,
+        "inputs": []
+      }
+    ],
+    "suffix": [
+      {
+        "until": 12,
+        "inputs": []
+      }
+    ],
+    "axes": [
+      {
+        "name": "arrival",
+        "stage": 0,
+        "choices": [
+          {
+            "label": "case0",
+            "inputs": [
+              {
+                "kind": "inject",
+                "name": "submitA",
+                "args": [],
+                "at": 1
+              }
+            ]
+          },
+          {
+            "label": "case1",
+            "inputs": [
+              {
+                "kind": "inject",
+                "name": "submitB",
+                "args": [],
+                "at": 1
+              }
+            ]
+          },
+          {
+            "label": "case2",
+            "inputs": [
+              {
+                "kind": "inject",
+                "name": "submitA",
+                "args": [],
+                "at": 1
+              },
+              {
+                "kind": "inject",
+                "name": "submitB",
+                "args": [],
+                "at": 1
+              }
+            ]
+          },
+          {
+            "label": "case3",
+            "inputs": [
+              {
+                "kind": "inject",
+                "name": "submitB",
+                "args": [],
+                "at": 1
+              },
+              {
+                "kind": "inject",
+                "name": "submitA",
+                "args": [],
+                "at": 1
+              }
+            ]
+          },
+          {
+            "label": "case4",
+            "inputs": [
+              {
+                "kind": "inject",
+                "name": "submitA",
+                "args": [],
+                "at": 1
+              },
+              {
+                "kind": "inject",
+                "name": "submitB",
+                "args": [],
+                "at": 6
+              }
+            ]
+          },
+          {
+            "label": "case5",
+            "inputs": [
+              {
+                "kind": "inject",
+                "name": "submitB",
+                "args": [],
+                "at": 1
+              },
+              {
+                "kind": "inject",
+                "name": "submitA",
+                "args": [],
+                "at": 6
+              }
+            ]
+          },
+          {
+            "label": "case6",
+            "inputs": [
+              {
+                "kind": "inject",
+                "name": "submitA",
+                "args": [],
+                "at": 1
+              },
+              {
+                "kind": "inject",
+                "name": "submitA",
+                "args": [],
+                "at": 2
+              }
+            ]
+          },
+          {
+            "label": "case7",
+            "inputs": [
+              {
+                "kind": "inject",
+                "name": "submitB",
+                "args": [],
+                "at": 1
+              },
+              {
+                "kind": "inject",
+                "name": "submitB",
+                "args": [],
+                "at": 2
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "observe": [
+      "pendingA",
+      "pendingB",
+      "doneA",
+      "doneB"
+    ],
+    "requirements": [
+      {
+        "id": "nonnegative",
+        "scope": "always_state",
+        "from": 0,
+        "through": 12,
+        "predicate": {
+          "all": [
+            {
+              "op": "gte",
+              "left": {
+                "ref": "pendingA"
+              },
+              "right": {
+                "lit": 0
+              }
+            },
+            {
+              "op": "gte",
+              "left": {
+                "ref": "pendingB"
+              },
+              "right": {
+                "lit": 0
+              }
+            },
+            {
+              "op": "gte",
+              "left": {
+                "ref": "doneA"
+              },
+              "right": {
+                "lit": 0
+              }
+            },
+            {
+              "op": "gte",
+              "left": {
+                "ref": "doneB"
+              },
+              "right": {
+                "lit": 0
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "drained",
+        "scope": "final",
+        "predicate": {
+          "quiescent": true
+        }
+      },
+      {
+        "id": "responseA",
+        "scope": "response",
+        "from": 0,
+        "through": 8,
+        "within": 3,
+        "trigger": "requestA",
+        "response": "doneA"
+      },
+      {
+        "id": "responseB",
+        "scope": "response",
+        "from": 0,
+        "through": 8,
+        "within": 3,
+        "trigger": "requestB",
+        "response": "doneB"
+      }
+    ],
+    "maxScenarios": 8,
+    "maxWitnesses": 1
+  },
+  "preserve": [
+    "final",
+    "outputValues"
+  ],
+  "future": {
+    "rules": [
+      "queue",
+      "effects",
+      "obligations",
+      "candidate-drained"
+    ],
+    "probes": [
+      {
+        "id": "auditA",
+        "stages": [
+          {
+            "until": 14,
+            "inputs": [
+              {
+                "kind": "inject",
+                "name": "auditA",
+                "args": [],
+                "at": 13
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+signal active = 0
+event act(n)
+on act(n) { active = active + 1 after 5 ms { active = active - 1 print(active) } }

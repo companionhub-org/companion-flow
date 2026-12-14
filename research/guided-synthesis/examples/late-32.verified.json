@@ -1,0 +1,57 @@
+{
+  "status": "verified",
+  "scope": "bound-guided-and-exhaustive-consistency",
+  "summary": {
+    "termination": "accepted-in-finite-domain",
+    "grammarSize": 4,
+    "attempted": 3,
+    "untried": 1,
+    "searchComplete": false,
+    "unresolved": 0,
+    "domainSize": 32,
+    "protectedScenarios": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "targetScenarios": [
+      31
+    ],
+    "selected": "candidate_3",
+    "baselineRuns": 32,
+    "candidateRuns": 66,
+    "learnedIndices": [
+      31
+    ],
+    "globalCorrectnessEstablished": false
+  },
+  "referenceTermination": "accepted-in-finite-domain"
+}

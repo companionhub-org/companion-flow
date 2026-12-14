@@ -1,0 +1,72 @@
+{
+  "version": "flow-exploration-2-preview",
+  "baseline": "signal x=0 signal amount=0 event go(n) on go(n){amount=n after 4 ms {x=0-amount print(x)}}",
+  "prefix": [
+    {
+      "until": 0,
+      "inputs": []
+    }
+  ],
+  "suffix": [
+    {
+      "until": 6,
+      "inputs": []
+    }
+  ],
+  "axes": [
+    {
+      "name": "arrival",
+      "stage": 0,
+      "choices": [
+        {
+          "label": "early",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "go",
+              "args": [
+                2
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "late",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "go",
+              "args": [
+                2
+              ],
+              "at": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observe": [
+    "x",
+    "amount"
+  ],
+  "requirements": [
+    {
+      "id": "nonnegative",
+      "scope": "final",
+      "predicate": {
+        "op": "gte",
+        "left": {
+          "ref": "x"
+        },
+        "right": {
+          "lit": 0
+        }
+      }
+    }
+  ],
+  "maxScenarios": 2,
+  "maxWitnesses": 1,
+  "candidate": "signal x = 0\nsignal amount = 0\nevent go(n)\non go(n) { amount = n; after 4 ms { x = amount; print(x); }; }\n"
+}

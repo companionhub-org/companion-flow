@@ -1,0 +1,8 @@
+{
+  "capabilities": {"calibrate": "number"},
+  "actions": [
+    {"kind": "runUntil", "horizon": 5},
+    {"kind": "respond", "id": 2, "ok": true, "value": 23, "at": 8},
+    {"kind": "runUntil", "horizon": 10}
+  ]
+}

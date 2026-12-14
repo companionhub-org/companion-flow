@@ -1,0 +1,27 @@
+signal level = 10
+signal rate = 2
+signal scale = 1
+derive reserve = level * scale
+derive low = level < 8
+derive ratio = 100 / level
+
+event refill(amount)
+event calibrated(id, ok, value)
+on refill(amount) {
+    level = level + amount
+    print("refilled")
+    print(reserve)
+}
+on calibrated(id, ok, value) {
+    scale = value
+    print(ok)
+    print(reserve)
+}
+every 2 ms {
+    level = level - rate
+    print(level)
+    print(low)
+}
+after 4 ms { emit refill(5) }
+after 3 ms { request calibrate(level) then calibrated }
+after 8 ms { print("checkpoint") }

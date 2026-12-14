@@ -1,0 +1,24 @@
+{
+  "status": "verified",
+  "scope": "finite-experiment-consistency",
+  "summary": {
+    "domainSize": 16,
+    "visited": 16,
+    "unvisited": 0,
+    "enumerationComplete": true,
+    "interestingScenarios": 13,
+    "witnessesRetained": 3,
+    "witnessesOmitted": 10,
+    "baseline": {
+      "visited": 16,
+      "branchesExecuted": 16,
+      "complete": 10,
+      "faulted": 5,
+      "rejected": 1,
+      "archiveAbort": 0,
+      "violating": 7,
+      "passing": 3,
+      "verdict": "violations-found"
+    }
+  }
+}

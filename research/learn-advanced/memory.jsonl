@@ -1,0 +1,4 @@
+{"mode":"ts","cases":64,"peakRSSKiB":28660}
+{"mode":"flow","cases":64,"peakRSSKiB":75244}
+{"mode":"tsJournal","cases":64,"peakRSSKiB":36340}
+{"mode":"flowJournal","cases":64,"peakRSSKiB":108552}

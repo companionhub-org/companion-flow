@@ -1,0 +1,748 @@
+{
+  "id": 7,
+  "index": 1,
+  "source": "signal x = 0\nsignal y = 0\nevent go(v)\non go(v) { x = v; y = v; print(\"request\"); after 1 ms { print(\"response\"); }; }\n",
+  "before": {
+    "trace": {
+      "version": "tstm-batch-1-preview",
+      "program": {
+        "signals": {
+          "x": 0,
+          "y": 0
+        },
+        "derives": [],
+        "events": {
+          "go": [
+            "v"
+          ]
+        },
+        "handlers": [
+          {
+            "event": "go",
+            "body": [
+              {
+                "set": "x",
+                "value": {
+                  "ref": "v"
+                }
+              },
+              {
+                "set": "y",
+                "value": {
+                  "op": "*",
+                  "left": {
+                    "ref": "v"
+                  },
+                  "right": {
+                    "lit": 2
+                  }
+                }
+              },
+              {
+                "print": {
+                  "lit": "request"
+                }
+              },
+              {
+                "after": 4,
+                "body": [
+                  {
+                    "print": {
+                      "lit": "response"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "bootstrap": []
+      },
+      "limits": {
+        "fuel": 100000,
+        "perTransaction": 10000,
+        "queue": 1000,
+        "microstep": 1000,
+        "string": 4096,
+        "journal": 256,
+        "outputs": 1000,
+        "recordChars": 100000,
+        "historyChars": 1000000,
+        "programChars": 100000,
+        "stateChars": 100000,
+        "pendingEffects": 128,
+        "outputChars": 100000
+      },
+      "capabilities": {},
+      "records": [
+        {
+          "kind": "initialize",
+          "status": "commit",
+          "outputs": [],
+          "state": {
+            "memory": {
+              "x": 0,
+              "y": 0
+            },
+            "derived": {},
+            "queue": [],
+            "time": [
+              0,
+              0
+            ],
+            "next": 0,
+            "fuel": 99995,
+            "lifecycle": "ready"
+          }
+        },
+        {
+          "kind": "bootstrap",
+          "status": "commit",
+          "outputs": [],
+          "state": {
+            "memory": {
+              "x": 0,
+              "y": 0
+            },
+            "derived": {},
+            "queue": [],
+            "time": [
+              0,
+              0
+            ],
+            "next": 0,
+            "fuel": 99990,
+            "lifecycle": "ready"
+          }
+        },
+        {
+          "kind": "boundary",
+          "status": "accepted",
+          "action": {
+            "kind": "inject",
+            "name": "go",
+            "args": [
+              3
+            ],
+            "at": 2
+          },
+          "state": {
+            "memory": {
+              "x": 0,
+              "y": 0
+            },
+            "derived": {},
+            "queue": [
+              {
+                "kind": "event",
+                "name": "go",
+                "args": [
+                  3
+                ],
+                "key": [
+                  2,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "time": [
+              0,
+              0
+            ],
+            "next": 1,
+            "fuel": 99987,
+            "lifecycle": "ready"
+          }
+        },
+        {
+          "kind": "transition",
+          "status": "commit",
+          "item": {
+            "kind": "event",
+            "name": "go",
+            "args": [
+              3
+            ],
+            "key": [
+              2,
+              0,
+              0
+            ]
+          },
+          "outputs": [
+            "request"
+          ],
+          "state": {
+            "memory": {
+              "x": 3,
+              "y": 6
+            },
+            "derived": {},
+            "queue": [
+              {
+                "kind": "timer",
+                "body": [
+                  {
+                    "print": {
+                      "lit": "response"
+                    }
+                  }
+                ],
+                "key": [
+                  6,
+                  0,
+                  1
+                ]
+              }
+            ],
+            "time": [
+              2,
+              0
+            ],
+            "next": 2,
+            "fuel": 99962,
+            "lifecycle": "ready"
+          }
+        },
+        {
+          "kind": "transition",
+          "status": "commit",
+          "item": {
+            "kind": "timer",
+            "body": [
+              {
+                "print": {
+                  "lit": "response"
+                }
+              }
+            ],
+            "key": [
+              6,
+              0,
+              1
+            ]
+          },
+          "outputs": [
+            "response"
+          ],
+          "state": {
+            "memory": {
+              "x": 3,
+              "y": 6
+            },
+            "derived": {},
+            "queue": [],
+            "time": [
+              6,
+              0
+            ],
+            "next": 2,
+            "fuel": 99954,
+            "lifecycle": "ready"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "kind": "inject",
+          "name": "go",
+          "args": [
+            3
+          ],
+          "at": 2
+        }
+      ],
+      "finalState": {
+        "memory": {
+          "x": 3,
+          "y": 6
+        },
+        "derived": {},
+        "queue": [],
+        "time": [
+          6,
+          0
+        ],
+        "next": 2,
+        "fuel": 99954,
+        "lifecycle": "ready"
+      },
+      "plan": [
+        {
+          "until": 0,
+          "inputs": []
+        },
+        {
+          "until": 8,
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "go",
+              "args": [
+                3
+              ],
+              "at": 2
+            }
+          ]
+        }
+      ],
+      "position": {
+        "stage": 2,
+        "input": 0,
+        "frontier": 8,
+        "progress": 5,
+        "status": "complete",
+        "diagnostic": null
+      }
+    },
+    "summary": {
+      "executed": true,
+      "status": "complete",
+      "diagnostic": null,
+      "frontier": 8,
+      "final": {
+        "x": 3,
+        "y": 6
+      },
+      "queued": 0,
+      "pending": 0,
+      "checks": [
+        {
+          "id": "value",
+          "status": "fail",
+          "reason": "observed-violation",
+          "observed": 1,
+          "unknown": 0,
+          "counterexample": {
+            "record": null,
+            "time": [
+              6,
+              0
+            ],
+            "values": {
+              "x": 3,
+              "y": 6
+            },
+            "queued": 0,
+            "pending": 0
+          }
+        },
+        {
+          "id": "deadline",
+          "status": "fail",
+          "reason": "response-deadline-missed",
+          "observed": 2,
+          "windowClosed": true,
+          "triggered": 1,
+          "matched": 0,
+          "missed": 1,
+          "outstanding": 0,
+          "vacuous": false,
+          "counterexample": {
+            "trigger": {
+              "record": 3,
+              "output": 0,
+              "time": [
+                2,
+                0
+              ],
+              "value": "request"
+            },
+            "deadline": 5,
+            "closure": {
+              "kind": "later-commit",
+              "record": 4,
+              "time": [
+                6,
+                0
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "projection": {
+      "barriers": [
+        {
+          "until": 0,
+          "values": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        {
+          "until": 8,
+          "values": {
+            "x": 3,
+            "y": 6
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "at": 2,
+          "value": "request"
+        },
+        {
+          "at": 6,
+          "value": "response"
+        }
+      ],
+      "requests": []
+    }
+  },
+  "after": {
+    "trace": {
+      "version": "tstm-batch-1-preview",
+      "program": {
+        "signals": {
+          "x": 0,
+          "y": 0
+        },
+        "derives": [],
+        "events": {
+          "go": [
+            "v"
+          ]
+        },
+        "handlers": [
+          {
+            "event": "go",
+            "body": [
+              {
+                "set": "x",
+                "value": {
+                  "ref": "v"
+                }
+              },
+              {
+                "set": "y",
+                "value": {
+                  "ref": "v"
+                }
+              },
+              {
+                "print": {
+                  "lit": "request"
+                }
+              },
+              {
+                "after": 1,
+                "body": [
+                  {
+                    "print": {
+                      "lit": "response"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "bootstrap": []
+      },
+      "limits": {
+        "fuel": 100000,
+        "perTransaction": 10000,
+        "queue": 1000,
+        "microstep": 1000,
+        "string": 4096,
+        "journal": 256,
+        "outputs": 1000,
+        "recordChars": 100000,
+        "historyChars": 1000000,
+        "programChars": 100000,
+        "stateChars": 100000,
+        "pendingEffects": 128,
+        "outputChars": 100000
+      },
+      "capabilities": {},
+      "records": [
+        {
+          "kind": "initialize",
+          "status": "commit",
+          "outputs": [],
+          "state": {
+            "memory": {
+              "x": 0,
+              "y": 0
+            },
+            "derived": {},
+            "queue": [],
+            "time": [
+              0,
+              0
+            ],
+            "next": 0,
+            "fuel": 99995,
+            "lifecycle": "ready"
+          }
+        },
+        {
+          "kind": "bootstrap",
+          "status": "commit",
+          "outputs": [],
+          "state": {
+            "memory": {
+              "x": 0,
+              "y": 0
+            },
+            "derived": {},
+            "queue": [],
+            "time": [
+              0,
+              0
+            ],
+            "next": 0,
+            "fuel": 99990,
+            "lifecycle": "ready"
+          }
+        },
+        {
+          "kind": "boundary",
+          "status": "accepted",
+          "action": {
+            "kind": "inject",
+            "name": "go",
+            "args": [
+              3
+            ],
+            "at": 2
+          },
+          "state": {
+            "memory": {
+              "x": 0,
+              "y": 0
+            },
+            "derived": {},
+            "queue": [
+              {
+                "kind": "event",
+                "name": "go",
+                "args": [
+                  3
+                ],
+                "key": [
+                  2,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "time": [
+              0,
+              0
+            ],
+            "next": 1,
+            "fuel": 99987,
+            "lifecycle": "ready"
+          }
+        },
+        {
+          "kind": "transition",
+          "status": "commit",
+          "item": {
+            "kind": "event",
+            "name": "go",
+            "args": [
+              3
+            ],
+            "key": [
+              2,
+              0,
+              0
+            ]
+          },
+          "outputs": [
+            "request"
+          ],
+          "state": {
+            "memory": {
+              "x": 3,
+              "y": 3
+            },
+            "derived": {},
+            "queue": [
+              {
+                "kind": "timer",
+                "body": [
+                  {
+                    "print": {
+                      "lit": "response"
+                    }
+                  }
+                ],
+                "key": [
+                  3,
+                  0,
+                  1
+                ]
+              }
+            ],
+            "time": [
+              2,
+              0
+            ],
+            "next": 2,
+            "fuel": 99964,
+            "lifecycle": "ready"
+          }
+        },
+        {
+          "kind": "transition",
+          "status": "commit",
+          "item": {
+            "kind": "timer",
+            "body": [
+              {
+                "print": {
+                  "lit": "response"
+                }
+              }
+            ],
+            "key": [
+              3,
+              0,
+              1
+            ]
+          },
+          "outputs": [
+            "response"
+          ],
+          "state": {
+            "memory": {
+              "x": 3,
+              "y": 3
+            },
+            "derived": {},
+            "queue": [],
+            "time": [
+              3,
+              0
+            ],
+            "next": 2,
+            "fuel": 99956,
+            "lifecycle": "ready"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "kind": "inject",
+          "name": "go",
+          "args": [
+            3
+          ],
+          "at": 2
+        }
+      ],
+      "finalState": {
+        "memory": {
+          "x": 3,
+          "y": 3
+        },
+        "derived": {},
+        "queue": [],
+        "time": [
+          3,
+          0
+        ],
+        "next": 2,
+        "fuel": 99956,
+        "lifecycle": "ready"
+      },
+      "plan": [
+        {
+          "until": 0,
+          "inputs": []
+        },
+        {
+          "until": 8,
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "go",
+              "args": [
+                3
+              ],
+              "at": 2
+            }
+          ]
+        }
+      ],
+      "position": {
+        "stage": 2,
+        "input": 0,
+        "frontier": 8,
+        "progress": 5,
+        "status": "complete",
+        "diagnostic": null
+      }
+    },
+    "summary": {
+      "executed": true,
+      "status": "complete",
+      "diagnostic": null,
+      "frontier": 8,
+      "final": {
+        "x": 3,
+        "y": 3
+      },
+      "queued": 0,
+      "pending": 0,
+      "checks": [
+        {
+          "id": "value",
+          "status": "pass",
+          "reason": "all-selected-observations-match",
+          "observed": 1,
+          "unknown": 0,
+          "counterexample": null
+        },
+        {
+          "id": "deadline",
+          "status": "pass",
+          "reason": "all-obligations-matched",
+          "observed": 2,
+          "windowClosed": true,
+          "triggered": 1,
+          "matched": 1,
+          "missed": 0,
+          "outstanding": 0,
+          "vacuous": false,
+          "counterexample": null
+        }
+      ]
+    },
+    "projection": {
+      "barriers": [
+        {
+          "until": 0,
+          "values": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        {
+          "until": 8,
+          "values": {
+            "x": 3,
+            "y": 3
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "at": 2,
+          "value": "request"
+        },
+        {
+          "at": 3,
+          "value": "response"
+        }
+      ],
+      "requests": []
+    }
+  }
+}

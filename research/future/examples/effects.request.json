@@ -1,0 +1,26 @@
+{
+  "rules": [
+    "queue",
+    "effects",
+    "obligations"
+  ],
+  "probes": [
+    {
+      "id": "reply",
+      "stages": [
+        {
+          "until": 10,
+          "inputs": [
+            {
+              "kind": "respond",
+              "id": 1,
+              "ok": true,
+              "value": 3,
+              "at": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

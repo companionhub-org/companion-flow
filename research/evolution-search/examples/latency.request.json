@@ -1,0 +1,34 @@
+{
+  "sites": [
+    {
+      "target": {
+        "kind": "duration",
+        "path": [
+          "handlers",
+          0,
+          "body",
+          2,
+          "after"
+        ],
+        "expected": 2
+      },
+      "grammar": {
+        "kind": "duration",
+        "min": 1,
+        "max": 4
+      },
+      "maxAlternatives": 8
+    }
+  ],
+  "maxCandidates": 16,
+  "objectives": [
+    {
+      "id": "latency",
+      "direction": "min",
+      "aggregate": "max",
+      "metric": {
+        "kind": "lastOutputTime"
+      }
+    }
+  ]
+}

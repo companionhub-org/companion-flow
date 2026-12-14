@@ -1,0 +1,340 @@
+{
+  "version": "flow-exploration-2-preview",
+  "maxWitnesses": 3,
+  "baseline": "signal stock=12 signal reserved=0 signal shipped=0 signal received=0\n derive accounted=stock+reserved+shipped derive supplied=12+received\n event intake(n) event reserve(n) event pack(n)\n on intake(n){stock=stock+n received=received+n print(stock)}\n on reserve(n){stock=stock-n reserved=reserved+n emit pack(n) print(stock)}\n on pack(n){reserved=reserved-n shipped=shipped+n print(shipped)}\n every 3 ms {print(accounted)}",
+  "candidate": "signal stock=12 signal reserved=0 signal shipped=0 signal received=0\n derive accounted=stock+reserved+shipped derive supplied=12+received\n event intake(n) event reserve(n) event pack(n)\n on intake(n){stock=stock+n received=received+n print(stock)}\n on reserve(n){stock=stock-n reserved=reserved+n emit pack(n) print(stock)}\n on pack(n){reserved=reserved-n shipped=shipped+n*2 print(shipped)}\n every 3 ms {print(accounted)}",
+  "prefix": [
+    {
+      "until": 1,
+      "inputs": []
+    }
+  ],
+  "suffix": [
+    {
+      "until": 4,
+      "inputs": []
+    },
+    {
+      "until": 9,
+      "inputs": []
+    }
+  ],
+  "axes": [
+    {
+      "name": "early",
+      "stage": 0,
+      "choices": [
+        {
+          "label": "c0",
+          "inputs": []
+        },
+        {
+          "label": "c1",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "reserve",
+              "args": [
+                4
+              ],
+              "at": 2
+            }
+          ]
+        },
+        {
+          "label": "c2",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "intake",
+              "args": [
+                5
+              ],
+              "at": 3
+            },
+            {
+              "kind": "inject",
+              "name": "reserve",
+              "args": [
+                13
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "c3",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "reserve",
+              "args": [
+                13
+              ],
+              "at": 3
+            },
+            {
+              "kind": "inject",
+              "name": "intake",
+              "args": [
+                5
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "c4",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "reserve",
+              "args": [
+                5
+              ],
+              "at": 8
+            }
+          ]
+        },
+        {
+          "label": "c5",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "reserve",
+              "args": [
+                3
+              ],
+              "at": 4
+            },
+            {
+              "kind": "inject",
+              "name": "intake",
+              "args": [
+                4
+              ],
+              "at": 2
+            }
+          ]
+        },
+        {
+          "label": "c6",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "reserve",
+              "args": [
+                0
+              ],
+              "at": 4
+            }
+          ]
+        },
+        {
+          "label": "c7",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "reserve",
+              "args": [
+                11
+              ],
+              "at": 2
+            },
+            {
+              "kind": "inject",
+              "name": "reserve",
+              "args": [
+                2
+              ],
+              "at": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "late",
+      "stage": 1,
+      "choices": [
+        {
+          "label": "c0",
+          "inputs": []
+        },
+        {
+          "label": "c1",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "reserve",
+              "args": [
+                3
+              ],
+              "at": 5
+            }
+          ]
+        },
+        {
+          "label": "c2",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "intake",
+              "args": [
+                5
+              ],
+              "at": 6
+            },
+            {
+              "kind": "inject",
+              "name": "reserve",
+              "args": [
+                8
+              ],
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "c3",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "reserve",
+              "args": [
+                8
+              ],
+              "at": 6
+            },
+            {
+              "kind": "inject",
+              "name": "intake",
+              "args": [
+                5
+              ],
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "c4",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "reserve",
+              "args": [
+                2
+              ],
+              "at": 10
+            }
+          ]
+        },
+        {
+          "label": "c5",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "reserve",
+              "args": [
+                7
+              ],
+              "at": 8
+            },
+            {
+              "kind": "inject",
+              "name": "intake",
+              "args": [
+                1
+              ],
+              "at": 5
+            }
+          ]
+        },
+        {
+          "label": "c6",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "reserve",
+              "args": [
+                0
+              ],
+              "at": 9
+            }
+          ]
+        },
+        {
+          "label": "c7",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "reserve",
+              "args": [
+                2
+              ],
+              "at": 8
+            },
+            {
+              "kind": "inject",
+              "name": "reserve",
+              "args": [
+                4
+              ],
+              "at": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observe": [
+    "stock",
+    "reserved",
+    "shipped",
+    "received",
+    "accounted",
+    "supplied"
+  ],
+  "requirements": [
+    {
+      "id": "stock",
+      "scope": "commits",
+      "predicate": {
+        "op": "gte",
+        "left": {
+          "ref": "stock"
+        },
+        "right": {
+          "lit": 0
+        }
+      }
+    },
+    {
+      "id": "conservation",
+      "scope": "commits",
+      "predicate": {
+        "op": "eq",
+        "left": {
+          "ref": "accounted"
+        },
+        "right": {
+          "ref": "supplied"
+        }
+      }
+    },
+    {
+      "id": "reserved",
+      "scope": "commits",
+      "predicate": {
+        "op": "gte",
+        "left": {
+          "ref": "reserved"
+        },
+        "right": {
+          "lit": 0
+        }
+      }
+    }
+  ],
+  "maxScenarios": 64
+}

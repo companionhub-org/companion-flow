@@ -1,0 +1,11 @@
+signal temperature = 20
+signal humidity = 40
+derive index = temperature + humidity / 10
+event sensor(t, h)
+on sensor(t, h) {
+    temperature = t
+    humidity = h
+    print(index)
+}
+print(index)
+after 5 seconds { emit sensor(25, 60) }

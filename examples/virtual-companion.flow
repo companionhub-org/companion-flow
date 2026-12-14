@@ -1,0 +1,20 @@
+// Virtual robot state only. No hardware or real-time control.
+signal position = 0
+signal battery = 10
+signal moving = true
+derive available = battery < 4 == false
+event motion(distance, charge)
+on motion(distance, charge) {
+    position = position + distance
+    battery = battery - charge
+    print(position)
+    print(available)
+}
+event stop()
+on stop() {
+    moving = false
+    print(moving)
+}
+after 2 ms { emit motion(1, 3) }
+after 4 ms { emit motion(1, 4) }
+after 5 ms { emit stop() }

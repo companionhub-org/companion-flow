@@ -1,0 +1,4 @@
+signal queued = 0
+signal delivered = 0
+event act(n)
+on act(n) { queued = queued + n after 6 ms { delivered = delivered + 2 print(delivered) } }

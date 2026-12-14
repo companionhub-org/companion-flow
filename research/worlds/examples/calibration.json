@@ -1,0 +1,8 @@
+{
+  "version":"flow-worlds-1-preview",
+  "source":"signal reading = 20\nsignal corrected = 20\nderive difference = corrected - reading\nevent calibrated(id,ok,v)\non calibrated(id,ok,v) { corrected = v print(difference) }\nrequest calibrate(reading) then calibrated",
+  "capabilities":{"calibrate":"number"},
+  "prefix":[{"until":1,"inputs":[]}],
+  "worlds":[{"name":"nominal","suffix":[{"until":4,"inputs":[{"kind":"respond","id":0,"ok":true,"value":23,"at":3}]}]},{"name":"outlier","suffix":[{"until":4,"inputs":[{"kind":"respond","id":0,"ok":true,"value":40,"at":3}]}]}],
+  "checks":[{"id":"nominal_range","world":"nominal","scope":"final","field":"derived","name":"difference","op":"lte","value":5},{"id":"outlier_range","world":"outlier","scope":"final","field":"derived","name":"difference","op":"lte","value":5}]
+}

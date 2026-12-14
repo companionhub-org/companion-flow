@@ -1,0 +1,34 @@
+{
+  "node": "v22.16.0",
+  "scope": "same 9 configurations; native Flow includes general policy assessment, replay of future probes, compact evidence; TS uses domain-only checks. No disk publication measured.",
+  "flowSearch": {
+    "medianMs": 522.1401500000002,
+    "samplesMs": [
+      545.757895,
+      511.72665300000017,
+      522.1401500000002,
+      531.6746290000001,
+      496.7278430000001
+    ]
+  },
+  "tsSearch": {
+    "medianMs": 1.0123280000002524,
+    "samplesMs": [
+      1.0123280000002524,
+      0.9819929999998749,
+      0.9665989999998601,
+      1.6448239999999714,
+      1.109726000000137
+    ]
+  },
+  "tsDecisionVerify": {
+    "medianMs": 1.0168550000003052,
+    "samplesMs": [
+      1.2625660000003336,
+      1.8145700000000033,
+      0.9690630000000056,
+      0.9043750000000728,
+      1.0168550000003052
+    ]
+  }
+}

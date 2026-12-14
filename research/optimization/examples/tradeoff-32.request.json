@@ -1,0 +1,93 @@
+{
+  "search": {
+    "requirement": "exact",
+    "sites": [
+      {
+        "target": {
+          "kind": "expression",
+          "path": [
+            "handlers",
+            0,
+            "body",
+            1,
+            "value"
+          ],
+          "expected": {
+            "op": "*",
+            "left": {
+              "ref": "v"
+            },
+            "right": {
+              "lit": 4
+            }
+          }
+        },
+        "grammar": {
+          "kind": "expression",
+          "references": [
+            "v"
+          ],
+          "literals": [],
+          "operators": [
+            "+"
+          ],
+          "maxNodes": 5
+        },
+        "maxAlternatives": 3
+      },
+      {
+        "target": {
+          "kind": "expression",
+          "path": [
+            "handlers",
+            0,
+            "body",
+            2,
+            "value"
+          ],
+          "expected": {
+            "op": "*",
+            "left": {
+              "ref": "v"
+            },
+            "right": {
+              "lit": 5
+            }
+          }
+        },
+        "grammar": {
+          "kind": "expression",
+          "references": [
+            "v"
+          ],
+          "literals": [],
+          "operators": [],
+          "maxNodes": 1
+        },
+        "maxAlternatives": 1
+      }
+    ],
+    "maxCandidates": 64,
+    "preserve": []
+  },
+  "objectives": [
+    {
+      "id": "cost",
+      "direction": "min",
+      "aggregate": "sum",
+      "metric": {
+        "kind": "final",
+        "name": "cost"
+      }
+    },
+    {
+      "id": "benefit",
+      "direction": "max",
+      "aggregate": "sum",
+      "metric": {
+        "kind": "final",
+        "name": "y"
+      }
+    }
+  ]
+}

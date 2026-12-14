@@ -1,0 +1,123 @@
+{
+  "task": "inventory-1",
+  "status": "pass",
+  "passed": 23,
+  "total": 23,
+  "cases": [
+    {
+      "case": 0,
+      "partition": "public",
+      "status": "pass"
+    },
+    {
+      "case": 1,
+      "partition": "public",
+      "status": "pass"
+    },
+    {
+      "case": 2,
+      "partition": "public",
+      "status": "pass"
+    },
+    {
+      "case": 3,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    },
+    {
+      "case": 4,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    },
+    {
+      "case": 5,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    },
+    {
+      "case": 6,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    },
+    {
+      "case": 7,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    },
+    {
+      "case": 8,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    },
+    {
+      "case": 9,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    },
+    {
+      "case": 10,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    },
+    {
+      "case": 11,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    },
+    {
+      "case": 12,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    },
+    {
+      "case": 13,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    },
+    {
+      "case": 14,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    },
+    {
+      "case": 15,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    },
+    {
+      "case": 16,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    },
+    {
+      "case": 17,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    },
+    {
+      "case": 18,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    },
+    {
+      "case": 19,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    },
+    {
+      "case": 20,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    },
+    {
+      "case": 21,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    },
+    {
+      "case": 22,
+      "partition": "holdout-fixture",
+      "status": "pass"
+    }
+  ]
+}

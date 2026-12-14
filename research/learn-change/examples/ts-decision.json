@@ -1,0 +1,1141 @@
+{
+  "version": "learn-notification-change-1",
+  "policyId": "3ca77f049b045c75e503e714d1a4115a518c73f3e44a17a7414c0d3c6701ab36",
+  "parent": "a4e1e623d0b6e8184544b3f99dd63c46b8d84054b14316d75b6f104f98c16863",
+  "requestId": "6a4b13e6891203e2393e1856aa81d03d1d356caccfba3fd8453089b59f92f5c0",
+  "result": {
+    "rows": [
+      {
+        "config": {
+          "a": 1,
+          "b": 1,
+          "wrongAuditA": false,
+          "wrongAuditB": false
+        },
+        "accepted": true,
+        "rows": [
+          {
+            "index": 0,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 2
+          },
+          {
+            "index": 1,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 2
+          },
+          {
+            "index": 2,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 2
+          },
+          {
+            "index": 3,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 2
+          },
+          {
+            "index": 4,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 7
+          },
+          {
+            "index": 5,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 7
+          },
+          {
+            "index": 6,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 3
+          },
+          {
+            "index": 7,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 3
+          }
+        ],
+        "score": 7
+      },
+      {
+        "config": {
+          "a": 1,
+          "b": 2,
+          "wrongAuditA": false,
+          "wrongAuditB": false
+        },
+        "accepted": false,
+        "rows": [
+          {
+            "index": 0,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 2
+          },
+          {
+            "index": 1,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 3
+          },
+          {
+            "index": 2,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 3
+          },
+          {
+            "index": 3,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": false,
+              "probe": true
+            },
+            "pass": false,
+            "score": 3
+          },
+          {
+            "index": 4,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 8
+          },
+          {
+            "index": 5,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 7
+          },
+          {
+            "index": 6,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 3
+          },
+          {
+            "index": 7,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 4
+          }
+        ],
+        "score": 8
+      },
+      {
+        "config": {
+          "a": 1,
+          "b": 3,
+          "wrongAuditA": false,
+          "wrongAuditB": false
+        },
+        "accepted": false,
+        "rows": [
+          {
+            "index": 0,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 2
+          },
+          {
+            "index": 1,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 4
+          },
+          {
+            "index": 2,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 4
+          },
+          {
+            "index": 3,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": false,
+              "probe": true
+            },
+            "pass": false,
+            "score": 4
+          },
+          {
+            "index": 4,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 9
+          },
+          {
+            "index": 5,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 7
+          },
+          {
+            "index": 6,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 3
+          },
+          {
+            "index": 7,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 5
+          }
+        ],
+        "score": 9
+      },
+      {
+        "config": {
+          "a": 2,
+          "b": 1,
+          "wrongAuditA": false,
+          "wrongAuditB": false
+        },
+        "accepted": false,
+        "rows": [
+          {
+            "index": 0,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 3
+          },
+          {
+            "index": 1,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 2
+          },
+          {
+            "index": 2,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": false,
+              "probe": true
+            },
+            "pass": false,
+            "score": 3
+          },
+          {
+            "index": 3,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 3
+          },
+          {
+            "index": 4,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 7
+          },
+          {
+            "index": 5,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 8
+          },
+          {
+            "index": 6,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 4
+          },
+          {
+            "index": 7,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 3
+          }
+        ],
+        "score": 8
+      },
+      {
+        "config": {
+          "a": 2,
+          "b": 2,
+          "wrongAuditA": false,
+          "wrongAuditB": false
+        },
+        "accepted": true,
+        "rows": [
+          {
+            "index": 0,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 3
+          },
+          {
+            "index": 1,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 3
+          },
+          {
+            "index": 2,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 3
+          },
+          {
+            "index": 3,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 3
+          },
+          {
+            "index": 4,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 8
+          },
+          {
+            "index": 5,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 8
+          },
+          {
+            "index": 6,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 4
+          },
+          {
+            "index": 7,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 4
+          }
+        ],
+        "score": 8
+      },
+      {
+        "config": {
+          "a": 2,
+          "b": 3,
+          "wrongAuditA": false,
+          "wrongAuditB": false
+        },
+        "accepted": false,
+        "rows": [
+          {
+            "index": 0,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 3
+          },
+          {
+            "index": 1,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 4
+          },
+          {
+            "index": 2,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 4
+          },
+          {
+            "index": 3,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": false,
+              "probe": true
+            },
+            "pass": false,
+            "score": 4
+          },
+          {
+            "index": 4,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 9
+          },
+          {
+            "index": 5,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 8
+          },
+          {
+            "index": 6,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 4
+          },
+          {
+            "index": 7,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 5
+          }
+        ],
+        "score": 9
+      },
+      {
+        "config": {
+          "a": 3,
+          "b": 1,
+          "wrongAuditA": false,
+          "wrongAuditB": false
+        },
+        "accepted": false,
+        "rows": [
+          {
+            "index": 0,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 4
+          },
+          {
+            "index": 1,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 2
+          },
+          {
+            "index": 2,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": false,
+              "probe": true
+            },
+            "pass": false,
+            "score": 4
+          },
+          {
+            "index": 3,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 4
+          },
+          {
+            "index": 4,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 7
+          },
+          {
+            "index": 5,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 9
+          },
+          {
+            "index": 6,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 5
+          },
+          {
+            "index": 7,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 3
+          }
+        ],
+        "score": 9
+      },
+      {
+        "config": {
+          "a": 3,
+          "b": 2,
+          "wrongAuditA": false,
+          "wrongAuditB": false
+        },
+        "accepted": false,
+        "rows": [
+          {
+            "index": 0,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 4
+          },
+          {
+            "index": 1,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 3
+          },
+          {
+            "index": 2,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": false,
+              "probe": true
+            },
+            "pass": false,
+            "score": 4
+          },
+          {
+            "index": 3,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 4
+          },
+          {
+            "index": 4,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 8
+          },
+          {
+            "index": 5,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 9
+          },
+          {
+            "index": 6,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 5
+          },
+          {
+            "index": 7,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 4
+          }
+        ],
+        "score": 9
+      },
+      {
+        "config": {
+          "a": 3,
+          "b": 3,
+          "wrongAuditA": false,
+          "wrongAuditB": false
+        },
+        "accepted": true,
+        "rows": [
+          {
+            "index": 0,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 4
+          },
+          {
+            "index": 1,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 4
+          },
+          {
+            "index": 2,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 4
+          },
+          {
+            "index": 3,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 4
+          },
+          {
+            "index": 4,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 9
+          },
+          {
+            "index": 5,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 9
+          },
+          {
+            "index": 6,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 5
+          },
+          {
+            "index": 7,
+            "checks": {
+              "nonnegative": true,
+              "drained": true,
+              "responseA": true,
+              "responseB": true,
+              "final": true,
+              "outputValues": true,
+              "probe": true
+            },
+            "pass": true,
+            "score": 5
+          }
+        ],
+        "score": 9
+      }
+    ],
+    "frontier": [
+      {
+        "a": 1,
+        "b": 1,
+        "wrongAuditA": false,
+        "wrongAuditB": false
+      }
+    ]
+  },
+  "selected": {
+    "a": 1,
+    "b": 1,
+    "wrongAuditA": false,
+    "wrongAuditB": false
+  },
+  "id": "cf62eb5aec6b34fea3bae1d812a1be1861ea86616dba05d1acffaca90c7e62b3"
+}

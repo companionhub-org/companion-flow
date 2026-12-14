@@ -1,0 +1,18 @@
+{
+  "status": "verified",
+  "scope": "bound-finite-structural-change-consistency",
+  "summary": {
+    "termination": "accepted-in-finite-domain",
+    "domainSize": 2,
+    "protectedScenarios": [
+      0
+    ],
+    "targetScenarios": [
+      1
+    ],
+    "tried": 1,
+    "untried": 0,
+    "selected": "change_charge",
+    "globalCorrectnessEstablished": false
+  }
+}

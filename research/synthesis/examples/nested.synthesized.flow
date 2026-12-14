@@ -1,0 +1,5 @@
+signal x = 0
+signal y = 0
+derive goal = ((x + x) + x)
+event set(v)
+on set(v) { x = v; y = (v + (v + v)); }

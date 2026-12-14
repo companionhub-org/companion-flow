@@ -1,0 +1,17 @@
+{
+  "version": "flow-exploration-2-preview",
+  "baseline": "signal served = 0\nevent ask()\non ask() { print(\"request\") after 2 ms { served = served + 1 print(\"response\") } }",
+  "candidate": "signal served = 0\nevent ask()\non ask() { print(\"request\") after 4 ms { served = served + 1 print(\"response\") } }",
+  "prefix": [{"until":1,"inputs":[]}],
+  "suffix": [{"until":4,"inputs":[]},{"until":8,"inputs":[]}],
+  "axes": [
+    {"name":"first","stage":0,"choices":[{"label":"none","inputs":[]},{"label":"early","inputs":[{"kind":"inject","name":"ask","args":[],"at":2}]},{"label":"late","inputs":[{"kind":"inject","name":"ask","args":[],"at":7}]}]},
+    {"name":"second","stage":1,"choices":[{"label":"none","inputs":[]},{"label":"second","inputs":[{"kind":"inject","name":"ask","args":[],"at":6}]}]}
+  ],
+  "observe":["served"],
+  "requirements":[
+    {"id":"timely","scope":"response","from":0,"through":8,"within":3,"trigger":"request","response":"response"},
+    {"id":"some_service","scope":"eventually","from":0,"through":8,"predicate":{"op":"gte","left":{"ref":"served"},"right":{"lit":1}}}
+  ],
+  "maxScenarios":6,"maxWitnesses":3
+}

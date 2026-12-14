@@ -1,0 +1,50 @@
+{
+  "name": "companion-flow",
+  "version": "0.1.0-alpha.3",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test \"tests/*.test.mjs\" audit/conformance.test.mjs",
+    "demo": "npm run build && node examples/demo.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3"
+  },
+  "bin": {
+    "flow": "bin/flow.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "description": "Experimental deterministic, reactive, transactional and temporal scalar language",
+  "license": "MIT",
+  "files": [
+    "bin/",
+    "dist/",
+    "examples/",
+    "specifications/",
+    "docs/",
+    "README.md",
+    "RELEASE_0.1.0-alpha.3.md",
+    "index.html",
+    "SECURITY.md",
+    "THIRD_PARTY_NOTICES.md",
+    "CITATION.cff",
+    "REPRODUCIBILITY.md",
+    "research/g2/dist/",
+    "research/qualification/cli.mjs",
+    "research/qualification/examples/",
+    "research/change-audit/audit.mjs",
+    "research/change-audit/applications/",
+    "research/change/ast.mjs",
+    "research/exploration/prefix-cache.mjs"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts"
+}

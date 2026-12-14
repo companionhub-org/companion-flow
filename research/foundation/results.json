@@ -1,0 +1,97 @@
+{
+  "warehouse": {
+    "pairs": 64,
+    "executions": 128,
+    "baselineViolations": 19,
+    "candidateViolations": 58,
+    "conservationRegressions": 58
+  },
+  "service": {
+    "executions": 16,
+    "statuses": {
+      "complete": 10,
+      "faulted": 5,
+      "rejected": 1
+    },
+    "deadlines": {
+      "pass": 4,
+      "fail": 6,
+      "inconclusive": 6
+    }
+  },
+  "optimization": {
+    "poolSize": 15,
+    "ranked": 3,
+    "frontier": [
+      {
+        "multiplier": 2,
+        "delay": 1,
+        "values": [
+          32,
+          5
+        ]
+      }
+    ],
+    "candidateRuns": 24
+  },
+  "mutation": {
+    "correctAlternatives": {
+      "models": 2,
+      "executions": 80
+    },
+    "warehouse": [
+      {
+        "id": "double-shipment",
+        "mismatches": 58
+      },
+      {
+        "id": "missing-receipt",
+        "mismatches": 39
+      },
+      {
+        "id": "missing-reservation",
+        "mismatches": 58
+      },
+      {
+        "id": "delayed-audit",
+        "mismatches": 64
+      },
+      {
+        "id": "different-output",
+        "mismatches": 58
+      },
+      {
+        "id": "missing-packing",
+        "mismatches": 62
+      },
+      {
+        "id": "reversed-intake",
+        "mismatches": 39
+      },
+      {
+        "id": "stale-derivation",
+        "mismatches": 58
+      }
+    ],
+    "executions": 512
+  },
+  "limitations": {
+    "pendingTimer": {
+      "originalComparison": "unchanged",
+      "baselineQueued": 0,
+      "candidateQueued": 1,
+      "withQuiescence": "new-violation",
+      "extendedHorizon": "new-violation"
+    },
+    "atomicCrossChannelOrder": "not-observable-by-design"
+  },
+  "tests": {
+    "core": 101,
+    "researchBefore": 319,
+    "foundation": 9,
+    "researchTotal": 328,
+    "total": 429,
+    "browserDemos": 14
+  },
+  "priorManifestEntriesVerified": 581
+}

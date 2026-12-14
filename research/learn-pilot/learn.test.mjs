@@ -1,0 +1,14 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {cases,early,late,generated,mutants} from './cases.mjs';
+import {oracle,compare,evaluate,shared} from './pilot.mjs';
+import * as flow from './flow.mjs';import * as ts from './ordinary.js';
+import {replayBatch} from '../g2/dist/session.js';
+const results=evaluate();
+test('all public and generated histories match the separate Python domain oracle for both policies',()=>{for(const r of results.versions){assert.equal(r.flowPass,r.cases);assert.equal(r.tsPass,r.cases);}});
+for(const m of results.mutants)test('common external evaluator detects mutant '+m.variant,()=>{assert.ok(m.flowDetected);assert.equal(m.flowDetected,m.tsDetected);});
+test('policy change is allowed; preserves progress, IDs and replies',()=>{assert.ok(results.policyChange.changed);assert.ok(results.policyChange.progressPreserved);assert.ok(results.policyChange.assignmentsAndOutputsPreserved);});
+test('different IR arithmetic form passes the external oracle',()=>assert.equal(results.equivalent.flowPassed,cases.length));
+test('eight live prefixes, 64 continuations match the independent oracle',()=>assert.deepEqual(shared(),oracle(cases,2)));
+test('full trace of each chosen branch is identical to uninterrupted execution and replay',()=>{for(const a of early){const p=flow.session(a,2);const before=p.trace();for(const b of late){const child=flow.finish(p.forkAtBarrier(flow.plan(b,a.length)));assert.deepEqual(child.trace(),flow.session([...a,...b],2).trace());assert.deepEqual(replayBatch(child.trace()).trace(),child.trace());}assert.deepEqual(p.trace(),before);}});
+test('diagnostic identifies first divergent action, not internal trace difference',()=>{const r=results.mutants.find(m=>m.variant==='duplicate').first;assert.equal(r.input.kind,'ask');assert.notEqual(r.expected.state.active,r.actual.state.active);});
+test('ordinary TypeScript can also share eight domain prefixes without a specialized runtime',async()=>{const {sharedOrdinary}=await import('./pilot.mjs');assert.deepEqual(sharedOrdinary(),oracle(cases,2));});

@@ -1,0 +1,18 @@
+signal mastery = 10
+signal attempts = 0
+signal passed = 0
+signal reviews = 0
+signal auditCount = 0
+derive ready = 49 < mastery
+event act(n)
+event practice(n)
+event revise(n)
+on act(n) {
+ auditCount = auditCount + 1
+ attempts = attempts + 1
+ passed = passed + if(5 < n, 1, 0)
+ mastery = if(100 < mastery + n, 100, mastery + n)
+ after 7 ms { reviews = reviews + if(ready, 1, 2) print(reviews) }
+}
+on practice(n) { mastery = if(100 < mastery + n, 100, mastery + n) }
+on revise(n) { mastery = if(mastery < n, 0, mastery - n) }

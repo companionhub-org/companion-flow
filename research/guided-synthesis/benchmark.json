@@ -1,0 +1,267 @@
+{
+  "node": "v22.16.0",
+  "platform": "linux",
+  "arch": "x64",
+  "warmup": 2,
+  "repetitions": 7,
+  "measurement": "synthesis including result construction, excluding serialization and verification; alternating order",
+  "results": [
+    {
+      "name": "resource",
+      "domain": 4,
+      "attempted": 5,
+      "selected": "candidate_5",
+      "baselineRuns": 4,
+      "referenceCandidateRuns": 20,
+      "guidedCandidateRuns": 12,
+      "referenceTotalRuns": 24,
+      "guidedTotalRuns": 16,
+      "learned": [
+        1
+      ],
+      "referenceMedianMs": 293.791111,
+      "guidedMedianMs": 149.91730000000007,
+      "speedup": 1.9596878479001414,
+      "referenceSamplesMs": [
+        303.976944,
+        293.791111,
+        273.99250500000016,
+        279.34076700000014,
+        286.4113159999997,
+        369.0375450000006,
+        306.0409410000002
+      ],
+      "guidedSamplesMs": [
+        149.91730000000007,
+        150.85454300000015,
+        164.05473100000017,
+        143.29991599999994,
+        142.00237800000014,
+        149.171335,
+        165.9908889999997
+      ],
+      "referenceEvidenceBytes": 212990,
+      "guidedEvidenceBytes": 633112
+    },
+    {
+      "name": "resource-budget",
+      "domain": 4,
+      "attempted": 2,
+      "selected": null,
+      "baselineRuns": 4,
+      "referenceCandidateRuns": 8,
+      "guidedCandidateRuns": 4,
+      "referenceTotalRuns": 12,
+      "guidedTotalRuns": 8,
+      "learned": [
+        1
+      ],
+      "referenceMedianMs": 144.50659499999983,
+      "guidedMedianMs": 76.92311599999994,
+      "speedup": 1.8785847806789309,
+      "referenceSamplesMs": [
+        139.44218999999975,
+        138.06000700000004,
+        149.41924999999992,
+        144.50659499999983,
+        147.9231550000004,
+        149.70651199999975,
+        142.49493299999995
+      ],
+      "guidedSamplesMs": [
+        81.4168810000001,
+        70.70514399999956,
+        79.09966799999984,
+        72.7052590000003,
+        78.51943200000005,
+        76.92311599999994,
+        73.05322299999989
+      ],
+      "referenceEvidenceBytes": 6359,
+      "guidedEvidenceBytes": 216305
+    },
+    {
+      "name": "service",
+      "domain": 6,
+      "attempted": 1,
+      "selected": "candidate_1",
+      "baselineRuns": 6,
+      "referenceCandidateRuns": 6,
+      "guidedCandidateRuns": 6,
+      "referenceTotalRuns": 12,
+      "guidedTotalRuns": 12,
+      "learned": [],
+      "referenceMedianMs": 7.79453999999987,
+      "guidedMedianMs": 8.81724099999974,
+      "speedup": 0.8840112230118355,
+      "referenceSamplesMs": [
+        9.705330000000686,
+        7.513777000000118,
+        7.589629999999488,
+        8.077546999999868,
+        8.052939000000151,
+        7.100212999999712,
+        7.79453999999987
+      ],
+      "guidedSamplesMs": [
+        8.587735999999495,
+        9.216222999999445,
+        8.866675999999643,
+        7.628810999999587,
+        9.164455000000089,
+        8.259511999999631,
+        8.81724099999974
+      ],
+      "referenceEvidenceBytes": 14085,
+      "guidedEvidenceBytes": 13928
+    },
+    {
+      "name": "preservation",
+      "domain": 2,
+      "attempted": 2,
+      "selected": null,
+      "baselineRuns": 2,
+      "referenceCandidateRuns": 4,
+      "guidedCandidateRuns": 4,
+      "referenceTotalRuns": 6,
+      "guidedTotalRuns": 6,
+      "learned": [
+        1
+      ],
+      "referenceMedianMs": 2.977248000000145,
+      "guidedMedianMs": 2.2882589999999254,
+      "speedup": 1.301097471920898,
+      "referenceSamplesMs": [
+        2.513858999999684,
+        2.977248000000145,
+        3.804935999999543,
+        2.445355999999265,
+        2.568952000000536,
+        3.764364999999998,
+        3.1755769999999757
+      ],
+      "guidedSamplesMs": [
+        2.2882589999999254,
+        3.1420459999999366,
+        2.184943000000203,
+        2.159375000000182,
+        2.4304739999997764,
+        2.279756000000816,
+        2.3712040000000343
+      ],
+      "referenceEvidenceBytes": 2706,
+      "guidedEvidenceBytes": 10025
+    },
+    {
+      "name": "nested",
+      "domain": 3,
+      "attempted": 3,
+      "selected": "candidate_3",
+      "baselineRuns": 3,
+      "referenceCandidateRuns": 9,
+      "guidedCandidateRuns": 7,
+      "referenceTotalRuns": 12,
+      "guidedTotalRuns": 10,
+      "learned": [
+        1
+      ],
+      "referenceMedianMs": 6.233767000000626,
+      "guidedMedianMs": 4.988769999999931,
+      "speedup": 1.2495599115615095,
+      "referenceSamplesMs": [
+        9.486429999999928,
+        6.233767000000626,
+        7.2921440000000075,
+        17.69890000000032,
+        5.86518199999955,
+        5.550317000000177,
+        5.388872999999876
+      ],
+      "guidedSamplesMs": [
+        4.975900999999794,
+        4.869779999999992,
+        7.777774000000136,
+        8.793154999999388,
+        4.988769999999931,
+        4.9474780000000464,
+        5.10985299999993
+      ],
+      "referenceEvidenceBytes": 9697,
+      "guidedEvidenceBytes": 16643
+    },
+    {
+      "name": "scaled-32",
+      "domain": 32,
+      "attempted": 3,
+      "selected": "candidate_3",
+      "baselineRuns": 32,
+      "referenceCandidateRuns": 96,
+      "guidedCandidateRuns": 36,
+      "referenceTotalRuns": 128,
+      "guidedTotalRuns": 68,
+      "learned": [
+        1
+      ],
+      "referenceMedianMs": 77.77964699999939,
+      "guidedMedianMs": 41.41097500000069,
+      "speedup": 1.878237520367441,
+      "referenceSamplesMs": [
+        74.50022499999977,
+        73.46815900000001,
+        70.16771299999982,
+        79.92642399999932,
+        79.16075900000033,
+        78.00486699999965,
+        77.77964699999939
+      ],
+      "guidedSamplesMs": [
+        38.453786999999465,
+        37.10688599999958,
+        47.1431249999996,
+        44.318898999999874,
+        40.213949999999386,
+        41.41097500000069,
+        43.00882300000012
+      ],
+      "referenceEvidenceBytes": 52048,
+      "guidedEvidenceBytes": 43846
+    },
+    {
+      "name": "late-32",
+      "domain": 32,
+      "attempted": 3,
+      "selected": "candidate_3",
+      "baselineRuns": 32,
+      "referenceCandidateRuns": 96,
+      "guidedCandidateRuns": 66,
+      "referenceTotalRuns": 128,
+      "guidedTotalRuns": 98,
+      "learned": [
+        31
+      ],
+      "referenceMedianMs": 69.72273200000018,
+      "guidedMedianMs": 59.96397699999943,
+      "speedup": 1.162743625226873,
+      "referenceSamplesMs": [
+        69.72273200000018,
+        69.42326999999932,
+        70.29379300000073,
+        80.08095700000013,
+        84.06308999999965,
+        67.849909999999,
+        68.22287099999994
+      ],
+      "guidedSamplesMs": [
+        52.357584999999744,
+        52.93487699999969,
+        63.43695300000036,
+        60.65814800000044,
+        61.137039999999615,
+        59.96397699999943,
+        51.76339999999982
+      ],
+      "referenceEvidenceBytes": 34218,
+      "guidedEvidenceBytes": 41901
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+// For reviewed local candidates only, not a sandbox. Native code is never evaluated here.
+import {readFileSync,statSync} from 'node:fs';import {evaluate} from './evaluate.mjs';
+try{if(process.argv.length!==4)throw Error('Usage: score.mjs task-id candidate.json');const f=process.argv[3];if(statSync(f).size>1_000_000)throw Error('Candidate file too large');const b=readFileSync(f);if(b.length>1_000_000)throw Error('Candidate file too large');const r=evaluate(process.argv[2],JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(b)));console.log(JSON.stringify(r,null,2));process.exitCode=r.status==='PASS'?0:2;}catch(e){console.error(JSON.stringify({status:'error',diagnostic:e.message}));process.exitCode=1;}

@@ -1,0 +1,14 @@
+Previous files: 241
+Unchanged: 231
+Changed: 10
+Missing: 0
+companion-flow/research/g2/Flow-Studio.html
+companion-flow/research/g2/dist/kernel.d.ts
+companion-flow/research/g2/dist/kernel.js
+companion-flow/research/g2/dist/session.d.ts
+companion-flow/research/g2/dist/session.js
+companion-flow/research/g2/src/kernel.ts
+companion-flow/research/g2/src/session.ts
+companion-flow/research/worlds/Flow-Worlds.html
+companion-flow/research/worlds/dist/worlds.js
+companion-flow/research/worlds/src/worlds.ts

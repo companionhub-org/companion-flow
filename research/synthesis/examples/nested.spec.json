@@ -1,0 +1,75 @@
+{
+  "version": "flow-exploration-2-preview",
+  "baseline": "signal x=0 signal y=0 derive goal=x+x+x event set(v) on set(v){x=v y=v*4}",
+  "prefix": [
+    {
+      "until": 0,
+      "inputs": []
+    }
+  ],
+  "suffix": [
+    {
+      "until": 4,
+      "inputs": []
+    }
+  ],
+  "axes": [
+    {
+      "name": "work",
+      "stage": 0,
+      "choices": [
+        {
+          "label": "idle",
+          "inputs": []
+        },
+        {
+          "label": "small",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                2
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "large",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                7
+              ],
+              "at": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observe": [
+    "y",
+    "goal"
+  ],
+  "requirements": [
+    {
+      "id": "triple",
+      "scope": "final",
+      "predicate": {
+        "op": "eq",
+        "left": {
+          "ref": "y"
+        },
+        "right": {
+          "ref": "goal"
+        }
+      }
+    }
+  ],
+  "maxScenarios": 3,
+  "maxWitnesses": 1
+}

@@ -1,0 +1,252 @@
+{
+  "version": "flow-exploration-2-preview",
+  "maxWitnesses": 3,
+  "baseline": "signal reading=4 derive inverse=12/reading event begin() event received(id,ok,v) on begin(){print(\"request\") request instrument(12) then received} on received(id,ok,v){reading=v print(\"response\") print(inverse)}",
+  "prefix": [
+    {
+      "until": 1,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "begin",
+          "args": [],
+          "at": 1
+        }
+      ]
+    }
+  ],
+  "suffix": [
+    {
+      "until": 3,
+      "inputs": []
+    },
+    {
+      "until": 6,
+      "inputs": []
+    }
+  ],
+  "axes": [
+    {
+      "name": "reply",
+      "stage": 0,
+      "choices": [
+        {
+          "label": "c0",
+          "inputs": []
+        },
+        {
+          "label": "c1",
+          "inputs": [
+            {
+              "kind": "respond",
+              "id": 1,
+              "ok": true,
+              "value": 2,
+              "at": 2
+            }
+          ]
+        },
+        {
+          "label": "c2",
+          "inputs": [
+            {
+              "kind": "respond",
+              "id": 1,
+              "ok": true,
+              "value": 3,
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "c3",
+          "inputs": [
+            {
+              "kind": "respond",
+              "id": 1,
+              "ok": true,
+              "value": 6,
+              "at": 4
+            }
+          ]
+        },
+        {
+          "label": "c4",
+          "inputs": [
+            {
+              "kind": "respond",
+              "id": 1,
+              "ok": true,
+              "value": 12,
+              "at": 5
+            }
+          ]
+        },
+        {
+          "label": "c5",
+          "inputs": [
+            {
+              "kind": "respond",
+              "id": 1,
+              "ok": true,
+              "value": 4,
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "c6",
+          "inputs": [
+            {
+              "kind": "respond",
+              "id": 1,
+              "ok": true,
+              "value": 2,
+              "at": 7
+            }
+          ]
+        },
+        {
+          "label": "c7",
+          "inputs": [
+            {
+              "kind": "respond",
+              "id": 1,
+              "ok": true,
+              "value": 0,
+              "at": 2
+            }
+          ]
+        },
+        {
+          "label": "c8",
+          "inputs": [
+            {
+              "kind": "respond",
+              "id": 1,
+              "ok": true,
+              "value": 0,
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "c9",
+          "inputs": [
+            {
+              "kind": "respond",
+              "id": 1,
+              "ok": true,
+              "value": 0,
+              "at": 4
+            }
+          ]
+        },
+        {
+          "label": "c10",
+          "inputs": [
+            {
+              "kind": "respond",
+              "id": 1,
+              "ok": true,
+              "value": 0,
+              "at": 5
+            }
+          ]
+        },
+        {
+          "label": "c11",
+          "inputs": [
+            {
+              "kind": "respond",
+              "id": 1,
+              "ok": true,
+              "value": 0,
+              "at": 6
+            }
+          ]
+        },
+        {
+          "label": "c12",
+          "inputs": [
+            {
+              "kind": "respond",
+              "id": 1,
+              "ok": true,
+              "value": -2,
+              "at": 2
+            }
+          ]
+        },
+        {
+          "label": "c13",
+          "inputs": [
+            {
+              "kind": "respond",
+              "id": 1,
+              "ok": true,
+              "value": -3,
+              "at": 5
+            }
+          ]
+        },
+        {
+          "label": "c14",
+          "inputs": [
+            {
+              "kind": "respond",
+              "id": 99,
+              "ok": true,
+              "value": 2,
+              "at": 2
+            }
+          ]
+        },
+        {
+          "label": "c15",
+          "inputs": [
+            {
+              "kind": "respond",
+              "id": 1,
+              "ok": true,
+              "value": 0,
+              "at": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observe": [
+    "reading",
+    "inverse"
+  ],
+  "requirements": [
+    {
+      "id": "timely",
+      "scope": "response",
+      "from": 0,
+      "through": 1,
+      "within": 3,
+      "trigger": "request",
+      "response": "response"
+    },
+    {
+      "id": "positive",
+      "scope": "commits",
+      "predicate": {
+        "op": "gte",
+        "left": {
+          "ref": "reading"
+        },
+        "right": {
+          "lit": 0
+        }
+      }
+    }
+  ],
+  "capabilities": {
+    "instrument": "number"
+  },
+  "maxScenarios": 16
+}

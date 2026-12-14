@@ -1,0 +1,22 @@
+// Virtual laboratory: calibration is requested, then the host supplies a result.
+// No sensor or device is accessed.
+signal reading = 20
+signal corrected = 20
+signal accepted = false
+derive difference = corrected - reading
+
+event calibrated(id, ok, value)
+on calibrated(id, ok, value) {
+    accepted = ok
+    corrected = value
+    print(accepted)
+    print(difference)
+}
+
+after 5 ms {
+    request calibrate(reading) then calibrated
+    print("calibration requested")
+}
+after 10 ms {
+    print(corrected)
+}

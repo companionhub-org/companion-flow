@@ -1,0 +1,5 @@
+Node v22.16.0 platform linux x64
+20 inject+step pairs; one scalar changed; full journaling; median of 3 runs
+{"signals":100,"medianMs":4.47,"traceChars":45315,"fuelSpent":100}
+{"signals":1000,"medianMs":30.43,"traceChars":393615,"fuelSpent":100}
+{"signals":5000,"medianMs":216.6,"traceChars":2113615,"fuelSpent":100}

@@ -1,0 +1,214 @@
+[
+  {
+    "id": "reactive-diamond",
+    "description": "Initialize stock=10; derive double=stock*2, plus=stock+1, total=double+plus. For each external adjust(delta), add delta to stock and print total. No extra outputs, events or effects. Observe initialization, bootstrap, every committed transition and final state. All times integer ms; equal-time inputs follow admission order.",
+    "capabilities": {},
+    "publicExamples": [
+      {
+        "id": 0,
+        "plan": [
+          {
+            "until": 10,
+            "inputs": []
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "plan": [
+          {
+            "until": 10,
+            "inputs": [
+              {
+                "kind": "inject",
+                "name": "adjust",
+                "args": [
+                  3
+                ],
+                "at": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "event-order",
+    "description": "Initialize x=1. External add(n) has two ordered handlers: first x=x+n, print x, emit note(x); second x=x*2, print x. note(v) prints v then current x, without writing. Emitted note is dispatched at the next microstep. No other work. All external inputs admitted before dispatch. Same-tag external events ordered by admission.",
+    "capabilities": {},
+    "publicExamples": [
+      {
+        "id": 0,
+        "plan": [
+          {
+            "until": 10,
+            "inputs": []
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "plan": [
+          {
+            "until": 10,
+            "inputs": [
+              {
+                "kind": "inject",
+                "name": "add",
+                "args": [
+                  3
+                ],
+                "at": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "temporal-boundaries",
+    "description": "Initialize x=0. Exactly two one-shot timers: after 2 ms increment x by 2 and print x; after 5 ms multiply x by 3 and print x. External add(n) adds n and prints x. Timers were scheduled at bootstrap, before external admissions. No other work. All cases end at 5 ms.",
+    "capabilities": {},
+    "publicExamples": [
+      {
+        "id": 0,
+        "plan": [
+          {
+            "until": 5,
+            "inputs": []
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "plan": [
+          {
+            "until": 5,
+            "inputs": [
+              {
+                "kind": "inject",
+                "name": "add",
+                "args": [
+                  3
+                ],
+                "at": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "transaction-rollback",
+    "description": "Initialize x=2, derive ratio=12/x. On external setValue(v), set x=v, print x, emit note(x). On note(n), print n. Reconcile derives at commit. When v=0, transaction must fault with E_DIV_ZERO, rolling back x, derived, output and emitted note; consume failed input, retain remaining queue. A deliberately expected fault is a successful test outcome only if all specified rollback observations match.",
+    "capabilities": {},
+    "publicExamples": [
+      {
+        "id": 0,
+        "plan": [
+          {
+            "until": 4,
+            "inputs": [
+              {
+                "kind": "inject",
+                "name": "setValue",
+                "args": [
+                  2
+                ],
+                "at": 1
+              },
+              {
+                "kind": "inject",
+                "name": "setValue",
+                "args": [
+                  3
+                ],
+                "at": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "plan": [
+          {
+            "until": 4,
+            "inputs": [
+              {
+                "kind": "inject",
+                "name": "setValue",
+                "args": [
+                  0
+                ],
+                "at": 1
+              },
+              {
+                "kind": "inject",
+                "name": "setValue",
+                "args": [
+                  3
+                ],
+                "at": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alternative-effects",
+    "description": "Initialize reading=20, corrected=20, accepted=false; derive difference=corrected-reading. At 2 ms request mock(reading) then done; print \"requested\". On done(id,ok,v), set accepted=ok, corrected=v, print accepted then difference. At 6 ms print corrected. Grant mock:number. Common prefix closes at 2 ms; alternative cases provide different simulated responses to request 2 at 3..5 ms. No real I/O or extra work. Compare each case separately with the same prefix.",
+    "capabilities": {
+      "mock": "number"
+    },
+    "publicExamples": [
+      {
+        "id": 0,
+        "plan": [
+          {
+            "until": 2,
+            "inputs": []
+          },
+          {
+            "until": 6,
+            "inputs": [
+              {
+                "kind": "respond",
+                "id": 2,
+                "ok": true,
+                "value": -5,
+                "at": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "plan": [
+          {
+            "until": 2,
+            "inputs": []
+          },
+          {
+            "until": 6,
+            "inputs": [
+              {
+                "kind": "respond",
+                "id": 2,
+                "ok": true,
+                "value": 23,
+                "at": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

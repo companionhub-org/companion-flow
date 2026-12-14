@@ -1,0 +1,3065 @@
+{
+  "version": "flow-change-audit-1-preview",
+  "verdict": "differences-found",
+  "rows": [
+    {
+      "id": "case0",
+      "status": "fail",
+      "differences": [
+        "barriers",
+        "outputs"
+      ],
+      "firstBarrier": 1,
+      "baseline": {
+        "status": "complete",
+        "diagnostic": null,
+        "barriers": [
+          {
+            "until": 4,
+            "values": {
+              "stock": 12,
+              "backlog": 0,
+              "shipped": 21,
+              "reorders": 0
+            }
+          },
+          {
+            "until": 8,
+            "values": {
+              "stock": 2,
+              "backlog": 0,
+              "shipped": 37,
+              "reorders": 2
+            }
+          },
+          {
+            "until": 12,
+            "values": {
+              "stock": 10,
+              "backlog": 10,
+              "shipped": 38,
+              "reorders": 4
+            }
+          },
+          {
+            "until": 16,
+            "values": {
+              "stock": 17,
+              "backlog": 10,
+              "shipped": 40,
+              "reorders": 4
+            }
+          },
+          {
+            "until": 30,
+            "values": {
+              "stock": 20,
+              "backlog": 10,
+              "shipped": 40,
+              "reorders": 4
+            }
+          }
+        ],
+        "outputs": [
+          {
+            "time": [
+              6,
+              0
+            ],
+            "value": 12
+          },
+          {
+            "time": [
+              7,
+              0
+            ],
+            "value": 15
+          },
+          {
+            "time": [
+              9,
+              0
+            ],
+            "value": 5
+          },
+          {
+            "time": [
+              10,
+              0
+            ],
+            "value": 7
+          },
+          {
+            "time": [
+              12,
+              0
+            ],
+            "value": 10
+          },
+          {
+            "time": [
+              13,
+              0
+            ],
+            "value": 13
+          },
+          {
+            "time": [
+              14,
+              0
+            ],
+            "value": 16
+          },
+          {
+            "time": [
+              16,
+              0
+            ],
+            "value": 17
+          },
+          {
+            "time": [
+              20,
+              0
+            ],
+            "value": 20
+          }
+        ],
+        "requests": []
+      },
+      "candidate": {
+        "status": "complete",
+        "diagnostic": null,
+        "barriers": [
+          {
+            "until": 4,
+            "values": {
+              "stock": 12,
+              "backlog": 0,
+              "shipped": 21,
+              "reorders": 0
+            }
+          },
+          {
+            "until": 8,
+            "values": {
+              "stock": 4,
+              "backlog": 0,
+              "shipped": 37,
+              "reorders": 1
+            }
+          },
+          {
+            "until": 12,
+            "values": {
+              "stock": 5,
+              "backlog": 0,
+              "shipped": 48,
+              "reorders": 3
+            }
+          },
+          {
+            "until": 16,
+            "values": {
+              "stock": 15,
+              "backlog": 0,
+              "shipped": 50,
+              "reorders": 3
+            }
+          },
+          {
+            "until": 30,
+            "values": {
+              "stock": 19,
+              "backlog": 0,
+              "shipped": 50,
+              "reorders": 3
+            }
+          }
+        ],
+        "outputs": [
+          {
+            "time": [
+              6,
+              0
+            ],
+            "value": 13
+          },
+          {
+            "time": [
+              7,
+              0
+            ],
+            "value": 17
+          },
+          {
+            "time": [
+              9,
+              0
+            ],
+            "value": 8
+          },
+          {
+            "time": [
+              10,
+              0
+            ],
+            "value": 11
+          },
+          {
+            "time": [
+              12,
+              0
+            ],
+            "value": 5
+          },
+          {
+            "time": [
+              13,
+              0
+            ],
+            "value": 9
+          },
+          {
+            "time": [
+              14,
+              0
+            ],
+            "value": 13
+          },
+          {
+            "time": [
+              16,
+              0
+            ],
+            "value": 15
+          },
+          {
+            "time": [
+              20,
+              0
+            ],
+            "value": 19
+          }
+        ],
+        "requests": []
+      },
+      "expected": {
+        "auditCount": 18
+      }
+    },
+    {
+      "id": "case1",
+      "status": "fail",
+      "differences": [
+        "barriers",
+        "outputs"
+      ],
+      "firstBarrier": 1,
+      "baseline": {
+        "status": "complete",
+        "diagnostic": null,
+        "barriers": [
+          {
+            "until": 4,
+            "values": {
+              "stock": 12,
+              "backlog": 0,
+              "shipped": 21,
+              "reorders": 0
+            }
+          },
+          {
+            "until": 8,
+            "values": {
+              "stock": 2,
+              "backlog": 0,
+              "shipped": 37,
+              "reorders": 2
+            }
+          },
+          {
+            "until": 12,
+            "values": {
+              "stock": 11,
+              "backlog": 9,
+              "shipped": 39,
+              "reorders": 3
+            }
+          },
+          {
+            "until": 16,
+            "values": {
+              "stock": 17,
+              "backlog": 8,
+              "shipped": 42,
+              "reorders": 3
+            }
+          },
+          {
+            "until": 30,
+            "values": {
+              "stock": 20,
+              "backlog": 8,
+              "shipped": 42,
+              "reorders": 3
+            }
+          }
+        ],
+        "outputs": [
+          {
+            "time": [
+              6,
+              0
+            ],
+            "value": 12
+          },
+          {
+            "time": [
+              7,
+              0
+            ],
+            "value": 15
+          },
+          {
+            "time": [
+              9,
+              0
+            ],
+            "value": 5
+          },
+          {
+            "time": [
+              10,
+              0
+            ],
+            "value": 6
+          },
+          {
+            "time": [
+              12,
+              0
+            ],
+            "value": 11
+          },
+          {
+            "time": [
+              13,
+              0
+            ],
+            "value": 14
+          },
+          {
+            "time": [
+              14,
+              0
+            ],
+            "value": 17
+          },
+          {
+            "time": [
+              16,
+              0
+            ],
+            "value": 17
+          },
+          {
+            "time": [
+              20,
+              0
+            ],
+            "value": 20
+          }
+        ],
+        "requests": []
+      },
+      "candidate": {
+        "status": "complete",
+        "diagnostic": null,
+        "barriers": [
+          {
+            "until": 4,
+            "values": {
+              "stock": 12,
+              "backlog": 0,
+              "shipped": 21,
+              "reorders": 0
+            }
+          },
+          {
+            "until": 8,
+            "values": {
+              "stock": 4,
+              "backlog": 0,
+              "shipped": 37,
+              "reorders": 1
+            }
+          },
+          {
+            "until": 12,
+            "values": {
+              "stock": 7,
+              "backlog": 0,
+              "shipped": 48,
+              "reorders": 3
+            }
+          },
+          {
+            "until": 16,
+            "values": {
+              "stock": 16,
+              "backlog": 0,
+              "shipped": 51,
+              "reorders": 3
+            }
+          },
+          {
+            "until": 30,
+            "values": {
+              "stock": 20,
+              "backlog": 0,
+              "shipped": 51,
+              "reorders": 3
+            }
+          }
+        ],
+        "outputs": [
+          {
+            "time": [
+              6,
+              0
+            ],
+            "value": 13
+          },
+          {
+            "time": [
+              7,
+              0
+            ],
+            "value": 17
+          },
+          {
+            "time": [
+              9,
+              0
+            ],
+            "value": 8
+          },
+          {
+            "time": [
+              10,
+              0
+            ],
+            "value": 10
+          },
+          {
+            "time": [
+              12,
+              0
+            ],
+            "value": 7
+          },
+          {
+            "time": [
+              13,
+              0
+            ],
+            "value": 11
+          },
+          {
+            "time": [
+              14,
+              0
+            ],
+            "value": 15
+          },
+          {
+            "time": [
+              16,
+              0
+            ],
+            "value": 16
+          },
+          {
+            "time": [
+              20,
+              0
+            ],
+            "value": 20
+          }
+        ],
+        "requests": []
+      },
+      "expected": {
+        "auditCount": 18
+      }
+    },
+    {
+      "id": "case2",
+      "status": "fail",
+      "differences": [
+        "barriers",
+        "outputs"
+      ],
+      "firstBarrier": 1,
+      "baseline": {
+        "status": "complete",
+        "diagnostic": null,
+        "barriers": [
+          {
+            "until": 4,
+            "values": {
+              "stock": 12,
+              "backlog": 0,
+              "shipped": 21,
+              "reorders": 0
+            }
+          },
+          {
+            "until": 8,
+            "values": {
+              "stock": 2,
+              "backlog": 0,
+              "shipped": 37,
+              "reorders": 2
+            }
+          },
+          {
+            "until": 12,
+            "values": {
+              "stock": 4,
+              "backlog": 0,
+              "shipped": 48,
+              "reorders": 4
+            }
+          },
+          {
+            "until": 16,
+            "values": {
+              "stock": 9,
+              "backlog": 0,
+              "shipped": 52,
+              "reorders": 5
+            }
+          },
+          {
+            "until": 30,
+            "values": {
+              "stock": 12,
+              "backlog": 0,
+              "shipped": 52,
+              "reorders": 5
+            }
+          }
+        ],
+        "outputs": [
+          {
+            "time": [
+              6,
+              0
+            ],
+            "value": 12
+          },
+          {
+            "time": [
+              7,
+              0
+            ],
+            "value": 15
+          },
+          {
+            "time": [
+              9,
+              0
+            ],
+            "value": 5
+          },
+          {
+            "time": [
+              10,
+              0
+            ],
+            "value": 5
+          },
+          {
+            "time": [
+              12,
+              0
+            ],
+            "value": 4
+          },
+          {
+            "time": [
+              13,
+              0
+            ],
+            "value": 7
+          },
+          {
+            "time": [
+              14,
+              0
+            ],
+            "value": 10
+          },
+          {
+            "time": [
+              16,
+              0
+            ],
+            "value": 9
+          },
+          {
+            "time": [
+              20,
+              0
+            ],
+            "value": 12
+          }
+        ],
+        "requests": []
+      },
+      "candidate": {
+        "status": "complete",
+        "diagnostic": null,
+        "barriers": [
+          {
+            "until": 4,
+            "values": {
+              "stock": 12,
+              "backlog": 0,
+              "shipped": 21,
+              "reorders": 0
+            }
+          },
+          {
+            "until": 8,
+            "values": {
+              "stock": 4,
+              "backlog": 0,
+              "shipped": 37,
+              "reorders": 1
+            }
+          },
+          {
+            "until": 12,
+            "values": {
+              "stock": 9,
+              "backlog": 0,
+              "shipped": 48,
+              "reorders": 3
+            }
+          },
+          {
+            "until": 16,
+            "values": {
+              "stock": 17,
+              "backlog": 0,
+              "shipped": 52,
+              "reorders": 3
+            }
+          },
+          {
+            "until": 30,
+            "values": {
+              "stock": 21,
+              "backlog": 0,
+              "shipped": 52,
+              "reorders": 3
+            }
+          }
+        ],
+        "outputs": [
+          {
+            "time": [
+              6,
+              0
+            ],
+            "value": 13
+          },
+          {
+            "time": [
+              7,
+              0
+            ],
+            "value": 17
+          },
+          {
+            "time": [
+              9,
+              0
+            ],
+            "value": 8
+          },
+          {
+            "time": [
+              10,
+              0
+            ],
+            "value": 9
+          },
+          {
+            "time": [
+              12,
+              0
+            ],
+            "value": 9
+          },
+          {
+            "time": [
+              13,
+              0
+            ],
+            "value": 13
+          },
+          {
+            "time": [
+              14,
+              0
+            ],
+            "value": 17
+          },
+          {
+            "time": [
+              16,
+              0
+            ],
+            "value": 17
+          },
+          {
+            "time": [
+              20,
+              0
+            ],
+            "value": 21
+          }
+        ],
+        "requests": []
+      },
+      "expected": {
+        "auditCount": 18
+      }
+    },
+    {
+      "id": "case3",
+      "status": "fail",
+      "differences": [
+        "barriers",
+        "outputs"
+      ],
+      "firstBarrier": 1,
+      "baseline": {
+        "status": "complete",
+        "diagnostic": null,
+        "barriers": [
+          {
+            "until": 4,
+            "values": {
+              "stock": 12,
+              "backlog": 0,
+              "shipped": 21,
+              "reorders": 0
+            }
+          },
+          {
+            "until": 8,
+            "values": {
+              "stock": 2,
+              "backlog": 0,
+              "shipped": 37,
+              "reorders": 2
+            }
+          },
+          {
+            "until": 12,
+            "values": {
+              "stock": 6,
+              "backlog": 0,
+              "shipped": 48,
+              "reorders": 4
+            }
+          },
+          {
+            "until": 16,
+            "values": {
+              "stock": 10,
+              "backlog": 0,
+              "shipped": 53,
+              "reorders": 5
+            }
+          },
+          {
+            "until": 30,
+            "values": {
+              "stock": 13,
+              "backlog": 0,
+              "shipped": 53,
+              "reorders": 5
+            }
+          }
+        ],
+        "outputs": [
+          {
+            "time": [
+              6,
+              0
+            ],
+            "value": 12
+          },
+          {
+            "time": [
+              7,
+              0
+            ],
+            "value": 15
+          },
+          {
+            "time": [
+              9,
+              0
+            ],
+            "value": 5
+          },
+          {
+            "time": [
+              10,
+              0
+            ],
+            "value": 4
+          },
+          {
+            "time": [
+              12,
+              0
+            ],
+            "value": 6
+          },
+          {
+            "time": [
+              13,
+              0
+            ],
+            "value": 9
+          },
+          {
+            "time": [
+              14,
+              0
+            ],
+            "value": 12
+          },
+          {
+            "time": [
+              16,
+              0
+            ],
+            "value": 10
+          },
+          {
+            "time": [
+              20,
+              0
+            ],
+            "value": 13
+          }
+        ],
+        "requests": []
+      },
+      "candidate": {
+        "status": "complete",
+        "diagnostic": null,
+        "barriers": [
+          {
+            "until": 4,
+            "values": {
+              "stock": 12,
+              "backlog": 0,
+              "shipped": 21,
+              "reorders": 0
+            }
+          },
+          {
+            "until": 8,
+            "values": {
+              "stock": 4,
+              "backlog": 0,
+              "shipped": 37,
+              "reorders": 1
+            }
+          },
+          {
+            "until": 12,
+            "values": {
+              "stock": 11,
+              "backlog": 0,
+              "shipped": 48,
+              "reorders": 3
+            }
+          },
+          {
+            "until": 16,
+            "values": {
+              "stock": 18,
+              "backlog": 0,
+              "shipped": 53,
+              "reorders": 3
+            }
+          },
+          {
+            "until": 30,
+            "values": {
+              "stock": 22,
+              "backlog": 0,
+              "shipped": 53,
+              "reorders": 3
+            }
+          }
+        ],
+        "outputs": [
+          {
+            "time": [
+              6,
+              0
+            ],
+            "value": 13
+          },
+          {
+            "time": [
+              7,
+              0
+            ],
+            "value": 17
+          },
+          {
+            "time": [
+              9,
+              0
+            ],
+            "value": 8
+          },
+          {
+            "time": [
+              10,
+              0
+            ],
+            "value": 8
+          },
+          {
+            "time": [
+              12,
+              0
+            ],
+            "value": 11
+          },
+          {
+            "time": [
+              13,
+              0
+            ],
+            "value": 15
+          },
+          {
+            "time": [
+              14,
+              0
+            ],
+            "value": 19
+          },
+          {
+            "time": [
+              16,
+              0
+            ],
+            "value": 18
+          },
+          {
+            "time": [
+              20,
+              0
+            ],
+            "value": 22
+          }
+        ],
+        "requests": []
+      },
+      "expected": {
+        "auditCount": 18
+      }
+    },
+    {
+      "id": "case4",
+      "status": "fail",
+      "differences": [
+        "barriers",
+        "outputs"
+      ],
+      "firstBarrier": 1,
+      "baseline": {
+        "status": "complete",
+        "diagnostic": null,
+        "barriers": [
+          {
+            "until": 4,
+            "values": {
+              "stock": 12,
+              "backlog": 0,
+              "shipped": 21,
+              "reorders": 0
+            }
+          },
+          {
+            "until": 8,
+            "values": {
+              "stock": 2,
+              "backlog": 0,
+              "shipped": 37,
+              "reorders": 2
+            }
+          },
+          {
+            "until": 12,
+            "values": {
+              "stock": 8,
+              "backlog": 0,
+              "shipped": 48,
+              "reorders": 4
+            }
+          },
+          {
+            "until": 16,
+            "values": {
+              "stock": 11,
+              "backlog": 0,
+              "shipped": 54,
+              "reorders": 4
+            }
+          },
+          {
+            "until": 30,
+            "values": {
+              "stock": 14,
+              "backlog": 0,
+              "shipped": 54,
+              "reorders": 4
+            }
+          }
+        ],
+        "outputs": [
+          {
+            "time": [
+              6,
+              0
+            ],
+            "value": 12
+          },
+          {
+            "time": [
+              7,
+              0
+            ],
+            "value": 15
+          },
+          {
+            "time": [
+              9,
+              0
+            ],
+            "value": 5
+          },
+          {
+            "time": [
+              10,
+              0
+            ],
+            "value": 3
+          },
+          {
+            "time": [
+              12,
+              0
+            ],
+            "value": 8
+          },
+          {
+            "time": [
+              13,
+              0
+            ],
+            "value": 11
+          },
+          {
+            "time": [
+              14,
+              0
+            ],
+            "value": 14
+          },
+          {
+            "time": [
+              16,
+              0
+            ],
+            "value": 11
+          },
+          {
+            "time": [
+              20,
+              0
+            ],
+            "value": 14
+          }
+        ],
+        "requests": []
+      },
+      "candidate": {
+        "status": "complete",
+        "diagnostic": null,
+        "barriers": [
+          {
+            "until": 4,
+            "values": {
+              "stock": 12,
+              "backlog": 0,
+              "shipped": 21,
+              "reorders": 0
+            }
+          },
+          {
+            "until": 8,
+            "values": {
+              "stock": 4,
+              "backlog": 0,
+              "shipped": 37,
+              "reorders": 1
+            }
+          },
+          {
+            "until": 12,
+            "values": {
+              "stock": 13,
+              "backlog": 0,
+              "shipped": 48,
+              "reorders": 2
+            }
+          },
+          {
+            "until": 16,
+            "values": {
+              "stock": 19,
+              "backlog": 0,
+              "shipped": 54,
+              "reorders": 2
+            }
+          },
+          {
+            "until": 30,
+            "values": {
+              "stock": 23,
+              "backlog": 0,
+              "shipped": 54,
+              "reorders": 2
+            }
+          }
+        ],
+        "outputs": [
+          {
+            "time": [
+              6,
+              0
+            ],
+            "value": 13
+          },
+          {
+            "time": [
+              7,
+              0
+            ],
+            "value": 17
+          },
+          {
+            "time": [
+              9,
+              0
+            ],
+            "value": 8
+          },
+          {
+            "time": [
+              10,
+              0
+            ],
+            "value": 7
+          },
+          {
+            "time": [
+              12,
+              0
+            ],
+            "value": 13
+          },
+          {
+            "time": [
+              13,
+              0
+            ],
+            "value": 17
+          },
+          {
+            "time": [
+              14,
+              0
+            ],
+            "value": 21
+          },
+          {
+            "time": [
+              16,
+              0
+            ],
+            "value": 19
+          },
+          {
+            "time": [
+              20,
+              0
+            ],
+            "value": 23
+          }
+        ],
+        "requests": []
+      },
+      "expected": {
+        "auditCount": 18
+      }
+    },
+    {
+      "id": "case5",
+      "status": "fail",
+      "differences": [
+        "barriers",
+        "outputs"
+      ],
+      "firstBarrier": 1,
+      "baseline": {
+        "status": "complete",
+        "diagnostic": null,
+        "barriers": [
+          {
+            "until": 4,
+            "values": {
+              "stock": 12,
+              "backlog": 0,
+              "shipped": 21,
+              "reorders": 0
+            }
+          },
+          {
+            "until": 8,
+            "values": {
+              "stock": 2,
+              "backlog": 0,
+              "shipped": 37,
+              "reorders": 2
+            }
+          },
+          {
+            "until": 12,
+            "values": {
+              "stock": 16,
+              "backlog": 6,
+              "shipped": 42,
+              "reorders": 3
+            }
+          },
+          {
+            "until": 16,
+            "values": {
+              "stock": 18,
+              "backlog": 1,
+              "shipped": 49,
+              "reorders": 3
+            }
+          },
+          {
+            "until": 30,
+            "values": {
+              "stock": 21,
+              "backlog": 1,
+              "shipped": 49,
+              "reorders": 3
+            }
+          }
+        ],
+        "outputs": [
+          {
+            "time": [
+              6,
+              0
+            ],
+            "value": 12
+          },
+          {
+            "time": [
+              7,
+              0
+            ],
+            "value": 15
+          },
+          {
+            "time": [
+              9,
+              0
+            ],
+            "value": 5
+          },
+          {
+            "time": [
+              10,
+              0
+            ],
+            "value": 8
+          },
+          {
+            "time": [
+              12,
+              0
+            ],
+            "value": 16
+          },
+          {
+            "time": [
+              13,
+              0
+            ],
+            "value": 19
+          },
+          {
+            "time": [
+              14,
+              0
+            ],
+            "value": 22
+          },
+          {
+            "time": [
+              16,
+              0
+            ],
+            "value": 18
+          },
+          {
+            "time": [
+              20,
+              0
+            ],
+            "value": 21
+          }
+        ],
+        "requests": []
+      },
+      "candidate": {
+        "status": "complete",
+        "diagnostic": null,
+        "barriers": [
+          {
+            "until": 4,
+            "values": {
+              "stock": 12,
+              "backlog": 0,
+              "shipped": 21,
+              "reorders": 0
+            }
+          },
+          {
+            "until": 8,
+            "values": {
+              "stock": 4,
+              "backlog": 0,
+              "shipped": 37,
+              "reorders": 1
+            }
+          },
+          {
+            "until": 12,
+            "values": {
+              "stock": 15,
+              "backlog": 0,
+              "shipped": 48,
+              "reorders": 2
+            }
+          },
+          {
+            "until": 16,
+            "values": {
+              "stock": 20,
+              "backlog": 0,
+              "shipped": 55,
+              "reorders": 2
+            }
+          },
+          {
+            "until": 30,
+            "values": {
+              "stock": 24,
+              "backlog": 0,
+              "shipped": 55,
+              "reorders": 2
+            }
+          }
+        ],
+        "outputs": [
+          {
+            "time": [
+              6,
+              0
+            ],
+            "value": 13
+          },
+          {
+            "time": [
+              7,
+              0
+            ],
+            "value": 17
+          },
+          {
+            "time": [
+              9,
+              0
+            ],
+            "value": 8
+          },
+          {
+            "time": [
+              10,
+              0
+            ],
+            "value": 6
+          },
+          {
+            "time": [
+              12,
+              0
+            ],
+            "value": 15
+          },
+          {
+            "time": [
+              13,
+              0
+            ],
+            "value": 19
+          },
+          {
+            "time": [
+              14,
+              0
+            ],
+            "value": 23
+          },
+          {
+            "time": [
+              16,
+              0
+            ],
+            "value": 20
+          },
+          {
+            "time": [
+              20,
+              0
+            ],
+            "value": 24
+          }
+        ],
+        "requests": []
+      },
+      "expected": {
+        "auditCount": 18
+      }
+    }
+  ],
+  "changedSites": [
+    {
+      "path": [
+        "handlers",
+        0,
+        "body",
+        0,
+        "value",
+        "right"
+      ],
+      "kind": "expression",
+      "from": {
+        "lit": 2
+      },
+      "to": {
+        "lit": 1
+      }
+    },
+    {
+      "path": [
+        "handlers",
+        0,
+        "body",
+        5,
+        "body",
+        0,
+        "value",
+        "right"
+      ],
+      "kind": "expression",
+      "from": {
+        "lit": 4
+      },
+      "to": {
+        "lit": 3
+      }
+    }
+  ],
+  "trials": [
+    {
+      "edit": {
+        "path": [
+          "handlers",
+          0,
+          "body",
+          0,
+          "value",
+          "right"
+        ],
+        "kind": "expression",
+        "from": {
+          "lit": 2
+        },
+        "to": {
+          "lit": 1
+        }
+      },
+      "status": "not-accepted",
+      "remaining": [
+        "case0",
+        "case1",
+        "case2",
+        "case3",
+        "case4",
+        "case5"
+      ],
+      "resolved": []
+    },
+    {
+      "edit": {
+        "path": [
+          "handlers",
+          0,
+          "body",
+          5,
+          "body",
+          0,
+          "value",
+          "right"
+        ],
+        "kind": "expression",
+        "from": {
+          "lit": 4
+        },
+        "to": {
+          "lit": 3
+        }
+      },
+      "status": "accepted",
+      "remaining": [],
+      "resolved": [
+        "case0",
+        "case1",
+        "case2",
+        "case3",
+        "case4",
+        "case5"
+      ]
+    }
+  ],
+  "selected": {
+    "source": "signal stock = 30\nsignal backlog = 0\nsignal shipped = 0\nsignal reorders = 0\nsignal auditCount = 0\nderive low = stock < 8\nevent act(n)\nevent supply(n)\nevent cancel(n)\non act(n) {\n  auditCount = auditCount + 2\n  backlog = backlog + if(stock < n, n, 0)\n  shipped = shipped + if(stock < n, 0, n)\n  stock = stock - if(stock < n, 0, n)\n  reorders = reorders + if(low, 1, 0)\n  after 5 ms { stock = stock + 3 print(stock) }\n}\non supply(n) { stock = stock + n }\non cancel(n) { backlog = if(backlog < n, 0, backlog - n) }\n",
+    "edit": {
+      "path": [
+        "handlers",
+        0,
+        "body",
+        5,
+        "body",
+        0,
+        "value",
+        "right"
+      ],
+      "kind": "expression",
+      "from": {
+        "lit": 4
+      },
+      "to": {
+        "lit": 3
+      }
+    },
+    "rows": [
+      {
+        "id": "case0",
+        "status": "pass",
+        "differences": [],
+        "firstBarrier": null,
+        "baseline": {
+          "status": "complete",
+          "diagnostic": null,
+          "barriers": [
+            {
+              "until": 4,
+              "values": {
+                "stock": 12,
+                "backlog": 0,
+                "shipped": 21,
+                "reorders": 0
+              }
+            },
+            {
+              "until": 8,
+              "values": {
+                "stock": 2,
+                "backlog": 0,
+                "shipped": 37,
+                "reorders": 2
+              }
+            },
+            {
+              "until": 12,
+              "values": {
+                "stock": 10,
+                "backlog": 10,
+                "shipped": 38,
+                "reorders": 4
+              }
+            },
+            {
+              "until": 16,
+              "values": {
+                "stock": 17,
+                "backlog": 10,
+                "shipped": 40,
+                "reorders": 4
+              }
+            },
+            {
+              "until": 30,
+              "values": {
+                "stock": 20,
+                "backlog": 10,
+                "shipped": 40,
+                "reorders": 4
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "time": [
+                6,
+                0
+              ],
+              "value": 12
+            },
+            {
+              "time": [
+                7,
+                0
+              ],
+              "value": 15
+            },
+            {
+              "time": [
+                9,
+                0
+              ],
+              "value": 5
+            },
+            {
+              "time": [
+                10,
+                0
+              ],
+              "value": 7
+            },
+            {
+              "time": [
+                12,
+                0
+              ],
+              "value": 10
+            },
+            {
+              "time": [
+                13,
+                0
+              ],
+              "value": 13
+            },
+            {
+              "time": [
+                14,
+                0
+              ],
+              "value": 16
+            },
+            {
+              "time": [
+                16,
+                0
+              ],
+              "value": 17
+            },
+            {
+              "time": [
+                20,
+                0
+              ],
+              "value": 20
+            }
+          ],
+          "requests": []
+        },
+        "candidate": {
+          "status": "complete",
+          "diagnostic": null,
+          "barriers": [
+            {
+              "until": 4,
+              "values": {
+                "stock": 12,
+                "backlog": 0,
+                "shipped": 21,
+                "reorders": 0
+              }
+            },
+            {
+              "until": 8,
+              "values": {
+                "stock": 2,
+                "backlog": 0,
+                "shipped": 37,
+                "reorders": 2
+              }
+            },
+            {
+              "until": 12,
+              "values": {
+                "stock": 10,
+                "backlog": 10,
+                "shipped": 38,
+                "reorders": 4
+              }
+            },
+            {
+              "until": 16,
+              "values": {
+                "stock": 17,
+                "backlog": 10,
+                "shipped": 40,
+                "reorders": 4
+              }
+            },
+            {
+              "until": 30,
+              "values": {
+                "stock": 20,
+                "backlog": 10,
+                "shipped": 40,
+                "reorders": 4
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "time": [
+                6,
+                0
+              ],
+              "value": 12
+            },
+            {
+              "time": [
+                7,
+                0
+              ],
+              "value": 15
+            },
+            {
+              "time": [
+                9,
+                0
+              ],
+              "value": 5
+            },
+            {
+              "time": [
+                10,
+                0
+              ],
+              "value": 7
+            },
+            {
+              "time": [
+                12,
+                0
+              ],
+              "value": 10
+            },
+            {
+              "time": [
+                13,
+                0
+              ],
+              "value": 13
+            },
+            {
+              "time": [
+                14,
+                0
+              ],
+              "value": 16
+            },
+            {
+              "time": [
+                16,
+                0
+              ],
+              "value": 17
+            },
+            {
+              "time": [
+                20,
+                0
+              ],
+              "value": 20
+            }
+          ],
+          "requests": []
+        },
+        "expected": {
+          "auditCount": 18
+        }
+      },
+      {
+        "id": "case1",
+        "status": "pass",
+        "differences": [],
+        "firstBarrier": null,
+        "baseline": {
+          "status": "complete",
+          "diagnostic": null,
+          "barriers": [
+            {
+              "until": 4,
+              "values": {
+                "stock": 12,
+                "backlog": 0,
+                "shipped": 21,
+                "reorders": 0
+              }
+            },
+            {
+              "until": 8,
+              "values": {
+                "stock": 2,
+                "backlog": 0,
+                "shipped": 37,
+                "reorders": 2
+              }
+            },
+            {
+              "until": 12,
+              "values": {
+                "stock": 11,
+                "backlog": 9,
+                "shipped": 39,
+                "reorders": 3
+              }
+            },
+            {
+              "until": 16,
+              "values": {
+                "stock": 17,
+                "backlog": 8,
+                "shipped": 42,
+                "reorders": 3
+              }
+            },
+            {
+              "until": 30,
+              "values": {
+                "stock": 20,
+                "backlog": 8,
+                "shipped": 42,
+                "reorders": 3
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "time": [
+                6,
+                0
+              ],
+              "value": 12
+            },
+            {
+              "time": [
+                7,
+                0
+              ],
+              "value": 15
+            },
+            {
+              "time": [
+                9,
+                0
+              ],
+              "value": 5
+            },
+            {
+              "time": [
+                10,
+                0
+              ],
+              "value": 6
+            },
+            {
+              "time": [
+                12,
+                0
+              ],
+              "value": 11
+            },
+            {
+              "time": [
+                13,
+                0
+              ],
+              "value": 14
+            },
+            {
+              "time": [
+                14,
+                0
+              ],
+              "value": 17
+            },
+            {
+              "time": [
+                16,
+                0
+              ],
+              "value": 17
+            },
+            {
+              "time": [
+                20,
+                0
+              ],
+              "value": 20
+            }
+          ],
+          "requests": []
+        },
+        "candidate": {
+          "status": "complete",
+          "diagnostic": null,
+          "barriers": [
+            {
+              "until": 4,
+              "values": {
+                "stock": 12,
+                "backlog": 0,
+                "shipped": 21,
+                "reorders": 0
+              }
+            },
+            {
+              "until": 8,
+              "values": {
+                "stock": 2,
+                "backlog": 0,
+                "shipped": 37,
+                "reorders": 2
+              }
+            },
+            {
+              "until": 12,
+              "values": {
+                "stock": 11,
+                "backlog": 9,
+                "shipped": 39,
+                "reorders": 3
+              }
+            },
+            {
+              "until": 16,
+              "values": {
+                "stock": 17,
+                "backlog": 8,
+                "shipped": 42,
+                "reorders": 3
+              }
+            },
+            {
+              "until": 30,
+              "values": {
+                "stock": 20,
+                "backlog": 8,
+                "shipped": 42,
+                "reorders": 3
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "time": [
+                6,
+                0
+              ],
+              "value": 12
+            },
+            {
+              "time": [
+                7,
+                0
+              ],
+              "value": 15
+            },
+            {
+              "time": [
+                9,
+                0
+              ],
+              "value": 5
+            },
+            {
+              "time": [
+                10,
+                0
+              ],
+              "value": 6
+            },
+            {
+              "time": [
+                12,
+                0
+              ],
+              "value": 11
+            },
+            {
+              "time": [
+                13,
+                0
+              ],
+              "value": 14
+            },
+            {
+              "time": [
+                14,
+                0
+              ],
+              "value": 17
+            },
+            {
+              "time": [
+                16,
+                0
+              ],
+              "value": 17
+            },
+            {
+              "time": [
+                20,
+                0
+              ],
+              "value": 20
+            }
+          ],
+          "requests": []
+        },
+        "expected": {
+          "auditCount": 18
+        }
+      },
+      {
+        "id": "case2",
+        "status": "pass",
+        "differences": [],
+        "firstBarrier": null,
+        "baseline": {
+          "status": "complete",
+          "diagnostic": null,
+          "barriers": [
+            {
+              "until": 4,
+              "values": {
+                "stock": 12,
+                "backlog": 0,
+                "shipped": 21,
+                "reorders": 0
+              }
+            },
+            {
+              "until": 8,
+              "values": {
+                "stock": 2,
+                "backlog": 0,
+                "shipped": 37,
+                "reorders": 2
+              }
+            },
+            {
+              "until": 12,
+              "values": {
+                "stock": 4,
+                "backlog": 0,
+                "shipped": 48,
+                "reorders": 4
+              }
+            },
+            {
+              "until": 16,
+              "values": {
+                "stock": 9,
+                "backlog": 0,
+                "shipped": 52,
+                "reorders": 5
+              }
+            },
+            {
+              "until": 30,
+              "values": {
+                "stock": 12,
+                "backlog": 0,
+                "shipped": 52,
+                "reorders": 5
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "time": [
+                6,
+                0
+              ],
+              "value": 12
+            },
+            {
+              "time": [
+                7,
+                0
+              ],
+              "value": 15
+            },
+            {
+              "time": [
+                9,
+                0
+              ],
+              "value": 5
+            },
+            {
+              "time": [
+                10,
+                0
+              ],
+              "value": 5
+            },
+            {
+              "time": [
+                12,
+                0
+              ],
+              "value": 4
+            },
+            {
+              "time": [
+                13,
+                0
+              ],
+              "value": 7
+            },
+            {
+              "time": [
+                14,
+                0
+              ],
+              "value": 10
+            },
+            {
+              "time": [
+                16,
+                0
+              ],
+              "value": 9
+            },
+            {
+              "time": [
+                20,
+                0
+              ],
+              "value": 12
+            }
+          ],
+          "requests": []
+        },
+        "candidate": {
+          "status": "complete",
+          "diagnostic": null,
+          "barriers": [
+            {
+              "until": 4,
+              "values": {
+                "stock": 12,
+                "backlog": 0,
+                "shipped": 21,
+                "reorders": 0
+              }
+            },
+            {
+              "until": 8,
+              "values": {
+                "stock": 2,
+                "backlog": 0,
+                "shipped": 37,
+                "reorders": 2
+              }
+            },
+            {
+              "until": 12,
+              "values": {
+                "stock": 4,
+                "backlog": 0,
+                "shipped": 48,
+                "reorders": 4
+              }
+            },
+            {
+              "until": 16,
+              "values": {
+                "stock": 9,
+                "backlog": 0,
+                "shipped": 52,
+                "reorders": 5
+              }
+            },
+            {
+              "until": 30,
+              "values": {
+                "stock": 12,
+                "backlog": 0,
+                "shipped": 52,
+                "reorders": 5
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "time": [
+                6,
+                0
+              ],
+              "value": 12
+            },
+            {
+              "time": [
+                7,
+                0
+              ],
+              "value": 15
+            },
+            {
+              "time": [
+                9,
+                0
+              ],
+              "value": 5
+            },
+            {
+              "time": [
+                10,
+                0
+              ],
+              "value": 5
+            },
+            {
+              "time": [
+                12,
+                0
+              ],
+              "value": 4
+            },
+            {
+              "time": [
+                13,
+                0
+              ],
+              "value": 7
+            },
+            {
+              "time": [
+                14,
+                0
+              ],
+              "value": 10
+            },
+            {
+              "time": [
+                16,
+                0
+              ],
+              "value": 9
+            },
+            {
+              "time": [
+                20,
+                0
+              ],
+              "value": 12
+            }
+          ],
+          "requests": []
+        },
+        "expected": {
+          "auditCount": 18
+        }
+      },
+      {
+        "id": "case3",
+        "status": "pass",
+        "differences": [],
+        "firstBarrier": null,
+        "baseline": {
+          "status": "complete",
+          "diagnostic": null,
+          "barriers": [
+            {
+              "until": 4,
+              "values": {
+                "stock": 12,
+                "backlog": 0,
+                "shipped": 21,
+                "reorders": 0
+              }
+            },
+            {
+              "until": 8,
+              "values": {
+                "stock": 2,
+                "backlog": 0,
+                "shipped": 37,
+                "reorders": 2
+              }
+            },
+            {
+              "until": 12,
+              "values": {
+                "stock": 6,
+                "backlog": 0,
+                "shipped": 48,
+                "reorders": 4
+              }
+            },
+            {
+              "until": 16,
+              "values": {
+                "stock": 10,
+                "backlog": 0,
+                "shipped": 53,
+                "reorders": 5
+              }
+            },
+            {
+              "until": 30,
+              "values": {
+                "stock": 13,
+                "backlog": 0,
+                "shipped": 53,
+                "reorders": 5
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "time": [
+                6,
+                0
+              ],
+              "value": 12
+            },
+            {
+              "time": [
+                7,
+                0
+              ],
+              "value": 15
+            },
+            {
+              "time": [
+                9,
+                0
+              ],
+              "value": 5
+            },
+            {
+              "time": [
+                10,
+                0
+              ],
+              "value": 4
+            },
+            {
+              "time": [
+                12,
+                0
+              ],
+              "value": 6
+            },
+            {
+              "time": [
+                13,
+                0
+              ],
+              "value": 9
+            },
+            {
+              "time": [
+                14,
+                0
+              ],
+              "value": 12
+            },
+            {
+              "time": [
+                16,
+                0
+              ],
+              "value": 10
+            },
+            {
+              "time": [
+                20,
+                0
+              ],
+              "value": 13
+            }
+          ],
+          "requests": []
+        },
+        "candidate": {
+          "status": "complete",
+          "diagnostic": null,
+          "barriers": [
+            {
+              "until": 4,
+              "values": {
+                "stock": 12,
+                "backlog": 0,
+                "shipped": 21,
+                "reorders": 0
+              }
+            },
+            {
+              "until": 8,
+              "values": {
+                "stock": 2,
+                "backlog": 0,
+                "shipped": 37,
+                "reorders": 2
+              }
+            },
+            {
+              "until": 12,
+              "values": {
+                "stock": 6,
+                "backlog": 0,
+                "shipped": 48,
+                "reorders": 4
+              }
+            },
+            {
+              "until": 16,
+              "values": {
+                "stock": 10,
+                "backlog": 0,
+                "shipped": 53,
+                "reorders": 5
+              }
+            },
+            {
+              "until": 30,
+              "values": {
+                "stock": 13,
+                "backlog": 0,
+                "shipped": 53,
+                "reorders": 5
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "time": [
+                6,
+                0
+              ],
+              "value": 12
+            },
+            {
+              "time": [
+                7,
+                0
+              ],
+              "value": 15
+            },
+            {
+              "time": [
+                9,
+                0
+              ],
+              "value": 5
+            },
+            {
+              "time": [
+                10,
+                0
+              ],
+              "value": 4
+            },
+            {
+              "time": [
+                12,
+                0
+              ],
+              "value": 6
+            },
+            {
+              "time": [
+                13,
+                0
+              ],
+              "value": 9
+            },
+            {
+              "time": [
+                14,
+                0
+              ],
+              "value": 12
+            },
+            {
+              "time": [
+                16,
+                0
+              ],
+              "value": 10
+            },
+            {
+              "time": [
+                20,
+                0
+              ],
+              "value": 13
+            }
+          ],
+          "requests": []
+        },
+        "expected": {
+          "auditCount": 18
+        }
+      },
+      {
+        "id": "case4",
+        "status": "pass",
+        "differences": [],
+        "firstBarrier": null,
+        "baseline": {
+          "status": "complete",
+          "diagnostic": null,
+          "barriers": [
+            {
+              "until": 4,
+              "values": {
+                "stock": 12,
+                "backlog": 0,
+                "shipped": 21,
+                "reorders": 0
+              }
+            },
+            {
+              "until": 8,
+              "values": {
+                "stock": 2,
+                "backlog": 0,
+                "shipped": 37,
+                "reorders": 2
+              }
+            },
+            {
+              "until": 12,
+              "values": {
+                "stock": 8,
+                "backlog": 0,
+                "shipped": 48,
+                "reorders": 4
+              }
+            },
+            {
+              "until": 16,
+              "values": {
+                "stock": 11,
+                "backlog": 0,
+                "shipped": 54,
+                "reorders": 4
+              }
+            },
+            {
+              "until": 30,
+              "values": {
+                "stock": 14,
+                "backlog": 0,
+                "shipped": 54,
+                "reorders": 4
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "time": [
+                6,
+                0
+              ],
+              "value": 12
+            },
+            {
+              "time": [
+                7,
+                0
+              ],
+              "value": 15
+            },
+            {
+              "time": [
+                9,
+                0
+              ],
+              "value": 5
+            },
+            {
+              "time": [
+                10,
+                0
+              ],
+              "value": 3
+            },
+            {
+              "time": [
+                12,
+                0
+              ],
+              "value": 8
+            },
+            {
+              "time": [
+                13,
+                0
+              ],
+              "value": 11
+            },
+            {
+              "time": [
+                14,
+                0
+              ],
+              "value": 14
+            },
+            {
+              "time": [
+                16,
+                0
+              ],
+              "value": 11
+            },
+            {
+              "time": [
+                20,
+                0
+              ],
+              "value": 14
+            }
+          ],
+          "requests": []
+        },
+        "candidate": {
+          "status": "complete",
+          "diagnostic": null,
+          "barriers": [
+            {
+              "until": 4,
+              "values": {
+                "stock": 12,
+                "backlog": 0,
+                "shipped": 21,
+                "reorders": 0
+              }
+            },
+            {
+              "until": 8,
+              "values": {
+                "stock": 2,
+                "backlog": 0,
+                "shipped": 37,
+                "reorders": 2
+              }
+            },
+            {
+              "until": 12,
+              "values": {
+                "stock": 8,
+                "backlog": 0,
+                "shipped": 48,
+                "reorders": 4
+              }
+            },
+            {
+              "until": 16,
+              "values": {
+                "stock": 11,
+                "backlog": 0,
+                "shipped": 54,
+                "reorders": 4
+              }
+            },
+            {
+              "until": 30,
+              "values": {
+                "stock": 14,
+                "backlog": 0,
+                "shipped": 54,
+                "reorders": 4
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "time": [
+                6,
+                0
+              ],
+              "value": 12
+            },
+            {
+              "time": [
+                7,
+                0
+              ],
+              "value": 15
+            },
+            {
+              "time": [
+                9,
+                0
+              ],
+              "value": 5
+            },
+            {
+              "time": [
+                10,
+                0
+              ],
+              "value": 3
+            },
+            {
+              "time": [
+                12,
+                0
+              ],
+              "value": 8
+            },
+            {
+              "time": [
+                13,
+                0
+              ],
+              "value": 11
+            },
+            {
+              "time": [
+                14,
+                0
+              ],
+              "value": 14
+            },
+            {
+              "time": [
+                16,
+                0
+              ],
+              "value": 11
+            },
+            {
+              "time": [
+                20,
+                0
+              ],
+              "value": 14
+            }
+          ],
+          "requests": []
+        },
+        "expected": {
+          "auditCount": 18
+        }
+      },
+      {
+        "id": "case5",
+        "status": "pass",
+        "differences": [],
+        "firstBarrier": null,
+        "baseline": {
+          "status": "complete",
+          "diagnostic": null,
+          "barriers": [
+            {
+              "until": 4,
+              "values": {
+                "stock": 12,
+                "backlog": 0,
+                "shipped": 21,
+                "reorders": 0
+              }
+            },
+            {
+              "until": 8,
+              "values": {
+                "stock": 2,
+                "backlog": 0,
+                "shipped": 37,
+                "reorders": 2
+              }
+            },
+            {
+              "until": 12,
+              "values": {
+                "stock": 16,
+                "backlog": 6,
+                "shipped": 42,
+                "reorders": 3
+              }
+            },
+            {
+              "until": 16,
+              "values": {
+                "stock": 18,
+                "backlog": 1,
+                "shipped": 49,
+                "reorders": 3
+              }
+            },
+            {
+              "until": 30,
+              "values": {
+                "stock": 21,
+                "backlog": 1,
+                "shipped": 49,
+                "reorders": 3
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "time": [
+                6,
+                0
+              ],
+              "value": 12
+            },
+            {
+              "time": [
+                7,
+                0
+              ],
+              "value": 15
+            },
+            {
+              "time": [
+                9,
+                0
+              ],
+              "value": 5
+            },
+            {
+              "time": [
+                10,
+                0
+              ],
+              "value": 8
+            },
+            {
+              "time": [
+                12,
+                0
+              ],
+              "value": 16
+            },
+            {
+              "time": [
+                13,
+                0
+              ],
+              "value": 19
+            },
+            {
+              "time": [
+                14,
+                0
+              ],
+              "value": 22
+            },
+            {
+              "time": [
+                16,
+                0
+              ],
+              "value": 18
+            },
+            {
+              "time": [
+                20,
+                0
+              ],
+              "value": 21
+            }
+          ],
+          "requests": []
+        },
+        "candidate": {
+          "status": "complete",
+          "diagnostic": null,
+          "barriers": [
+            {
+              "until": 4,
+              "values": {
+                "stock": 12,
+                "backlog": 0,
+                "shipped": 21,
+                "reorders": 0
+              }
+            },
+            {
+              "until": 8,
+              "values": {
+                "stock": 2,
+                "backlog": 0,
+                "shipped": 37,
+                "reorders": 2
+              }
+            },
+            {
+              "until": 12,
+              "values": {
+                "stock": 16,
+                "backlog": 6,
+                "shipped": 42,
+                "reorders": 3
+              }
+            },
+            {
+              "until": 16,
+              "values": {
+                "stock": 18,
+                "backlog": 1,
+                "shipped": 49,
+                "reorders": 3
+              }
+            },
+            {
+              "until": 30,
+              "values": {
+                "stock": 21,
+                "backlog": 1,
+                "shipped": 49,
+                "reorders": 3
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "time": [
+                6,
+                0
+              ],
+              "value": 12
+            },
+            {
+              "time": [
+                7,
+                0
+              ],
+              "value": 15
+            },
+            {
+              "time": [
+                9,
+                0
+              ],
+              "value": 5
+            },
+            {
+              "time": [
+                10,
+                0
+              ],
+              "value": 8
+            },
+            {
+              "time": [
+                12,
+                0
+              ],
+              "value": 16
+            },
+            {
+              "time": [
+                13,
+                0
+              ],
+              "value": 19
+            },
+            {
+              "time": [
+                14,
+                0
+              ],
+              "value": 22
+            },
+            {
+              "time": [
+                16,
+                0
+              ],
+              "value": 18
+            },
+            {
+              "time": [
+                20,
+                0
+              ],
+              "value": 21
+            }
+          ],
+          "requests": []
+        },
+        "expected": {
+          "auditCount": 18
+        }
+      }
+    ]
+  },
+  "globalEquivalenceEstablished": false
+}

@@ -1,0 +1,19 @@
+{
+  "requirement": "timely",
+  "anchor": "after 4 ms",
+  "alternatives": [
+    {
+      "id": "still_late",
+      "replacement": "after 5 ms"
+    },
+    {
+      "id": "at_deadline",
+      "replacement": "after 3 ms"
+    },
+    {
+      "id": "earlier",
+      "replacement": "after 2 ms"
+    }
+  ],
+  "maxCandidates": 3
+}

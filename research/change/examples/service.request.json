@@ -1,0 +1,35 @@
+{
+  "requirement": "timely",
+  "target": {
+    "kind": "duration",
+    "path": [
+      "handlers",
+      0,
+      "body",
+      1,
+      "after"
+    ],
+    "expected": 4
+  },
+  "alternatives": [
+    {
+      "id": "late",
+      "replacement": 5
+    },
+    {
+      "id": "deadline",
+      "replacement": 3
+    }
+  ],
+  "maxCandidates": 3,
+  "preserve": [
+    {
+      "scope": "all",
+      "channel": "final"
+    },
+    {
+      "scope": "all",
+      "channel": "outputValues"
+    }
+  ]
+}

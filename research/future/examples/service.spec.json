@@ -1,0 +1,54 @@
+{
+  "version": "flow-exploration-2-preview",
+  "baseline": "signal x=0 event go(n) on go(n){x=n print(\"request\") after 4 ms {print(\"response\")}}",
+  "candidate": "signal x=0 event go(n) on go(n){x=n print(\"request\") after 6 ms {print(\"response\")}}",
+  "prefix": [
+    {
+      "until": 0,
+      "inputs": []
+    }
+  ],
+  "suffix": [
+    {
+      "until": 4,
+      "inputs": []
+    }
+  ],
+  "axes": [
+    {
+      "name": "work",
+      "stage": 0,
+      "choices": [
+        {
+          "label": "go",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "go",
+              "args": [
+                2
+              ],
+              "at": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observe": [
+    "x"
+  ],
+  "requirements": [
+    {
+      "id": "timely",
+      "scope": "response",
+      "from": 0,
+      "through": 4,
+      "within": 4,
+      "trigger": "request",
+      "response": "response"
+    }
+  ],
+  "maxScenarios": 1,
+  "maxWitnesses": 1
+}

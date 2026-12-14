@@ -1,0 +1,208 @@
+TAP version 13
+# Subtest: duplicate signal/signal rejected without erasing original
+ok 1 - duplicate signal/signal rejected without erasing original
+  ---
+  duration_ms: 2.018612
+  type: 'test'
+  ...
+# Subtest: duplicate signal/derive rejected without erasing original
+ok 2 - duplicate signal/derive rejected without erasing original
+  ---
+  duration_ms: 0.264468
+  type: 'test'
+  ...
+# Subtest: duplicate signal/event rejected without erasing original
+ok 3 - duplicate signal/event rejected without erasing original
+  ---
+  duration_ms: 0.207432
+  type: 'test'
+  ...
+# Subtest: duplicate derive/signal rejected without erasing original
+ok 4 - duplicate derive/signal rejected without erasing original
+  ---
+  duration_ms: 0.140802
+  type: 'test'
+  ...
+# Subtest: duplicate derive/derive rejected without erasing original
+ok 5 - duplicate derive/derive rejected without erasing original
+  ---
+  duration_ms: 0.180211
+  type: 'test'
+  ...
+# Subtest: duplicate derive/event rejected without erasing original
+ok 6 - duplicate derive/event rejected without erasing original
+  ---
+  duration_ms: 0.110326
+  type: 'test'
+  ...
+# Subtest: duplicate event/signal rejected without erasing original
+ok 7 - duplicate event/signal rejected without erasing original
+  ---
+  duration_ms: 0.182514
+  type: 'test'
+  ...
+# Subtest: duplicate event/derive rejected without erasing original
+ok 8 - duplicate event/derive rejected without erasing original
+  ---
+  duration_ms: 0.097026
+  type: 'test'
+  ...
+# Subtest: duplicate event/event rejected without erasing original
+ok 9 - duplicate event/event rejected without erasing original
+  ---
+  duration_ms: 0.32623
+  type: 'test'
+  ...
+# Subtest: signal __proto__ parity
+ok 10 - signal __proto__ parity
+  ---
+  duration_ms: 3.031914
+  type: 'test'
+  ...
+# Subtest: event __proto__ parity
+ok 11 - event __proto__ parity
+  ---
+  duration_ms: 1.648867
+  type: 'test'
+  ...
+# Subtest: signal constructor parity
+ok 12 - signal constructor parity
+  ---
+  duration_ms: 0.440952
+  type: 'test'
+  ...
+# Subtest: event constructor parity
+ok 13 - event constructor parity
+  ---
+  duration_ms: 0.67888
+  type: 'test'
+  ...
+# Subtest: signal toString parity
+ok 14 - signal toString parity
+  ---
+  duration_ms: 0.277287
+  type: 'test'
+  ...
+# Subtest: event toString parity
+ok 15 - event toString parity
+  ---
+  duration_ms: 1.023998
+  type: 'test'
+  ...
+# Subtest: signal hasOwnProperty parity
+ok 16 - signal hasOwnProperty parity
+  ---
+  duration_ms: 0.587803
+  type: 'test'
+  ...
+# Subtest: event hasOwnProperty parity
+ok 17 - event hasOwnProperty parity
+  ---
+  duration_ms: 0.477166
+  type: 'test'
+  ...
+# Subtest: compact fault inspector uses final state, never invents trigger
+ok 18 - compact fault inspector uses final state, never invents trigger
+  ---
+  duration_ms: 2.238573
+  type: 'test'
+  ...
+# Subtest: projection detects resultId
+ok 19 - projection detects resultId
+  ---
+  duration_ms: 7.362079
+  type: 'test'
+  ...
+# Subtest: projection detects resultValue
+ok 20 - projection detects resultValue
+  ---
+  duration_ms: 4.334541
+  type: 'test'
+  ...
+# Subtest: projection detects lifecycle
+ok 21 - projection detects lifecycle
+  ---
+  duration_ms: 4.277304
+  type: 'test'
+  ...
+# Subtest: projection detects period
+ok 22 - projection detects period
+  ---
+  duration_ms: 3.247258
+  type: 'test'
+  ...
+# Subtest: projection detects body
+ok 23 - projection detects body
+  ---
+  duration_ms: 3.160177
+  type: 'test'
+  ...
+# Subtest: projection detects requestId
+ok 24 - projection detects requestId
+  ---
+  duration_ms: 3.317503
+  type: 'test'
+  ...
+# Subtest: projection detects reply
+ok 25 - projection detects reply
+  ---
+  duration_ms: 3.92124
+  type: 'test'
+  ...
+# Subtest: projection detects pendingStatus
+ok 26 - projection detects pendingStatus
+  ---
+  duration_ms: 3.205535
+  type: 'test'
+  ...
+# Subtest: projection detects admission
+ok 27 - projection detects admission
+  ---
+  duration_ms: 3.142761
+  type: 'test'
+  ...
+# Subtest: projection detects removeBootstrap
+ok 28 - projection detects removeBootstrap
+  ---
+  duration_ms: 3.716263
+  type: 'test'
+  ...
+# Subtest: projection detects actionOrder
+ok 29 - projection detects actionOrder
+  ---
+  duration_ms: 3.053837
+  type: 'test'
+  ...
+# Subtest: projection detects next
+ok 30 - projection detects next
+  ---
+  duration_ms: 3.18237
+  type: 'test'
+  ...
+# Subtest: projection does not claim equivalence of resource costs
+ok 31 - projection does not claim equivalence of resource costs
+  ---
+  duration_ms: 6.954667
+  type: 'test'
+  ...
+# Subtest: reactive educational model: diamond, atomic update, same-time separate timer
+ok 32 - reactive educational model: diamond, atomic update, same-time separate timer
+  ---
+  duration_ms: 7.121878
+  type: 'test'
+  ...
+# Subtest: virtual character: event chain and equal-time ordering (scripted, no FSM claim)
+ok 33 - virtual character: event chain and equal-time ordering (scripted, no FSM claim)
+  ---
+  duration_ms: 7.846347
+  type: 'test'
+  ...
+1..33
+# tests 33
+# suites 0
+# pass 33
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 150.922966

@@ -1,0 +1,4 @@
+signal reading = 0
+event act(n)
+on act(n) { reading = n }
+every 3 ms { print(reading) }

@@ -1,0 +1,387 @@
+{
+  "version": "flow-exploration-2-preview",
+  "baseline": "signal x = 10\nsignal factor = 1\nsignal ignored = 0\nevent arm(n)\nevent spend(n)\nevent noise()\non arm(n) { factor = n }\non noise() { ignored = ignored + 1 }\non spend(n) { x = x - factor * n }",
+  "prefix": [
+    {
+      "until": 1,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "noise",
+          "args": [],
+          "at": 1
+        }
+      ]
+    }
+  ],
+  "suffix": [
+    {
+      "until": 4,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "noise",
+          "args": [],
+          "at": 3
+        }
+      ]
+    },
+    {
+      "until": 8,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "noise",
+          "args": [],
+          "at": 8
+        }
+      ]
+    }
+  ],
+  "axes": [
+    {
+      "name": "setup",
+      "stage": 0,
+      "choices": [
+        {
+          "label": "idle",
+          "inputs": []
+        },
+        {
+          "label": "active",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 2
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 2
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 2
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 2
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 2
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 2
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 2
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 2
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 2
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 2
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 2
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 2
+            },
+            {
+              "kind": "inject",
+              "name": "arm",
+              "args": [
+                2
+              ],
+              "at": 3
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 4
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 4
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 4
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 4
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 4
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 4
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 4
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 4
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 4
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 4
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "work",
+      "stage": 1,
+      "choices": [
+        {
+          "label": "idle",
+          "inputs": []
+        },
+        {
+          "label": "busy",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 5
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 5
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 5
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 5
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 5
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 5
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 5
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 5
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 5
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 5
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 5
+            },
+            {
+              "kind": "inject",
+              "name": "spend",
+              "args": [
+                6
+              ],
+              "at": 6
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 7
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 7
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 7
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 7
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 7
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 7
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 7
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 7
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 7
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 7
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 7
+            },
+            {
+              "kind": "inject",
+              "name": "noise",
+              "args": [],
+              "at": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observe": [
+    "x"
+  ],
+  "requirements": [
+    {
+      "id": "nonnegative",
+      "scope": "always",
+      "from": 0,
+      "through": 8,
+      "predicate": {
+        "op": "gte",
+        "left": {
+          "ref": "x"
+        },
+        "right": {
+          "lit": 0
+        }
+      }
+    }
+  ],
+  "maxScenarios": 4,
+  "maxWitnesses": 1
+}

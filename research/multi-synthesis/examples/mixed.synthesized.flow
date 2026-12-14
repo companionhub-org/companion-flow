@@ -1,0 +1,4 @@
+signal x = 0
+signal y = 0
+event go(v)
+on go(v) { x = v; y = v; print("request"); after 3 ms { print("response"); }; }

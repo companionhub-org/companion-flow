@@ -1,0 +1,69 @@
+{
+  "search": {
+    "requirement": "value",
+    "sites": [
+      {
+        "target": {
+          "kind": "expression",
+          "path": [
+            "handlers",
+            0,
+            "body",
+            1,
+            "value"
+          ],
+          "expected": {
+            "op": "*",
+            "left": {
+              "ref": "v"
+            },
+            "right": {
+              "lit": 2
+            }
+          }
+        },
+        "grammar": {
+          "kind": "expression",
+          "references": [
+            "v"
+          ],
+          "literals": [],
+          "operators": [],
+          "maxNodes": 1
+        },
+        "maxAlternatives": 1
+      },
+      {
+        "target": {
+          "kind": "duration",
+          "path": [
+            "handlers",
+            0,
+            "body",
+            3,
+            "after"
+          ],
+          "expected": 4
+        },
+        "grammar": {
+          "kind": "duration",
+          "min": 1,
+          "max": 3
+        },
+        "maxAlternatives": 3
+      }
+    ],
+    "maxCandidates": 8,
+    "preserve": []
+  },
+  "objectives": [
+    {
+      "id": "lastOutput",
+      "direction": "min",
+      "aggregate": "max",
+      "metric": {
+        "kind": "lastOutputTime"
+      }
+    }
+  ]
+}

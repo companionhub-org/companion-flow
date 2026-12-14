@@ -1,0 +1,20 @@
+// Idealized educational reservoir; units are abstract, not a physical model.
+signal level = 10
+signal rate = 2
+derive reserve = level * 10
+derive low = level < 8
+
+event refill(amount)
+on refill(amount) {
+    level = level + amount
+    print("refilled")
+    print(reserve)
+}
+
+every 2 ms {
+    level = level - rate
+    print(level)
+    print(low)
+}
+after 4 ms { emit refill(5) }
+after 8 ms { print("checkpoint") }

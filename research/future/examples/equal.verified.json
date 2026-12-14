@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "scope": "bound-finite-future-contract-consistency",
+  "summary": {
+    "domainSize": 1,
+    "visited": 1,
+    "unvisited": 0,
+    "passing": 1,
+    "failing": 0,
+    "inconclusive": 0,
+    "historyUnchanged": 1,
+    "hiddenDifferences": 0,
+    "verdict": "all-pass-in-finite-domain",
+    "globalEquivalenceEstablished": false
+  }
+}

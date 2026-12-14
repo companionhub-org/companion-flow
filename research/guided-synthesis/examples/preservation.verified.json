@@ -1,0 +1,27 @@
+{
+  "status": "verified",
+  "scope": "bound-guided-and-exhaustive-consistency",
+  "summary": {
+    "termination": "no-acceptable-candidate-in-grammar",
+    "grammarSize": 2,
+    "attempted": 2,
+    "untried": 0,
+    "searchComplete": true,
+    "unresolved": 0,
+    "domainSize": 2,
+    "protectedScenarios": [
+      0
+    ],
+    "targetScenarios": [
+      1
+    ],
+    "selected": null,
+    "baselineRuns": 2,
+    "candidateRuns": 4,
+    "learnedIndices": [
+      1
+    ],
+    "globalCorrectnessEstablished": false
+  },
+  "referenceTermination": "no-acceptable-candidate-in-grammar"
+}

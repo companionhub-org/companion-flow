@@ -1,0 +1,28 @@
+{
+  "status": "verified",
+  "scope": "bound-guided-and-exhaustive-consistency",
+  "summary": {
+    "termination": "accepted-in-finite-domain",
+    "grammarSize": 4,
+    "attempted": 3,
+    "untried": 1,
+    "searchComplete": false,
+    "unresolved": 0,
+    "domainSize": 3,
+    "protectedScenarios": [
+      0
+    ],
+    "targetScenarios": [
+      1,
+      2
+    ],
+    "selected": "candidate_3",
+    "baselineRuns": 3,
+    "candidateRuns": 7,
+    "learnedIndices": [
+      1
+    ],
+    "globalCorrectnessEstablished": false
+  },
+  "referenceTermination": "accepted-in-finite-domain"
+}

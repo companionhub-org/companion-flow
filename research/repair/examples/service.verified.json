@@ -1,0 +1,24 @@
+{
+  "status": "verified",
+  "scope": "bound-finite-repair-search-consistency",
+  "summary": {
+    "termination": "accepted-in-finite-domain",
+    "domainSize": 6,
+    "protectedScenarios": [
+      0
+    ],
+    "targetViolationScenarios": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "candidatesAvailable": 3,
+    "candidatesTried": 2,
+    "candidatesUntried": 1,
+    "maxCandidates": 3,
+    "selected": "at_deadline",
+    "globalCorrectnessEstablished": false
+  }
+}

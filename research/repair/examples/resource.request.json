@@ -1,0 +1,27 @@
+{
+  "requirement": "nonnegative",
+  "anchor": "x = x - factor * n",
+  "alternatives": [
+    {
+      "id": "unchanged",
+      "replacement": "x = x - factor * n"
+    },
+    {
+      "id": "no_spending",
+      "replacement": "x = x"
+    },
+    {
+      "id": "invalid",
+      "replacement": "x = ???"
+    },
+    {
+      "id": "restore_spend",
+      "replacement": "x = x - n"
+    },
+    {
+      "id": "constant",
+      "replacement": "x = 0"
+    }
+  ],
+  "maxCandidates": 5
+}

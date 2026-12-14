@@ -1,0 +1,2964 @@
+TAP version 13
+# Subtest: live fork does not dispatch or initialize prefix again
+ok 1 - live fork does not dispatch or initialize prefix again
+  ---
+  duration_ms: 22.715358
+  type: 'test'
+  ...
+# Subtest: nested forks, sibling isolation, public state/trace and plan copies
+ok 2 - nested forks, sibling isolation, public state/trace and plan copies
+  ---
+  duration_ms: 66.260426
+  type: 'test'
+  ...
+# Subtest: pending and already admitted response inheritance, duplicate response rejection
+ok 3 - pending and already admitted response inheritance, duplicate response rejection
+  ---
+  duration_ms: 18.406988
+  type: 'test'
+  ...
+# Subtest: closed barrier enforced for live and persisted branches
+ok 4 - closed barrier enforced for live and persisted branches
+  ---
+  duration_ms: 2.338402
+  type: 'test'
+  ...
+# Subtest: persisted prefix is verified before fork and yields the same exact trace
+ok 5 - persisted prefix is verified before fork and yields the same exact trace
+  ---
+  duration_ms: 6.802448
+  type: 'test'
+  ...
+# Subtest: budget counters, terminal faults and archive aborts match full replay
+ok 6 - budget counters, terminal faults and archive aborts match full replay
+  ---
+  duration_ms: 1174.418341
+  type: 'test'
+  ...
+# Subtest: action/history character budget inheritance with Unicode data
+ok 7 - action/history character budget inheritance with Unicode data
+  ---
+  duration_ms: 32.422531
+  type: 'test'
+  ...
+# Subtest: generated live forks exactly match fresh extended execution (100 schedules, 300 branches)
+ok 8 - generated live forks exactly match fresh extended execution (100 schedules, 300 branches)
+  ---
+  duration_ms: 6587.344295
+  type: 'test'
+  ...
+# Subtest: runExperiment dispatches common prefix only once
+ok 9 - runExperiment dispatches common prefix only once
+  ---
+  duration_ms: 7.506217
+  type: 'test'
+  ...
+# Subtest: resource: structural expression change preserves previous correct behavior, rejects no-op
+ok 10 - resource: structural expression change preserves previous correct behavior, rejects no-op
+  ---
+  duration_ms: 564.432027
+  type: 'test'
+  ...
+# Subtest: timer change preserves final public values and ordered output values on all scenarios
+ok 11 - timer change preserves final public values and ordered output values on all scenarios
+  ---
+  duration_ms: 30.549239
+  type: 'test'
+  ...
+# Subtest: all-scenario preservation catches behavioral change confined to failing world
+ok 12 - all-scenario preservation catches behavioral change confined to failing world
+  ---
+  duration_ms: 8.416919
+  type: 'test'
+  ...
+# Subtest: passing-only contract intentionally does not cover failing scenarios
+ok 13 - passing-only contract intentionally does not cover failing scenarios
+  ---
+  duration_ms: 4.443453
+  type: 'test'
+  ...
+# Subtest: equal trigger counts do not excuse moving trigger timestamps
+ok 14 - equal trigger counts do not excuse moving trigger timestamps
+  ---
+  duration_ms: 2.570052
+  type: 'test'
+  ...
+# Subtest: removing trigger markers does not pass via vacuity
+ok 15 - removing trigger markers does not pass via vacuity
+  ---
+  duration_ms: 48.844891
+  type: 'test'
+  ...
+# Subtest: stale expected node, invented site and prototype paths are rejected
+ok 16 - stale expected node, invented site and prototype paths are rejected
+  ---
+  duration_ms: 3.202825
+  type: 'test'
+  ...
+# Subtest: editing one of identical subtrees never edits another
+ok 17 - editing one of identical subtrees never edits another
+  ---
+  duration_ms: 0.542127
+  type: 'test'
+  ...
+# Subtest: printer exact roundtrip for scalars, special names, nested timer, request and emit
+ok 18 - printer exact roundtrip for scalars, special names, nested timer, request and emit
+  ---
+  duration_ms: 1.815706
+  type: 'test'
+  ...
+# Subtest: roundtrip rejects unsupported, injected, extra or non-JSON expression edits
+ok 19 - roundtrip rejects unsupported, injected, extra or non-JSON expression edits
+  ---
+  duration_ms: 2.499916
+  type: 'test'
+  ...
+# Subtest: duration validates integer and recurring zero is rejected by parser
+ok 20 - duration validates integer and recurring zero is rejected by parser
+  ---
+  duration_ms: 0.848208
+  type: 'test'
+  ...
+# Subtest: unvisited domain, malformed preserve, invalid budget fail before search
+ok 21 - unvisited domain, malformed preserve, invalid budget fail before search
+  ---
+  duration_ms: 5.47048
+  type: 'test'
+  ...
+# Subtest: budget never claims an untried candidate accepted
+ok 22 - budget never claims an untried candidate accepted
+  ---
+  duration_ms: 287.592247
+  type: 'test'
+  ...
+# Subtest: candidate fault and incomplete observations cannot establish acceptance
+ok 23 - candidate fault and incomplete observations cannot establish acceptance
+  ---
+  duration_ms: 4.997578
+  type: 'test'
+  ...
+# Subtest: all requirements remain binding
+ok 24 - all requirements remain binding
+  ---
+  duration_ms: 4.249011
+  type: 'test'
+  ...
+# Subtest: no violation means no repair search; incomplete original not established
+ok 25 - no violation means no repair search; incomplete original not established
+  ---
+  duration_ms: 16.495098
+  type: 'test'
+  ...
+# Subtest: deterministic evidence and replay, external request/spec binding and tampering
+ok 26 - deterministic evidence and replay, external request/spec binding and tampering
+  ---
+  duration_ms: 3239.17345
+  type: 'test'
+  ...
+# Subtest: CLI accepts its own compact export and checks expected spec and request
+ok 27 - CLI accepts its own compact export and checks expected spec and request
+  ---
+  duration_ms: 1697.093607
+  type: 'test'
+  ...
+# Subtest: 24 generated arithmetic domains agree with independent numerical formula
+ok 28 - 24 generated arithmetic domains agree with independent numerical formula
+  ---
+  duration_ms: 189.855803
+  type: 'test'
+  ...
+# Subtest: initial, paused and completed checkpoints round-trip byte exactly
+ok 29 - initial, paused and completed checkpoints round-trip byte exactly
+  ---
+  duration_ms: 88.668581
+  type: 'test'
+  ...
+# Subtest: restore a closed barrier and branch independently with identical budgets and full traces
+ok 30 - restore a closed barrier and branch independently with identical budgets and full traces
+  ---
+  duration_ms: 32.021988
+  type: 'test'
+  ...
+# Subtest: restore previously admitted future event and accepted-but-undelivered reply
+ok 31 - restore previously admitted future event and accepted-but-undelivered reply
+  ---
+  duration_ms: 14.259029
+  type: 'test'
+  ...
+# Subtest: pending effect may be answered differently in two restored worlds
+ok 32 - pending effect may be answered differently in two restored worlds
+  ---
+  duration_ms: 5.907409
+  type: 'test'
+  ...
+# Subtest: faulted, rejected and archive-aborted checkpoints preserve distinct terminal outcomes
+ok 33 - faulted, rejected and archive-aborted checkpoints preserve distinct terminal outcomes
+  ---
+  duration_ms: 14.881418
+  type: 'test'
+  ...
+# Subtest: archival and fuel budgets are inherited through restore and fork, not reset
+ok 34 - archival and fuel budgets are inherited through restore and fork, not reset
+  ---
+  duration_ms: 38.283826
+  type: 'test'
+  ...
+# Subtest: canonical identity ignores host JSON object insertion ordering
+ok 35 - canonical identity ignores host JSON object insertion ordering
+  ---
+  duration_ms: 4.09564
+  type: 'test'
+  ...
+# Subtest: digest mismatch rejects changed bytes even if changed document is valid
+ok 36 - digest mismatch rejects changed bytes even if changed document is valid
+  ---
+  duration_ms: 5.097408
+  type: 'test'
+  ...
+# Subtest: rehashed fabricated state, history, position and limits still fail replay
+ok 37 - rehashed fabricated state, history, position and limits still fail replay
+  ---
+  duration_ms: 17.158508
+  type: 'test'
+  ...
+# Subtest: reject invalid UTF8, duplicate fields, extra fields, noncanonical encoding, unsupported version
+ok 38 - reject invalid UTF8, duplicate fields, extra fields, noncanonical encoding, unsupported version
+  ---
+  duration_ms: 1.659601
+  type: 'test'
+  ...
+# Subtest: size limit checked before parsing and before oversized file allocation
+ok 39 - size limit checked before parsing and before oversized file allocation
+  ---
+  duration_ms: 3.148743
+  type: 'test'
+  ...
+# Subtest: store is content addressed, idempotent, detached from subsequent session mutation
+ok 40 - store is content addressed, idempotent, detached from subsequent session mutation
+  ---
+  duration_ms: 18.491386
+  type: 'test'
+  ...
+# Subtest: corrupt stored file cannot be loaded or overwritten by duplicate save
+ok 41 - corrupt stored file cannot be loaded or overwritten by duplicate save
+  ---
+  duration_ms: 9.028651
+  type: 'test'
+  ...
+# Subtest: invalid ID and final symlink rejected
+ok 42 - invalid ID and final symlink rejected
+  ---
+  duration_ms: 3.342415
+  type: 'test'
+  ...
+# Subtest: export and import into a new repository, pinned by trusted digest
+ok 43 - export and import into a new repository, pinned by trusted digest
+  ---
+  duration_ms: 54.22816
+  type: 'test'
+  ...
+# Subtest: CLI restores across processes, resumes, forks, exports, and imports
+ok 44 - CLI restores across processes, resumes, forks, exports, and imports
+  ---
+  duration_ms: 1085.299208
+  type: 'test'
+  ...
+# Subtest: concurrent independent writers publish a single complete object
+ok 45 - concurrent independent writers publish a single complete object
+  ---
+  duration_ms: 316.56838
+  type: 'test'
+  ...
+# Subtest: generated 60 schedules restored at multiple cut positions match uninterrupted execution
+ok 46 - generated 60 schedules restored at multiple cut positions match uninterrupted execution
+  ---
+  duration_ms: 1716.337535
+  type: 'test'
+  ...
+# Subtest: reference and formatting control: reactive-diamond
+ok 47 - reference and formatting control: reactive-diamond
+  ---
+  duration_ms: 101.777188
+  type: 'test'
+  ...
+# Subtest: reference and formatting control: event-order
+ok 48 - reference and formatting control: event-order
+  ---
+  duration_ms: 92.262905
+  type: 'test'
+  ...
+# Subtest: reference and formatting control: temporal-boundaries
+ok 49 - reference and formatting control: temporal-boundaries
+  ---
+  duration_ms: 76.222683
+  type: 'test'
+  ...
+# Subtest: reference and formatting control: transaction-rollback
+ok 50 - reference and formatting control: transaction-rollback
+  ---
+  duration_ms: 52.907169
+  type: 'test'
+  ...
+# Subtest: reference and formatting control: alternative-effects
+ok 51 - reference and formatting control: alternative-effects
+  ---
+  duration_ms: 71.382807
+  type: 'test'
+  ...
+# Subtest: curated mutation: reactive-diamond/wrong-operator
+ok 52 - curated mutation: reactive-diamond/wrong-operator
+  ---
+  duration_ms: 11.781297
+  type: 'test'
+  ...
+# Subtest: curated mutation: reactive-diamond/wrong-initial
+ok 53 - curated mutation: reactive-diamond/wrong-initial
+  ---
+  duration_ms: 12.127889
+  type: 'test'
+  ...
+# Subtest: curated mutation: reactive-diamond/wrong-derived
+ok 54 - curated mutation: reactive-diamond/wrong-derived
+  ---
+  duration_ms: 51.16806
+  type: 'test'
+  ...
+# Subtest: curated mutation: reactive-diamond/ignore-input
+ok 55 - curated mutation: reactive-diamond/ignore-input
+  ---
+  duration_ms: 28.821968
+  type: 'test'
+  ...
+# Subtest: curated mutation: reactive-diamond/final-correct-output-wrong
+ok 56 - curated mutation: reactive-diamond/final-correct-output-wrong
+  ---
+  duration_ms: 11.655188
+  type: 'test'
+  ...
+# Subtest: curated mutation: reactive-diamond/extra-output
+ok 57 - curated mutation: reactive-diamond/extra-output
+  ---
+  duration_ms: 17.030465
+  type: 'test'
+  ...
+# Subtest: curated mutation: reactive-diamond/extra-future-work
+ok 58 - curated mutation: reactive-diamond/extra-future-work
+  ---
+  duration_ms: 37.173789
+  type: 'test'
+  ...
+# Subtest: curated mutation: event-order/handler-order
+ok 59 - curated mutation: event-order/handler-order
+  ---
+  duration_ms: 16.513215
+  type: 'test'
+  ...
+# Subtest: curated mutation: event-order/missing-event
+ok 60 - curated mutation: event-order/missing-event
+  ---
+  duration_ms: 10.048377
+  type: 'test'
+  ...
+# Subtest: curated mutation: event-order/duplicate-event
+ok 61 - curated mutation: event-order/duplicate-event
+  ---
+  duration_ms: 20.005691
+  type: 'test'
+  ...
+# Subtest: curated mutation: event-order/stale-capture
+ok 62 - curated mutation: event-order/stale-capture
+  ---
+  duration_ms: 9.654644
+  type: 'test'
+  ...
+# Subtest: curated mutation: event-order/wrong-read
+ok 63 - curated mutation: event-order/wrong-read
+  ---
+  duration_ms: 11.653855
+  type: 'test'
+  ...
+# Subtest: curated mutation: temporal-boundaries/timer-early
+ok 64 - curated mutation: temporal-boundaries/timer-early
+  ---
+  duration_ms: 42.214312
+  type: 'test'
+  ...
+# Subtest: curated mutation: temporal-boundaries/timer-late
+ok 65 - curated mutation: temporal-boundaries/timer-late
+  ---
+  duration_ms: 14.362456
+  type: 'test'
+  ...
+# Subtest: curated mutation: temporal-boundaries/duration-zero
+ok 66 - curated mutation: temporal-boundaries/duration-zero
+  ---
+  duration_ms: 28.583929
+  type: 'test'
+  ...
+# Subtest: curated mutation: temporal-boundaries/repeated-timer
+ok 67 - curated mutation: temporal-boundaries/repeated-timer
+  ---
+  duration_ms: 78.841477
+  type: 'test'
+  ...
+# Subtest: curated mutation: temporal-boundaries/wrong-final-same-path
+ok 68 - curated mutation: temporal-boundaries/wrong-final-same-path
+  ---
+  duration_ms: 35.995935
+  type: 'test'
+  ...
+# Subtest: curated mutation: transaction-rollback/avoid-required-fault
+ok 69 - curated mutation: transaction-rollback/avoid-required-fault
+  ---
+  duration_ms: 27.059633
+  type: 'test'
+  ...
+# Subtest: curated mutation: transaction-rollback/wrong-fault-code
+ok 70 - curated mutation: transaction-rollback/wrong-fault-code
+  ---
+  duration_ms: 26.11497
+  type: 'test'
+  ...
+# Subtest: curated mutation: transaction-rollback/split-atomicity
+ok 71 - curated mutation: transaction-rollback/split-atomicity
+  ---
+  duration_ms: 21.035569
+  type: 'test'
+  ...
+# Subtest: curated mutation: transaction-rollback/no-rollback-witness-output
+ok 72 - curated mutation: transaction-rollback/no-rollback-witness-output
+  ---
+  duration_ms: 22.558032
+  type: 'test'
+  ...
+# Subtest: curated mutation: alternative-effects/wrong-payload
+ok 73 - curated mutation: alternative-effects/wrong-payload
+  ---
+  duration_ms: 35.035537
+  type: 'test'
+  ...
+# Subtest: curated mutation: alternative-effects/wrong-response
+ok 74 - curated mutation: alternative-effects/wrong-response
+  ---
+  duration_ms: 21.858979
+  type: 'test'
+  ...
+# Subtest: curated mutation: alternative-effects/ignore-failure
+ok 75 - curated mutation: alternative-effects/ignore-failure
+  ---
+  duration_ms: 23.753603
+  type: 'test'
+  ...
+# Subtest: curated mutation: alternative-effects/wrong-effect-timing
+ok 76 - curated mutation: alternative-effects/wrong-effect-timing
+  ---
+  duration_ms: 5.965817
+  type: 'test'
+  ...
+# Subtest: curated mutation: alternative-effects/duplicate-request
+ok 77 - curated mutation: alternative-effects/duplicate-request
+  ---
+  duration_ms: 7.608561
+  type: 'test'
+  ...
+# Subtest: invalid submission counted in full denominator; cannot supply tests
+ok 78 - invalid submission counted in full denominator; cannot supply tests
+  ---
+  duration_ms: 0.417709
+  type: 'test'
+  ...
+# Subtest: unexpected runtime fault is not inconclusive or a pass
+ok 79 - unexpected runtime fault is not inconclusive or a pass
+  ---
+  duration_ms: 3.026669
+  type: 'test'
+  ...
+# Subtest: candidate exhausting fixed evaluator budget counts as resource limit
+ok 80 - candidate exhausting fixed evaluator budget counts as resource limit
+  ---
+  duration_ms: 1546.310837
+  type: 'test'
+  ...
+# Subtest: expected rollback is assessed against exact oracle, not dropped
+ok 81 - expected rollback is assessed against exact oracle, not dropped
+  ---
+  duration_ms: 18.263523
+  type: 'test'
+  ...
+# Subtest: binding: coherent substituted specification passes consistency but not independently pinned check
+ok 82 - binding: coherent substituted specification passes consistency but not independently pinned check
+  ---
+  duration_ms: 535.151554
+  type: 'test'
+  ...
+# Subtest: commit embeds entire search document and chosen ID in same immutable slot
+ok 83 - commit embeds entire search document and chosen ID in same immutable slot
+  ---
+  duration_ms: 657.982699
+  type: 'test'
+  ...
+# Subtest: historical decisions replay at their own parent after HEAD moves
+ok 84 - historical decisions replay at their own parent after HEAD moves
+  ---
+  duration_ms: 1280.509921
+  type: 'test'
+  ...
+# Subtest: plan and verify never publish
+ok 85 - plan and verify never publish
+  ---
+  duration_ms: 178.013573
+  type: 'test'
+  ...
+# Subtest: rehashed forged trial and scores rejected by historical replay
+ok 86 - rehashed forged trial and scores rejected by historical replay
+  ---
+  duration_ms: 540.974089
+  type: 'test'
+  ...
+# Subtest: selected ID and source bound even if alternative satisfies policy
+ok 87 - selected ID and source bound even if alternative satisfies policy
+  ---
+  duration_ms: 240.993808
+  type: 'test'
+  ...
+# Subtest: forged assessment rejected independently of valid search proof
+ok 88 - forged assessment rejected independently of valid search proof
+  ---
+  duration_ms: 326.006273
+  type: 'test'
+  ...
+# Subtest: missing proof, extra record field and unsupported format rejected
+ok 89 - missing proof, extra record field and unsupported format rejected
+  ---
+  duration_ms: 254.291745
+  type: 'test'
+  ...
+# Subtest: trusted request and parent binding at publication
+ok 90 - trusted request and parent binding at publication
+  ---
+  duration_ms: 120.791953
+  type: 'test'
+  ...
+# Subtest: incomplete pool cannot publish even feasible ranked candidate
+ok 91 - incomplete pool cannot publish even feasible ranked candidate
+  ---
+  duration_ms: 179.739303
+  type: 'test'
+  ...
+# Subtest: reject unchanged baseline and dominated or nonexistent IDs
+ok 92 - reject unchanged baseline and dominated or nonexistent IDs
+  ---
+  duration_ms: 604.048546
+  type: 'test'
+  ...
+# Subtest: different valid request giving same source changes record identity; external pin detects substitution
+ok 93 - different valid request giving same source changes record identity; external pin detects substitution
+  ---
+  duration_ms: 873.746481
+  type: 'test'
+  ...
+# Subtest: fixed external policy still enforced on reopening
+ok 94 - fixed external policy still enforced on reopening
+  ---
+  duration_ms: 205.017838
+  type: 'test'
+  ...
+# Subtest: missing middle record and rollback with pin detected
+ok 95 - missing middle record and rollback with pin detected
+  ---
+  duration_ms: 535.855489
+  type: 'test'
+  ...
+# Subtest: old ledger is not silently treated as proof-bearing ledger and reverse also fails
+ok 96 - old ledger is not silently treated as proof-bearing ledger and reverse also fails
+  ---
+  duration_ms: 118.868155
+  type: 'test'
+  ...
+# Subtest: noncanonical or symlinked slot refused
+ok 97 - noncanonical or symlinked slot refused
+  ---
+  duration_ms: 119.035803
+  type: 'test'
+  ...
+# Subtest: policy and returned document mutation cannot change committed bytes
+ok 98 - policy and returned document mutation cannot change committed bytes
+  ---
+  duration_ms: 358.978127
+  type: 'test'
+  ...
+# Subtest: two CLI writers race with different selected alternatives; one atomic successor with matching proof
+ok 99 - two CLI writers race with different selected alternatives; one atomic successor with matching proof
+  ---
+  duration_ms: 1189.05423
+  type: 'test'
+  ...
+# Subtest: deterministic demo repeats exactly including all record IDs
+ok 100 - deterministic demo repeats exactly including all record IDs
+  ---
+  duration_ms: 1187.149135
+  type: 'test'
+  ...
+# Subtest: passing original participates in Pareto front; four cost-benefit tradeoffs
+ok 101 - passing original participates in Pareto front; four cost-benefit tradeoffs
+  ---
+  duration_ms: 141.47472
+  type: 'test'
+  ...
+# Subtest: already-correct latency improved from 2 to 1 without target failure
+ok 102 - already-correct latency improved from 2 to 1 without target failure
+  ---
+  duration_ms: 111.538044
+  type: 'test'
+  ...
+# Subtest: proposal generation and verification never publish; explicit commit rechecks and writes exactly one version
+ok 103 - proposal generation and verification never publish; explicit commit rechecks and writes exactly one version
+  ---
+  duration_ms: 504.831514
+  type: 'test'
+  ...
+# Subtest: tampered scores, request, parent and policy binding rejected
+ok 104 - tampered scores, request, parent and policy binding rejected
+  ---
+  duration_ms: 849.716004
+  type: 'test'
+  ...
+# Subtest: budget exhaustion is explicit and prevents search commit
+ok 105 - budget exhaustion is explicit and prevents search commit
+  ---
+  duration_ms: 213.866814
+  type: 'test'
+  ...
+# Subtest: grammar truncation not confused with pool coverage
+ok 106 - grammar truncation not confused with pool coverage
+  ---
+  duration_ms: 21.010821
+  type: 'test'
+  ...
+# Subtest: baseline and dominated/nonexistent candidates cannot be selected
+ok 107 - baseline and dominated/nonexistent candidates cannot be selected
+  ---
+  duration_ms: 475.604771
+  type: 'test'
+  ...
+# Subtest: future continuation vetoes otherwise passing change
+ok 108 - future continuation vetoes otherwise passing change
+  ---
+  duration_ms: 85.061547
+  type: 'test'
+  ...
+# Subtest: fixed public preservation rejects otherwise passing candidates
+ok 109 - fixed public preservation rejects otherwise passing candidates
+  ---
+  duration_ms: 150.919298
+  type: 'test'
+  ...
+# Subtest: undefined objective blocks frontier claim even when requirements pass
+ok 110 - undefined objective blocks frontier claim even when requirements pass
+  ---
+  duration_ms: 82.24143
+  type: 'test'
+  ...
+# Subtest: bad genesis/current version cannot be optimized
+ok 111 - bad genesis/current version cannot be optimized
+  ---
+  duration_ms: 15.331766
+  type: 'test'
+  ...
+# Subtest: two non-overlapping sites enumerate atomic combinations
+ok 112 - two non-overlapping sites enumerate atomic combinations
+  ---
+  duration_ms: 76.848686
+  type: 'test'
+  ...
+# Subtest: overlapping sites and invalid objective rejected
+ok 113 - overlapping sites and invalid objective rejected
+  ---
+  duration_ms: 2.772117
+  type: 'test'
+  ...
+# Subtest: sequential search is bound to new current source, not original genesis
+ok 114 - sequential search is bound to new current source, not original genesis
+  ---
+  duration_ms: 372.463477
+  type: 'test'
+  ...
+# Subtest: 12 generated domains match standalone sum-of-squares and linear arithmetic
+ok 115 - 12 generated domains match standalone sum-of-squares and linear arithmetic
+  ---
+  duration_ms: 521.657876
+  type: 'test'
+  ...
+# Subtest: accepted version changes permitted values and preserves all fixed channels
+ok 116 - accepted version changes permitted values and preserves all fixed channels
+  ---
+  duration_ms: 30.255898
+  type: 'test'
+  ...
+# Subtest: three linked versions survive reopening, deterministic records across repositories
+ok 117 - three linked versions survive reopening, deterministic records across repositories
+  ---
+  duration_ms: 255.439029
+  type: 'test'
+  ...
+# Subtest: future queue and drain veto a historically acceptable modification
+ok 118 - future queue and drain veto a historically acceptable modification
+  ---
+  duration_ms: 39.690972
+  type: 'test'
+  ...
+# Subtest: unchanged residuals but future handler regression rejected by probes
+ok 119 - unchanged residuals but future handler regression rejected by probes
+  ---
+  duration_ms: 71.485938
+  type: 'test'
+  ...
+# Subtest: ordinary requirement regression rejected
+ok 120 - ordinary requirement regression rejected
+  ---
+  duration_ms: 78.638743
+  type: 'test'
+  ...
+# Subtest: preserve output even if all candidate requirements pass
+ok 121 - preserve output even if all candidate requirements pass
+  ---
+  duration_ms: 82.450065
+  type: 'test'
+  ...
+# Subtest: trigger deletion does not satisfy policy vacuously
+ok 122 - trigger deletion does not satisfy policy vacuously
+  ---
+  duration_ms: 66.504464
+  type: 'test'
+  ...
+# Subtest: rejected or incomplete continuation cannot certify genesis
+ok 123 - rejected or incomplete continuation cannot certify genesis
+  ---
+  duration_ms: 50.109316
+  type: 'test'
+  ...
+# Subtest: bad genesis not published
+ok 124 - bad genesis not published
+  ---
+  duration_ms: 8.890122
+  type: 'test'
+  ...
+# Subtest: complete bounded domain and explicit future contract required
+ok 125 - complete bounded domain and explicit future contract required
+  ---
+  duration_ms: 1.179107
+  type: 'test'
+  ...
+# Subtest: policy cannot silently change between revisions
+ok 126 - policy cannot silently change between revisions
+  ---
+  duration_ms: 13.252564
+  type: 'test'
+  ...
+# Subtest: stale head and no-op not accepted, old bytes unchanged
+ok 127 - stale head and no-op not accepted, old bytes unchanged
+  ---
+  duration_ms: 169.478716
+  type: 'test'
+  ...
+# Subtest: rehashed forged assessment rejected by replay
+ok 128 - rehashed forged assessment rejected by replay
+  ---
+  duration_ms: 88.651708
+  type: 'test'
+  ...
+# Subtest: rehashed source substitution with stale evidence rejected
+ok 129 - rehashed source substitution with stale evidence rejected
+  ---
+  duration_ms: 42.223156
+  type: 'test'
+  ...
+# Subtest: missing middle slot rejected; truncation needs external head pin
+ok 130 - missing middle slot rejected; truncation needs external head pin
+  ---
+  duration_ms: 122.103769
+  type: 'test'
+  ...
+# Subtest: noncanonical record rejected
+ok 131 - noncanonical record rejected
+  ---
+  duration_ms: 11.523239
+  type: 'test'
+  ...
+# Subtest: invalid source cannot publish a record
+ok 132 - invalid source cannot publish a record
+  ---
+  duration_ms: 45.834255
+  type: 'test'
+  ...
+# Subtest: two cross-process writers on same head produce exactly one successor
+ok 133 - two cross-process writers on same head produce exactly one successor
+  ---
+  duration_ms: 482.575872
+  type: 'test'
+  ...
+# Subtest: policy copied on construction; mutation of returned record cannot affect storage
+ok 134 - policy copied on construction; mutation of returned record cannot affect storage
+  ---
+  duration_ms: 53.496107
+  type: 'test'
+  ...
+# Subtest: 12 generated domains agree with independent arithmetic expectation
+ok 135 - 12 generated domains agree with independent arithmetic expectation
+  ---
+  duration_ms: 212.825164
+  type: 'test'
+  ...
+# Subtest: 18 Cartesian combinations match independent arithmetic oracle for both versions
+ok 136 - 18 Cartesian combinations match independent arithmetic oracle for both versions
+  ---
+  duration_ms: 139.221225
+  type: 'test'
+  ...
+# Subtest: cutoff never establishes all-pass; order stable, 1M cap
+ok 137 - cutoff never establishes all-pass; order stable, 1M cap
+  ---
+  duration_ms: 2.702471
+  type: 'test'
+  ...
+# Subtest: different internal graphs accepted by public comparison
+ok 138 - different internal graphs accepted by public comparison
+  ---
+  duration_ms: 2.88082
+  type: 'test'
+  ...
+# Subtest: same final value but different barrier or output is changed
+ok 139 - same final value but different barrier or output is changed
+  ---
+  duration_ms: 4.320728
+  type: 'test'
+  ...
+# Subtest: composite requirements, cross-field comparisons and final quiescence
+ok 140 - composite requirements, cross-field comparisons and final quiescence
+  ---
+  duration_ms: 1.707533
+  type: 'test'
+  ...
+# Subtest: faulted prefix preserves trace, no child executed, no false pass
+ok 141 - faulted prefix preserves trace, no child executed, no false pass
+  ---
+  duration_ms: 2.358593
+  type: 'test'
+  ...
+# Subtest: observed violations before later fault retained; final check inconclusive
+ok 142 - observed violations before later fault retained; final check inconclusive
+  ---
+  duration_ms: 1.215712
+  type: 'test'
+  ...
+# Subtest: archive exhaustion distinct from semantic rejection
+ok 143 - archive exhaustion distinct from semantic rejection
+  ---
+  duration_ms: 1.254039
+  type: 'test'
+  ...
+# Subtest: future queued operations are not confused with completion
+ok 144 - future queued operations are not confused with completion
+  ---
+  duration_ms: 1.091565
+  type: 'test'
+  ...
+# Subtest: witnesses are bounded, prioritized, independently replayable and exactly fresh plan
+ok 145 - witnesses are bounded, prioritized, independently replayable and exactly fresh plan
+  ---
+  duration_ms: 139.30381
+  type: 'test'
+  ...
+# Subtest: slice size has no effect on report
+ok 146 - slice size has no effect on report
+  ---
+  duration_ms: 276.234841
+  type: 'test'
+  ...
+# Subtest: both prefixes run once, no extra dispatch on fork
+ok 147 - both prefixes run once, no extra dispatch on fork
+  ---
+  duration_ms: 78.886626
+  type: 'test'
+  ...
+# Subtest: verify is externally bound; summary, row, witness and extra field tampering rejected
+ok 148 - verify is externally bound; summary, row, witness and extra field tampering rejected
+  ---
+  duration_ms: 734.306433
+  type: 'test'
+  ...
+# Subtest: closed-barrier inputs and invalid/unknown specification fields rejected
+ok 149 - closed-barrier inputs and invalid/unknown specification fields rejected
+  ---
+  duration_ms: 1.602894
+  type: 'test'
+  ...
+# Subtest: generated domains agree with fresh executions and direct arithmetic (40 domains)
+ok 150 - generated domains agree with fresh executions and direct arithmetic (40 domains)
+  ---
+  duration_ms: 384.130602
+  type: 'test'
+  ...
+# Subtest: numeric type mismatch remains unknown under negation and cannot pass
+ok 151 - numeric type mismatch remains unknown under negation and cannot pass
+  ---
+  duration_ms: 2.277701
+  type: 'test'
+  ...
+# Subtest: virtual companion: unchanged paths coexist with newly violating paths
+ok 152 - virtual companion: unchanged paths coexist with newly violating paths
+  ---
+  duration_ms: 57.89886
+  type: 'test'
+  ...
+# Subtest: reproduce any scenario, including unvisited index, without claiming it was visited
+ok 153 - reproduce any scenario, including unvisited index, without claiming it was visited
+  ---
+  duration_ms: 145.332382
+  type: 'test'
+  ...
+# Subtest: same barriers and outputs but a transient violation changes the comparison
+ok 154 - same barriers and outputs but a transient violation changes the comparison
+  ---
+  duration_ms: 3.768306
+  type: 'test'
+  ...
+# Subtest: domain cap rejects over a million combinations without enumerating them
+ok 155 - domain cap rejects over a million combinations without enumerating them
+  ---
+  duration_ms: 0.945044
+  type: 'test'
+  ...
+# FOUNDATION_RESULTS {"warehouse":{"pairs":64,"executions":128,"baselineViolations":19,"candidateViolations":58,"conservationRegressions":58},"service":{"executions":16,"statuses":{"complete":10,"faulted":5,"rejected":1},"deadlines":{"pass":4,"fail":6,"inconclusive":6}},"optimization":{"poolSize":15,"ranked":3,"frontier":[{"multiplier":2,"delay":1,"values":[32,5]}],"candidateRuns":24},"mutation":{"correctAlternatives":{"models":2,"executions":80},"warehouse":[{"id":"double-shipment","mismatches":58},{"id":"missing-receipt","mismatches":39},{"id":"missing-reservation","mismatches":58},{"id":"delayed-audit","mismatches":64},{"id":"different-output","mismatches":58},{"id":"missing-packing","mismatches":62},{"id":"reversed-intake","mismatches":39},{"id":"stale-derivation","mismatches":58}],"executions":512},"limitations":{"pendingTimer":{"originalComparison":"unchanged","baselineQueued":0,"candidateQueued":1,"withQuiescence":"new-violation","extendedHorizon":"new-violation"},"atomicCrossChannelOrder":"not-observable-by-design"}}
+# Subtest: warehouse: external observable contract, 64 pairs, timers and same-time admissions
+ok 156 - warehouse: external observable contract, 64 pairs, timers and same-time admissions
+  ---
+  duration_ms: 799.144583
+  type: 'test'
+  ...
+# Subtest: warehouse: shared search, independent expectations, bounded evidence and replay
+ok 157 - warehouse: shared search, independent expectations, bounded evidence and replay
+  ---
+  duration_ms: 1100.102392
+  type: 'test'
+  ...
+# Subtest: instrument service: independent 16-case oracle for replies, deadline, rollback and rejection
+ok 158 - instrument service: independent 16-case oracle for replies, deadline, rollback and rejection
+  ---
+  duration_ms: 48.651429
+  type: 'test'
+  ...
+# Subtest: external contract is representation-independent for two rewritten correct models
+ok 159 - external contract is representation-independent for two rewritten correct models
+  ---
+  duration_ms: 309.662787
+  type: 'test'
+  ...
+# Subtest: external oracle kills targeted domain mutants, not merely differing syntax
+ok 160 - external oracle kills targeted domain mutants, not merely differing syntax
+  ---
+  duration_ms: 1810.431686
+  type: 'test'
+  ...
+# Subtest: optimizer: independent finite mathematical optimum and full feasibility check
+ok 161 - optimizer: independent finite mathematical optimum and full feasibility check
+  ---
+  duration_ms: 394.126444
+  type: 'test'
+  ...
+# Subtest: optimizer: incomplete search and tampering do not establish an optimum
+ok 162 - optimizer: incomplete search and tampering do not establish an optimum
+  ---
+  duration_ms: 96.373168
+  type: 'test'
+  ...
+# Subtest: negative control: matching finite projections may hide a pending timer
+ok 163 - negative control: matching finite projections may hide a pending timer
+  ---
+  duration_ms: 2.949202
+  type: 'test'
+  ...
+# Subtest: negative control: separate output/request projections omit cross-channel ordering
+ok 164 - negative control: separate output/request projections omit cross-channel ordering
+  ---
+  duration_ms: 2.742822
+  type: 'test'
+  ...
+# Subtest: old projection unchanged; hidden timer, drain and continuation differences
+ok 165 - old projection unchanged; hidden timer, drain and continuation differences
+  ---
+  duration_ms: 39.597961
+  type: 'test'
+  ...
+# Subtest: equal residuals do not imply equal continuation: external reply handler changed
+ok 166 - equal residuals do not imply equal continuation: external reply handler changed
+  ---
+  duration_ms: 10.276501
+  type: 'test'
+  ...
+# Subtest: equal number of pending effects is insufficient: reply route changed
+ok 167 - equal number of pending effects is insufficient: reply route changed
+  ---
+  duration_ms: 8.425533
+  type: 'test'
+  ...
+# Subtest: admitted future reply remains queued, with responded status
+ok 168 - admitted future reply remains queued, with responded status
+  ---
+  duration_ms: 15.186607
+  type: 'test'
+  ...
+# Subtest: same queue counts, distinct future timer body
+ok 169 - same queue counts, distinct future timer body
+  ---
+  duration_ms: 2.769692
+  type: 'test'
+  ...
+# Subtest: strict queue equality intentionally distinguishes equivalent timer syntax
+ok 170 - strict queue equality intentionally distinguishes equivalent timer syntax
+  ---
+  duration_ms: 7.606138
+  type: 'test'
+  ...
+# Subtest: open response obligations and late deadline after cut
+ok 171 - open response obligations and late deadline after cut
+  ---
+  duration_ms: 6.402645
+  type: 'test'
+  ...
+# Subtest: obligations track still-open trigger window even with no outstanding requests
+ok 172 - obligations track still-open trigger window even with no outstanding requests
+  ---
+  duration_ms: 2.509841
+  type: 'test'
+  ...
+# Subtest: deadline exactly at cut expires; missed requests are not outstanding
+ok 173 - deadline exactly at cut expires; missed requests are not outstanding
+  ---
+  duration_ms: 3.540824
+  type: 'test'
+  ...
+# Subtest: FIFO monitor agrees on outstanding counts across generated plans
+ok 174 - FIFO monitor agrees on outstanding counts across generated plans
+  ---
+  duration_ms: 183.446242
+  type: 'test'
+  ...
+# Subtest: probe witness is replayable, siblings are independent, original cutoff preserved
+ok 175 - probe witness is replayable, siblings are independent, original cutoff preserved
+  ---
+  duration_ms: 40.031695
+  type: 'test'
+  ...
+# Subtest: probe preserves inherited archive budget; archive refusal not success
+ok 176 - probe preserves inherited archive budget; archive refusal not success
+  ---
+  duration_ms: 8.073202
+  type: 'test'
+  ...
+# Subtest: unclosed cut cannot certify future residuals
+ok 177 - unclosed cut cannot certify future residuals
+  ---
+  duration_ms: 1.1952
+  type: 'test'
+  ...
+# Subtest: new deterministic fault in continuation is a difference
+ok 178 - new deterministic fault in continuation is a difference
+  ---
+  duration_ms: 3.417668
+  type: 'test'
+  ...
+# Subtest: rejected probes cannot pass even if both reject identically
+ok 179 - rejected probes cannot pass even if both reject identically
+  ---
+  duration_ms: 2.747388
+  type: 'test'
+  ...
+# Subtest: complete domain vs bounded domain; identical versions are not global equivalence
+ok 180 - complete domain vs bounded domain; identical versions are not global equivalence
+  ---
+  duration_ms: 5.816783
+  type: 'test'
+  ...
+# Subtest: bound verification catches forged result, modified request, spec, missing pins
+ok 181 - bound verification catches forged result, modified request, spec, missing pins
+  ---
+  duration_ms: 9.168922
+  type: 'test'
+  ...
+# Subtest: closed JSON request and probe validation rejects invalid ranges and shapes
+ok 182 - closed JSON request and probe validation rejects invalid ranges and shapes
+  ---
+  duration_ms: 0.983401
+  type: 'test'
+  ...
+# Subtest: compose existing structural repair with explicit future audit: late passing case changes
+ok 183 - compose existing structural repair with explicit future audit: late passing case changes
+  ---
+  duration_ms: 27.998367
+  type: 'test'
+  ...
+# Subtest: duplicate signal/signal rejected without erasing original
+ok 184 - duplicate signal/signal rejected without erasing original
+  ---
+  duration_ms: 2.711134
+  type: 'test'
+  ...
+# Subtest: duplicate signal/derive rejected without erasing original
+ok 185 - duplicate signal/derive rejected without erasing original
+  ---
+  duration_ms: 0.331319
+  type: 'test'
+  ...
+# Subtest: duplicate signal/event rejected without erasing original
+ok 186 - duplicate signal/event rejected without erasing original
+  ---
+  duration_ms: 0.390308
+  type: 'test'
+  ...
+# Subtest: duplicate derive/signal rejected without erasing original
+ok 187 - duplicate derive/signal rejected without erasing original
+  ---
+  duration_ms: 0.166901
+  type: 'test'
+  ...
+# Subtest: duplicate derive/derive rejected without erasing original
+ok 188 - duplicate derive/derive rejected without erasing original
+  ---
+  duration_ms: 0.379582
+  type: 'test'
+  ...
+# Subtest: duplicate derive/event rejected without erasing original
+ok 189 - duplicate derive/event rejected without erasing original
+  ---
+  duration_ms: 0.190807
+  type: 'test'
+  ...
+# Subtest: duplicate event/signal rejected without erasing original
+ok 190 - duplicate event/signal rejected without erasing original
+  ---
+  duration_ms: 0.36483
+  type: 'test'
+  ...
+# Subtest: duplicate event/derive rejected without erasing original
+ok 191 - duplicate event/derive rejected without erasing original
+  ---
+  duration_ms: 0.224969
+  type: 'test'
+  ...
+# Subtest: duplicate event/event rejected without erasing original
+ok 192 - duplicate event/event rejected without erasing original
+  ---
+  duration_ms: 0.369677
+  type: 'test'
+  ...
+# Subtest: signal __proto__ parity
+ok 193 - signal __proto__ parity
+  ---
+  duration_ms: 3.080491
+  type: 'test'
+  ...
+# Subtest: event __proto__ parity
+ok 194 - event __proto__ parity
+  ---
+  duration_ms: 1.813051
+  type: 'test'
+  ...
+# Subtest: signal constructor parity
+ok 195 - signal constructor parity
+  ---
+  duration_ms: 0.467655
+  type: 'test'
+  ...
+# Subtest: event constructor parity
+ok 196 - event constructor parity
+  ---
+  duration_ms: 1.077643
+  type: 'test'
+  ...
+# Subtest: signal toString parity
+ok 197 - signal toString parity
+  ---
+  duration_ms: 0.621536
+  type: 'test'
+  ...
+# Subtest: event toString parity
+ok 198 - event toString parity
+  ---
+  duration_ms: 0.80936
+  type: 'test'
+  ...
+# Subtest: signal hasOwnProperty parity
+ok 199 - signal hasOwnProperty parity
+  ---
+  duration_ms: 0.515256
+  type: 'test'
+  ...
+# Subtest: event hasOwnProperty parity
+ok 200 - event hasOwnProperty parity
+  ---
+  duration_ms: 0.514465
+  type: 'test'
+  ...
+# Subtest: compact fault inspector uses final state, never invents trigger
+ok 201 - compact fault inspector uses final state, never invents trigger
+  ---
+  duration_ms: 4.24843
+  type: 'test'
+  ...
+# Subtest: projection detects resultId
+ok 202 - projection detects resultId
+  ---
+  duration_ms: 13.091842
+  type: 'test'
+  ...
+# Subtest: projection detects resultValue
+ok 203 - projection detects resultValue
+  ---
+  duration_ms: 26.651764
+  type: 'test'
+  ...
+# Subtest: projection detects lifecycle
+ok 204 - projection detects lifecycle
+  ---
+  duration_ms: 10.559827
+  type: 'test'
+  ...
+# Subtest: projection detects period
+ok 205 - projection detects period
+  ---
+  duration_ms: 6.536698
+  type: 'test'
+  ...
+# Subtest: projection detects body
+ok 206 - projection detects body
+  ---
+  duration_ms: 7.535912
+  type: 'test'
+  ...
+# Subtest: projection detects requestId
+ok 207 - projection detects requestId
+  ---
+  duration_ms: 4.929826
+  type: 'test'
+  ...
+# Subtest: projection detects reply
+ok 208 - projection detects reply
+  ---
+  duration_ms: 7.008978
+  type: 'test'
+  ...
+# Subtest: projection detects pendingStatus
+ok 209 - projection detects pendingStatus
+  ---
+  duration_ms: 8.122626
+  type: 'test'
+  ...
+# Subtest: projection detects admission
+ok 210 - projection detects admission
+  ---
+  duration_ms: 3.963451
+  type: 'test'
+  ...
+# Subtest: projection detects removeBootstrap
+ok 211 - projection detects removeBootstrap
+  ---
+  duration_ms: 4.298926
+  type: 'test'
+  ...
+# Subtest: projection detects actionOrder
+ok 212 - projection detects actionOrder
+  ---
+  duration_ms: 3.353101
+  type: 'test'
+  ...
+# Subtest: projection detects next
+ok 213 - projection detects next
+  ---
+  duration_ms: 4.040106
+  type: 'test'
+  ...
+# Subtest: projection does not claim equivalence of resource costs
+ok 214 - projection does not claim equivalence of resource costs
+  ---
+  duration_ms: 8.450029
+  type: 'test'
+  ...
+# Subtest: reactive educational model: diamond, atomic update, same-time separate timer
+ok 215 - reactive educational model: diamond, atomic update, same-time separate timer
+  ---
+  duration_ms: 10.634035
+  type: 'test'
+  ...
+# Subtest: virtual character: event chain and equal-time ordering (scripted, no FSM claim)
+ok 216 - virtual character: event chain and equal-time ordering (scripted, no FSM claim)
+  ---
+  duration_ms: 24.651616
+  type: 'test'
+  ...
+# Subtest: G2: legacy negative control and new slice invariance at journal=3
+ok 217 - G2: legacy negative control and new slice invariance at journal=3
+  ---
+  duration_ms: 17.986956
+  type: 'test'
+  ...
+# Subtest: empty frontiers consume neither semantic fuel nor records; T is last transition
+ok 218 - empty frontiers consume neither semantic fuel nor records; T is last transition
+  ---
+  duration_ms: 6.87097
+  type: 'test'
+  ...
+# Subtest: closed frontier rejects retroactive and equal-time future admissions
+ok 219 - closed frontier rejects retroactive and equal-time future admissions
+  ---
+  duration_ms: 5.066652
+  type: 'test'
+  ...
+# Subtest: already admitted future work and simulated replies survive barrier
+ok 220 - already admitted future work and simulated replies survive barrier
+  ---
+  duration_ms: 5.92132
+  type: 'test'
+  ...
+# Subtest: late response requires earlier request, duplicate response rejects without altering prefix
+ok 221 - late response requires earlier request, duplicate response rejects without altering prefix
+  ---
+  duration_ms: 2.912357
+  type: 'test'
+  ...
+# Subtest: archive exhaustion rolls back entire candidate, including fuel, ID, time and queue
+ok 222 - archive exhaustion rolls back entire candidate, including fuel, ID, time and queue
+  ---
+  duration_ms: 18.259467
+  type: 'test'
+  ...
+# Subtest: archive abort also preserves prefix when candidate would semantically fault
+ok 223 - archive abort also preserves prefix when candidate would semantically fault
+  ---
+  duration_ms: 2.619035
+  type: 'test'
+  ...
+# Subtest: semantic fault records rollback and consumes trigger; distinct from archive abort
+ok 224 - semantic fault records rollback and consumes trigger; distinct from archive abort
+  ---
+  duration_ms: 7.535702
+  type: 'test'
+  ...
+# Subtest: rejected admission does not alter kernel; archive rejection distinct
+ok 225 - rejected admission does not alter kernel; archive rejection distinct
+  ---
+  duration_ms: 3.011537
+  type: 'test'
+  ...
+# Subtest: observations and caller changes cannot mutate session; replay prefix can continue
+ok 226 - observations and caller changes cannot mutate session; replay prefix can continue
+  ---
+  duration_ms: 5.003346
+  type: 'test'
+  ...
+# Subtest: replay rejects changed output, progress, configuration, plan or frontier
+ok 227 - replay rejects changed output, progress, configuration, plan or frontier
+  ---
+  duration_ms: 3.867305
+  type: 'test'
+  ...
+# Subtest: slice invariance across 80 generated schedules, semantic/archival limits and replay
+ok 228 - slice invariance across 80 generated schedules, semantic/archival limits and replay
+  ---
+  duration_ms: 1110.186072
+  type: 'test'
+  ...
+# Subtest: invalid plan and invalid slice sizes rejected before work
+ok 229 - invalid plan and invalid slice sizes rejected before work
+  ---
+  duration_ms: 1.48754
+  type: 'test'
+  ...
+# Subtest: byte caps abort without discarding earlier successful transitions
+ok 230 - byte caps abort without discarding earlier successful transitions
+  ---
+  duration_ms: 2.222007
+  type: 'test'
+  ...
+# Subtest: a changed plan is a changed experiment, not a UI slice
+ok 231 - a changed plan is a changed experiment, not a UI slice
+  ---
+  duration_ms: 7.843966
+  type: 'test'
+  ...
+# Subtest: resource: same selected result, old evidence remains byte identical
+ok 232 - resource: same selected result, old evidence remains byte identical
+  ---
+  duration_ms: 2209.545309
+  type: 'test'
+  ...
+# Subtest: resource-budget: same selected result, old evidence remains byte identical
+ok 233 - resource-budget: same selected result, old evidence remains byte identical
+  ---
+  duration_ms: 957.54863
+  type: 'test'
+  ...
+# Subtest: service: same selected result, old evidence remains byte identical
+ok 234 - service: same selected result, old evidence remains byte identical
+  ---
+  duration_ms: 91.373517
+  type: 'test'
+  ...
+# Subtest: preservation: same selected result, old evidence remains byte identical
+ok 235 - preservation: same selected result, old evidence remains byte identical
+  ---
+  duration_ms: 66.1771
+  type: 'test'
+  ...
+# Subtest: nested: same selected result, old evidence remains byte identical
+ok 236 - nested: same selected result, old evidence remains byte identical
+  ---
+  duration_ms: 81.783821
+  type: 'test'
+  ...
+# Subtest: 32 scenarios: learns first counterexample, checks all rows before acceptance
+ok 237 - 32 scenarios: learns first counterexample, checks all rows before acceptance
+  ---
+  duration_ms: 289.081178
+  type: 'test'
+  ...
+# Subtest: every definite rejection carries a replayable witness
+ok 238 - every definite rejection carries a replayable witness
+  ---
+  duration_ms: 1014.222399
+  type: 'test'
+  ...
+# Subtest: no target and incomplete original never become accepted
+ok 239 - no target and incomplete original never become accepted
+  ---
+  duration_ms: 12.147049
+  type: 'test'
+  ...
+# Subtest: unresolved cyclic candidate is not learned or treated as a proof of exhaustion
+ok 240 - unresolved cyclic candidate is not learned or treated as a proof of exhaustion
+  ---
+  duration_ms: 12.37333
+  type: 'test'
+  ...
+# Subtest: candidate faults cannot pass
+ok 241 - candidate faults cannot pass
+  ---
+  duration_ms: 11.480805
+  type: 'test'
+  ...
+# Subtest: budget cannot claim grammar exhaustion
+ok 242 - budget cannot claim grammar exhaustion
+  ---
+  duration_ms: 192.605791
+  type: 'test'
+  ...
+# Subtest: tampered transcripts, witnesses, coverage and trusted input rejected
+ok 243 - tampered transcripts, witnesses, coverage and trusted input rejected
+  ---
+  duration_ms: 111.953238
+  type: 'test'
+  ...
+# Subtest: 20 domains checked against independent arithmetic and exhaustive selection
+ok 244 - 20 domains checked against independent arithmetic and exhaustive selection
+  ---
+  duration_ms: 1381.399213
+  type: 'test'
+  ...
+# Subtest: late failing input cannot be skipped even after earlier rows pass
+ok 245 - late failing input cannot be skipped even after earlier rows pass
+  ---
+  duration_ms: 16.59567
+  type: 'test'
+  ...
+# Subtest: explicit preservation conflict stays rejected despite requirements passing
+ok 246 - explicit preservation conflict stays rejected despite requirements passing
+  ---
+  duration_ms: 2.975672
+  type: 'test'
+  ...
+# Subtest: CLI emits and verifies bound documents; missing trusted request fails
+ok 247 - CLI emits and verifies bound documents; missing trusted request fails
+  ---
+  duration_ms: 741.02158
+  type: 'test'
+  ...
+# Subtest: all three policies match separate Python domain oracle
+ok 248 - all three policies match separate Python domain oracle
+  ---
+  duration_ms: 34131.535883
+  type: 'test'
+  ...
+# Subtest: external oracle detects slide in both implementations
+ok 249 - external oracle detects slide in both implementations
+  ---
+  duration_ms: 0.230878
+  type: 'test'
+  ...
+# Subtest: external oracle detects stale in both implementations
+ok 250 - external oracle detects stale in both implementations
+  ---
+  duration_ms: 0.13267
+  type: 'test'
+  ...
+# Subtest: external oracle detects bad-score in both implementations
+ok 251 - external oracle detects bad-score in both implementations
+  ---
+  duration_ms: 0.093511
+  type: 'test'
+  ...
+# Subtest: external oracle detects late in both implementations
+ok 252 - external oracle detects late in both implementations
+  ---
+  duration_ms: 0.130326
+  type: 'test'
+  ...
+# Subtest: external oracle detects lost-progress in both implementations
+ok 253 - external oracle detects lost-progress in both implementations
+  ---
+  duration_ms: 0.063636
+  type: 'test'
+  ...
+# Subtest: external oracle detects uncapped in both implementations
+ok 254 - external oracle detects uncapped in both implementations
+  ---
+  duration_ms: 0.062314
+  type: 'test'
+  ...
+# Subtest: external oracle detects wrong-cancel in both implementations
+ok 255 - external oracle detects wrong-cancel in both implementations
+  ---
+  duration_ms: 0.077857
+  type: 'test'
+  ...
+# Subtest: external oracle detects cross-cancel in both implementations
+ok 256 - external oracle detects cross-cancel in both implementations
+  ---
+  duration_ms: 0.21268
+  type: 'test'
+  ...
+# Subtest: both policy changes affect observed behavior
+ok 257 - both policy changes affect observed behavior
+  ---
+  duration_ms: 0.370889
+  type: 'test'
+  ...
+# Subtest: same-time expiration precedes grade; exact order of same-time inputs
+ok 258 - same-time expiration precedes grade; exact order of same-time inputs
+  ---
+  duration_ms: 1093.311637
+  type: 'test'
+  ...
+# Subtest: simultaneous courses and cancellation are isolated
+ok 259 - simultaneous courses and cancellation are isolated
+  ---
+  duration_ms: 5.329638
+  type: 'test'
+  ...
+# Subtest: shared prefixes agree with oracle in both systems
+ok 260 - shared prefixes agree with oracle in both systems
+  ---
+  duration_ms: 1629.848488
+  type: 'test'
+  ...
+# Subtest: restored worlds match uninterrupted execution for 8 branches and parent remains intact
+ok 261 - restored worlds match uninterrupted execution for 8 branches and parent remains intact
+  ---
+  duration_ms: 420.340499
+  type: 'test'
+  ...
+# Subtest: separate processes restore and branch both formats; no parent overwrite
+ok 262 - separate processes restore and branch both formats; no parent overwrite
+  ---
+  duration_ms: 434.153687
+  type: 'test'
+  ...
+# Subtest: TS journal rejects wrong pin, rehashed forged state, malformed policy and noncanonical bytes
+ok 263 - TS journal rejects wrong pin, rehashed forged state, malformed policy and noncanonical bytes
+  ---
+  duration_ms: 2.043708
+  type: 'test'
+  ...
+# Subtest: valid new history does not authenticate origin without external pin
+ok 264 - valid new history does not authenticate origin without external pin
+  ---
+  duration_ms: 1.48648
+  type: 'test'
+  ...
+# Subtest: journal fork rejects retroactive inputs
+ok 265 - journal fork rejects retroactive inputs
+  ---
+  duration_ms: 0.712534
+  type: 'test'
+  ...
+# Subtest: full experiment and native historical verification are deterministic
+ok 266 - full experiment and native historical verification are deterministic
+  ---
+  duration_ms: 7149.05008
+  type: 'test'
+  ...
+# Subtest: both checkers admit exactly three of nine parameter pairs
+ok 267 - both checkers admit exactly three of nine parameter pairs
+  ---
+  duration_ms: 1.396574
+  type: 'test'
+  ...
+# Subtest: changing one track alone reorders public completion messages
+ok 268 - changing one track alone reorders public completion messages
+  ---
+  duration_ms: 0.222725
+  type: 'test'
+  ...
+# Subtest: native search and TS checker agree for every candidate and score of accepted candidates
+ok 269 - native search and TS checker agree for every candidate and score of accepted candidates
+  ---
+  duration_ms: 938.690422
+  type: 'test'
+  ...
+# Subtest: auditA regression caught; unprobed auditB regression not caught by either policy
+ok 270 - auditA regression caught; unprobed auditB regression not caught by either policy
+  ---
+  duration_ms: 220.155945
+  type: 'test'
+  ...
+# Subtest: adding auditB continuation rejects its regression under native policy
+ok 271 - adding auditB continuation rejects its regression under native policy
+  ---
+  duration_ms: 148.470191
+  type: 'test'
+  ...
+# Subtest: selected configuration preserves untimed outputs and state on six additional scenarios
+ok 272 - selected configuration preserves untimed outputs and state on six additional scenarios
+  ---
+  duration_ms: 22.142225
+  type: 'test'
+  ...
+# Subtest: TS decision rejects a nonpreferred candidate and a tampered score even with its old pin
+ok 273 - TS decision rejects a nonpreferred candidate and a tampered score even with its old pin
+  ---
+  duration_ms: 8.650331
+  type: 'test'
+  ...
+# Subtest: native stored decision verifies from pinned HEAD, rejects edited record and wrong pin
+ok 274 - native stored decision verifies from pinned HEAD, rejects edited record and wrong pin
+  ---
+  duration_ms: 3806.0632
+  type: 'test'
+  ...
+# Subtest: all public and generated histories match the separate Python domain oracle for both policies
+ok 275 - all public and generated histories match the separate Python domain oracle for both policies
+  ---
+  duration_ms: 1.219577
+  type: 'test'
+  ...
+# Subtest: common external evaluator detects mutant duplicate
+ok 276 - common external evaluator detects mutant duplicate
+  ---
+  duration_ms: 0.267813
+  type: 'test'
+  ...
+# Subtest: common external evaluator detects mutant wrong-id
+ok 277 - common external evaluator detects mutant wrong-id
+  ---
+  duration_ms: 0.104027
+  type: 'test'
+  ...
+# Subtest: common external evaluator detects mutant invalid-score
+ok 278 - common external evaluator detects mutant invalid-score
+  ---
+  duration_ms: 0.090536
+  type: 'test'
+  ...
+# Subtest: common external evaluator detects mutant lost-progress
+ok 279 - common external evaluator detects mutant lost-progress
+  ---
+  duration_ms: 0.169115
+  type: 'test'
+  ...
+# Subtest: common external evaluator detects mutant uncapped
+ok 280 - common external evaluator detects mutant uncapped
+  ---
+  duration_ms: 0.087081
+  type: 'test'
+  ...
+# Subtest: common external evaluator detects mutant wrong-cancel
+ok 281 - common external evaluator detects mutant wrong-cancel
+  ---
+  duration_ms: 0.170276
+  type: 'test'
+  ...
+# Subtest: common external evaluator detects mutant missing-output
+ok 282 - common external evaluator detects mutant missing-output
+  ---
+  duration_ms: 0.127422
+  type: 'test'
+  ...
+# Subtest: policy change is allowed; preserves progress, IDs and replies
+ok 283 - policy change is allowed; preserves progress, IDs and replies
+  ---
+  duration_ms: 0.387203
+  type: 'test'
+  ...
+# Subtest: different IR arithmetic form passes the external oracle
+ok 284 - different IR arithmetic form passes the external oracle
+  ---
+  duration_ms: 0.456788
+  type: 'test'
+  ...
+# Subtest: eight live prefixes, 64 continuations match the independent oracle
+ok 285 - eight live prefixes, 64 continuations match the independent oracle
+  ---
+  duration_ms: 1712.936037
+  type: 'test'
+  ...
+# Subtest: full trace of each chosen branch is identical to uninterrupted execution and replay
+ok 286 - full trace of each chosen branch is identical to uninterrupted execution and replay
+  ---
+  duration_ms: 879.760958
+  type: 'test'
+  ...
+# Subtest: diagnostic identifies first divergent action, not internal trace difference
+ok 287 - diagnostic identifies first divergent action, not internal trace difference
+  ---
+  duration_ms: 0.228814
+  type: 'test'
+  ...
+# Subtest: ordinary TypeScript can also share eight domain prefixes without a specialized runtime
+ok 288 - ordinary TypeScript can also share eight domain prefixes without a specialized runtime
+  ---
+  duration_ms: 1490.928551
+  type: 'test'
+  ...
+# Subtest: 48 axis inputs reduce to arm and spend; regression, fixed inputs, all other spec fields retained
+ok 289 - 48 axis inputs reduce to arm and spend; regression, fixed inputs, all other spec fields retained
+  ---
+  duration_ms: 963.743957
+  type: 'test'
+  ...
+# Subtest: temporal deadline regression preserves selected requirement, not unrelated eventuality
+ok 290 - temporal deadline regression preserves selected requirement, not unrelated eventuality
+  ---
+  duration_ms: 18.239907
+  type: 'test'
+  ...
+# Subtest: budget includes initial evaluation; untested neighbors never marked minimal
+ok 291 - budget includes initial evaluation; untested neighbors never marked minimal
+  ---
+  duration_ms: 1100.563835
+  type: 'test'
+  ...
+# Subtest: zero removable inputs and empty reduction are legitimate one-minimal outcomes
+ok 292 - zero removable inputs and empty reduction are legitimate one-minimal outcomes
+  ---
+  duration_ms: 3.413201
+  type: 'test'
+  ...
+# Subtest: 1-minimal is not global: deleting all inputs would retain a violation despite no single deletion doing so
+ok 293 - 1-minimal is not global: deleting all inputs would retain a violation despite no single deletion doing so
+  ---
+  duration_ms: 5.875281
+  type: 'test'
+  ...
+# Subtest: removing a dependency cannot replace a behavioral violation with a runtime fault
+ok 294 - removing a dependency cannot replace a behavioral violation with a runtime fault
+  ---
+  duration_ms: 3.361394
+  type: 'test'
+  ...
+# Subtest: effect admission dependencies are not silently repaired or renumbered
+ok 295 - effect admission dependencies are not silently repaired or renumbered
+  ---
+  duration_ms: 7.808994
+  type: 'test'
+  ...
+# Subtest: immutable prefix can already admit future events; removal cannot rewrite them
+ok 296 - immutable prefix can already admit future events; removal cannot rewrite them
+  ---
+  duration_ms: 4.150052
+  type: 'test'
+  ...
+# Subtest: candidate-only and regression are distinct predicates
+ok 297 - candidate-only and regression are distinct predicates
+  ---
+  duration_ms: 7.107016
+  type: 'test'
+  ...
+# Subtest: faulted original and inconclusive original are rejected as search targets
+ok 298 - faulted original and inconclusive original are rejected as search targets
+  ---
+  duration_ms: 3.134262
+  type: 'test'
+  ...
+# Subtest: index beyond enumeration cap can be reproduced without claiming previous visitation
+ok 299 - index beyond enumeration cap can be reproduced without claiming previous visitation
+  ---
+  duration_ms: 516.951526
+  type: 'test'
+  ...
+# Subtest: strict request and target validation
+ok 300 - strict request and target validation
+  ---
+  duration_ms: 0.904953
+  type: 'test'
+  ...
+# Subtest: evidence is deterministic, bound to trusted spec AND request, including trial decisions
+ok 301 - evidence is deterministic, bound to trusted spec AND request, including trial decisions
+  ---
+  duration_ms: 53.928348
+  type: 'test'
+  ...
+# Subtest: 30 generated small domains match separate arithmetic predicate and all final single deletions
+ok 302 - 30 generated small domains match separate arithmetic predicate and all final single deletions
+  ---
+  duration_ms: 189.370039
+  type: 'test'
+  ...
+# Subtest: CLI roundtrip and strict external binding; no successful output on invalid target
+ok 303 - CLI roundtrip and strict external binding; no successful output on invalid target
+  ---
+  duration_ms: 398.326327
+  type: 'test'
+  ...
+# Subtest: archive abort in final neighbor is unresolved, not a certificate of minimality
+ok 304 - archive abort in final neighbor is unresolved, not a certificate of minimality
+  ---
+  duration_ms: 13.51565
+  type: 'test'
+  ...
+# Subtest: both sites needed: all singles fail, selected pair is correct on every scenario
+ok 305 - both sites needed: all singles fail, selected pair is correct on every scenario
+  ---
+  duration_ms: 101.461042
+  type: 'test'
+  ...
+# Subtest: mixed expression and timer repair must be applied together
+ok 306 - mixed expression and timer repair must be applied together
+  ---
+  duration_ms: 23.657913
+  type: 'test'
+  ...
+# Subtest: atomic pure transformation of distinct paths, no mutation of edit objects
+ok 307 - atomic pure transformation of distinct paths, no mutation of edit objects
+  ---
+  duration_ms: 6.124626
+  type: 'test'
+  ...
+# Subtest: overlap and duplicate paths rejected
+ok 308 - overlap and duplicate paths rejected
+  ---
+  duration_ms: 9.503131
+  type: 'test'
+  ...
+# Subtest: stale expected value rejected before search
+ok 309 - stale expected value rejected before search
+  ---
+  duration_ms: 0.96257
+  type: 'test'
+  ...
+# Subtest: grammar reference scope and max limits validated
+ok 310 - grammar reference scope and max limits validated
+  ---
+  duration_ms: 1.824949
+  type: 'test'
+  ...
+# Subtest: partial pools and global budget are explicitly distinguished
+ok 311 - partial pools and global budget are explicitly distinguished
+  ---
+  duration_ms: 76.633462
+  type: 'test'
+  ...
+# Subtest: full domain required even when failure is late
+ok 312 - full domain required even when failure is late
+  ---
+  duration_ms: 821.876563
+  type: 'test'
+  ...
+# Subtest: contract across failing scenarios vetoes arithmetic repair
+ok 313 - contract across failing scenarios vetoes arithmetic repair
+  ---
+  duration_ms: 48.714043
+  type: 'test'
+  ...
+# Subtest: no target violation never enters search
+ok 314 - no target violation never enters search
+  ---
+  duration_ms: 3.225459
+  type: 'test'
+  ...
+# Subtest: inconclusive original does not authorize repair
+ok 315 - inconclusive original does not authorize repair
+  ---
+  duration_ms: 1.990689
+  type: 'test'
+  ...
+# Subtest: three simultaneous edits required
+ok 316 - three simultaneous edits required
+  ---
+  duration_ms: 17.616598
+  type: 'test'
+  ...
+# Subtest: atomic edit set may resolve a transient cyclic dependency without executing intermediate program
+ok 317 - atomic edit set may resolve a transient cyclic dependency without executing intermediate program
+  ---
+  duration_ms: 2.081676
+  type: 'test'
+  ...
+# Subtest: uncertain cyclic candidates never become accepted
+ok 318 - uncertain cyclic candidates never become accepted
+  ---
+  duration_ms: 4.468882
+  type: 'test'
+  ...
+# Subtest: witness reconstructed on demand and both traces replay
+ok 319 - witness reconstructed on demand and both traces replay
+  ---
+  duration_ms: 106.785192
+  type: 'test'
+  ...
+# Subtest: bound verification, deterministic evidence, tampering rejected
+ok 320 - bound verification, deterministic evidence, tampering rejected
+  ---
+  duration_ms: 146.069019
+  type: 'test'
+  ...
+# Subtest: 12 arithmetic domains, independent expected outputs and exhaustive candidate decisions
+ok 321 - 12 arithmetic domains, independent expected outputs and exhaustive candidate decisions
+  ---
+  duration_ms: 2142.446601
+  type: 'test'
+  ...
+# Subtest: tradeoff: four incomparable repairs; all seven sets examined
+ok 322 - tradeoff: four incomparable repairs; all seven sets examined
+  ---
+  duration_ms: 78.582442
+  type: 'test'
+  ...
+# Subtest: latency: earliest acceptable repair not necessarily optimal
+ok 323 - latency: earliest acceptable repair not necessarily optimal
+  ---
+  duration_ms: 22.850723
+  type: 'test'
+  ...
+# Subtest: single objective eliminates dominated solutions
+ok 324 - single objective eliminates dominated solutions
+  ---
+  duration_ms: 52.99686
+  type: 'test'
+  ...
+# Subtest: ties remain distinct on frontier
+ok 325 - ties remain distinct on frontier
+  ---
+  duration_ms: 50.113722
+  type: 'test'
+  ...
+# Subtest: budget leaves provisional frontier, not established
+ok 326 - budget leaves provisional frontier, not established
+  ---
+  duration_ms: 76.930559
+  type: 'test'
+  ...
+# Subtest: budget exhausted without feasible solution
+ok 327 - budget exhausted without feasible solution
+  ---
+  duration_ms: 10.752598
+  type: 'test'
+  ...
+# Subtest: no feasible solution under preservation contract
+ok 328 - no feasible solution under preservation contract
+  ---
+  duration_ms: 25.742999
+  type: 'test'
+  ...
+# Subtest: undefined last output cannot certify optimum
+ok 329 - undefined last output cannot certify optimum
+  ---
+  duration_ms: 20.139323
+  type: 'test'
+  ...
+# Subtest: output count and worst/best aggregation
+ok 330 - output count and worst/best aggregation
+  ---
+  duration_ms: 18.232315
+  type: 'test'
+  ...
+# Subtest: finite numeric sum overflow stays undefined
+ok 331 - finite numeric sum overflow stays undefined
+  ---
+  duration_ms: 13.052633
+  type: 'test'
+  ...
+# Subtest: non-numeric public values are not coerced into scores
+ok 332 - non-numeric public values are not coerced into scores
+  ---
+  duration_ms: 33.008344
+  type: 'test'
+  ...
+# Subtest: unknown original prevents search
+ok 333 - unknown original prevents search
+  ---
+  duration_ms: 3.051447
+  type: 'test'
+  ...
+# Subtest: already satisfied target does not authorize repair search
+ok 334 - already satisfied target does not authorize repair search
+  ---
+  duration_ms: 26.753667
+  type: 'test'
+  ...
+# Subtest: cyclic candidate leaves optimality unestablished
+ok 335 - cyclic candidate leaves optimality unestablished
+  ---
+  duration_ms: 10.169555
+  type: 'test'
+  ...
+# Subtest: objective validation rejects unknown fields, repeated ids, wrong metrics or directions
+ok 336 - objective validation rejects unknown fields, repeated ids, wrong metrics or directions
+  ---
+  duration_ms: 8.686115
+  type: 'test'
+  ...
+# Subtest: inspection reconstructs both full replayable histories
+ok 337 - inspection reconstructs both full replayable histories
+  ---
+  duration_ms: 135.760501
+  type: 'test'
+  ...
+# Subtest: bound verification, deterministic evidence, tamper resistance
+ok 338 - bound verification, deterministic evidence, tamper resistance
+  ---
+  duration_ms: 361.385454
+  type: 'test'
+  ...
+# Subtest: 12 distinct domains: external arithmetic oracle and exhaustive decisions
+ok 339 - 12 distinct domains: external arithmetic oracle and exhaustive decisions
+  ---
+  duration_ms: 1596.125954
+  type: 'test'
+  ...
+# Subtest: Pareto relation against independent brute rank oracle: 200 finite vector sets
+ok 340 - Pareto relation against independent brute rank oracle: 200 finite vector sets
+  ---
+  duration_ms: 10.484324
+  type: 'test'
+  ...
+# Subtest: left-associative chain bounded before structural tools traverse it
+ok 341 - left-associative chain bounded before structural tools traverse it
+  ---
+  duration_ms: 16.54949
+  type: 'test'
+  ...
+# Subtest: depth 64 remains accepted by parser, structural printer, kernel and replay
+ok 342 - depth 64 remains accepted by parser, structural printer, kernel and replay
+  ---
+  duration_ms: 13.841651
+  type: 'test'
+  ...
+# Subtest: mixed and unary AST depth counted, redundant grouping not AST depth
+ok 343 - mixed and unary AST depth counted, redundant grouping not AST depth
+  ---
+  duration_ms: 0.625842
+  type: 'test'
+  ...
+# Subtest: timer block depth bounded before kernel; boundary still parses
+ok 344 - timer block depth bounded before kernel; boundary still parses
+  ---
+  duration_ms: 1.193859
+  type: 'test'
+  ...
+# Subtest: finite search accepts a repair only after rejecting no-op and unsafe behavioral changes
+ok 345 - finite search accepts a repair only after rejecting no-op and unsafe behavioral changes
+  ---
+  duration_ms: 1370.681741
+  type: 'test'
+  ...
+# Subtest: inclusive response deadline accepted; later response rejected; all trigger counts preserved
+ok 346 - inclusive response deadline accepted; later response rejected; all trigger counts preserved
+  ---
+  duration_ms: 23.219488
+  type: 'test'
+  ...
+# Subtest: vacuous response pass from removal of trigger is rejected
+ok 347 - vacuous response pass from removal of trigger is rejected
+  ---
+  duration_ms: 12.578178
+  type: 'test'
+  ...
+# Subtest: budget stops before an acceptable but unvisited candidate
+ok 348 - budget stops before an acceptable but unvisited candidate
+  ---
+  duration_ms: 454.011854
+  type: 'test'
+  ...
+# Subtest: empty search when the original meets all requirements
+ok 349 - empty search when the original meets all requirements
+  ---
+  duration_ms: 96.497154
+  type: 'test'
+  ...
+# Subtest: incomplete enumeration cannot establish acceptance
+ok 350 - incomplete enumeration cannot establish acceptance
+  ---
+  duration_ms: 1.433259
+  type: 'test'
+  ...
+# Subtest: original inconclusive requirement prevents search
+ok 351 - original inconclusive requirement prevents search
+  ---
+  duration_ms: 4.664977
+  type: 'test'
+  ...
+# Subtest: original execution fault prevents search
+ok 352 - original execution fault prevents search
+  ---
+  duration_ms: 2.812387
+  type: 'test'
+  ...
+# Subtest: candidate execution fault never accepted
+ok 353 - candidate execution fault never accepted
+  ---
+  duration_ms: 243.740335
+  type: 'test'
+  ...
+# Subtest: semantic validation failure cannot establish candidate behavior
+ok 354 - semantic validation failure cannot establish candidate behavior
+  ---
+  duration_ms: 95.085336
+  type: 'test'
+  ...
+# Subtest: missing public field and invalid syntax classified before evaluation
+ok 355 - missing public field and invalid syntax classified before evaluation
+  ---
+  duration_ms: 163.12058
+  type: 'test'
+  ...
+# Subtest: candidate archive failure not an established repair or proof that search exhausted
+ok 356 - candidate archive failure not an established repair or proof that search exhausted
+  ---
+  duration_ms: 12.064425
+  type: 'test'
+  ...
+# Subtest: every requirement remains binding, not only repair target
+ok 357 - every requirement remains binding, not only repair target
+  ---
+  duration_ms: 274.162318
+  type: 'test'
+  ...
+# Subtest: previously passing output changes reject a candidate even if state and checks agree
+ok 358 - previously passing output changes reject a candidate even if state and checks agree
+  ---
+  duration_ms: 11.336106
+  type: 'test'
+  ...
+# Subtest: strict schema, distinct alternatives, unique literal anchor including overlaps
+ok 359 - strict schema, distinct alternatives, unique literal anchor including overlaps
+  ---
+  duration_ms: 5.269488
+  type: 'test'
+  ...
+# Subtest: generated arithmetic domains agree with independent closed-form oracle
+ok 360 - generated arithmetic domains agree with independent closed-form oracle
+  ---
+  duration_ms: 426.529629
+  type: 'test'
+  ...
+# Subtest: evidence deterministic, bound to external spec and search request
+ok 361 - evidence deterministic, bound to external spec and search request
+  ---
+  duration_ms: 3943.819692
+  type: 'test'
+  ...
+# Subtest: counterexample of rejected candidate is reproducible by scenario index
+ok 362 - counterexample of rejected candidate is reproducible by scenario index
+  ---
+  duration_ms: 660.359005
+  type: 'test'
+  ...
+# Subtest: CLI run and verify; mismatched trusted request fails, no successful output for invalid domain
+ok 363 - CLI run and verify; mismatched trusted request fails, no successful output for invalid domain
+  ---
+  duration_ms: 1966.964633
+  type: 'test'
+  ...
+# Subtest: CF-IND-001: raw and typed CLI stdout invariant under FORCE_COLOR and NO_COLOR
+ok 364 - CF-IND-001: raw and typed CLI stdout invariant under FORCE_COLOR and NO_COLOR
+  ---
+  duration_ms: 1516.28285
+  type: 'test'
+  ...
+# Subtest: typed stdout retains committed output and trace on fault, escapes embedded newline
+ok 365 - typed stdout retains committed output and trace on fault, escapes embedded newline
+  ---
+  duration_ms: 99.061457
+  type: 'test'
+  ...
+# Subtest: CF-IND-003: object limit rejects new object but existing duplicate and export still work
+ok 366 - CF-IND-003: object limit rejects new object but existing duplicate and export still work
+  ---
+  duration_ms: 83.19111
+  type: 'test'
+  ...
+# Subtest: CF-IND-003: byte quota counts abandoned temporary files, preserves existing files
+ok 367 - CF-IND-003: byte quota counts abandoned temporary files, preserves existing files
+  ---
+  duration_ms: 12.722825
+  type: 'test'
+  ...
+# Subtest: CF-IND-003: exact byte boundary admits one new object, next fails
+ok 368 - CF-IND-003: exact byte boundary admits one new object, next fails
+  ---
+  duration_ms: 17.06709
+  type: 'test'
+  ...
+# Subtest: CF-IND-003: two Node writers competing for final slot admit exactly one
+ok 369 - CF-IND-003: two Node writers competing for final slot admit exactly one
+  ---
+  duration_ms: 203.104697
+  type: 'test'
+  ...
+# Subtest: CF-IND-003: stale write lock fails closed; operator removal enables write
+ok 370 - CF-IND-003: stale write lock fails closed; operator removal enables write
+  ---
+  duration_ms: 5015.947317
+  type: 'test'
+  ...
+# Subtest: CF-IND-003: injected ENOSPC during write leaves earlier objects and releases lock
+ok 371 - CF-IND-003: injected ENOSPC during write leaves earlier objects and releases lock
+  ---
+  duration_ms: 15.491191
+  type: 'test'
+  ...
+# Subtest: review 2: import pin absent only by omission or null; reject false, zero and empty string
+ok 372 - review 2: import pin absent only by omission or null; reject false, zero and empty string
+  ---
+  duration_ms: 16.623055
+  type: 'test'
+  ...
+# Subtest: review 2: same negative held value passes legacy always, fails new always_state
+ok 373 - review 2: same negative held value passes legacy always, fails new always_state
+  ---
+  duration_ms: 6.835186
+  type: 'test'
+  ...
+# Subtest: held state: no commits within a closed window still establishes value
+ok 374 - held state: no commits within a closed window still establishes value
+  ---
+  duration_ms: 1.90525
+  type: 'test'
+  ...
+# Subtest: held state: lower boundary commit supersedes prior held value; upper boundary included
+ok 375 - held state: lower boundary commit supersedes prior held value; upper boundary included
+  ---
+  duration_ms: 3.035171
+  type: 'test'
+  ...
+# Subtest: held state: inspect all same-time commits, including transient violations
+ok 376 - held state: inspect all same-time commits, including transient violations
+  ---
+  duration_ms: 1.841935
+  type: 'test'
+  ...
+# Subtest: held state: open horizon or fault before interval cannot establish held value at start
+ok 377 - held state: open horizon or fault before interval cannot establish held value at start
+  ---
+  duration_ms: 2.468288
+  type: 'test'
+  ...
+# Subtest: versioned explicit scopes and bound replay: old scopes unchanged, v3 rejects ambiguous always
+ok 378 - versioned explicit scopes and bound replay: old scopes unchanged, v3 rejects ambiguous always
+  ---
+  duration_ms: 5.230399
+  type: 'test'
+  ...
+# Subtest: held-state monitor against separate integer-time state oracle over 100 finite schedules
+ok 379 - held-state monitor against separate integer-time state oracle over 100 finite schedules
+  ---
+  duration_ms: 149.91696
+  type: 'test'
+  ...
+# Subtest: held-state contract participates in policy acceptance without changing existing policies
+ok 380 - held-state contract participates in policy acceptance without changing existing policies
+  ---
+  duration_ms: 6.077765
+  type: 'test'
+  ...
+# Subtest: previous evidence identical: reservoir-compare
+ok 381 - previous evidence identical: reservoir-compare
+  ---
+  duration_ms: 338.775171
+  type: 'test'
+  ...
+# Subtest: previous evidence identical: companion-compare
+ok 382 - previous evidence identical: companion-compare
+  ---
+  duration_ms: 111.994819
+  type: 'test'
+  ...
+# Subtest: previous evidence identical: bounded-search
+ok 383 - previous evidence identical: bounded-search
+  ---
+  duration_ms: 802.297817
+  type: 'test'
+  ...
+# Subtest: multi-stage prefix sharing reduces actual dispatches, without changing any row
+ok 384 - multi-stage prefix sharing reduces actual dispatches, without changing any row
+  ---
+  duration_ms: 49.041576
+  type: 'test'
+  ...
+# Subtest: no repeated proper stage prefix: exact reference work
+ok 385 - no repeated proper stage prefix: exact reference work
+  ---
+  duration_ms: 5.324671
+  type: 'test'
+  ...
+# Subtest: bounded partial enumeration and duplicate plans with different labels
+ok 386 - bounded partial enumeration and duplicate plans with different labels
+  ---
+  duration_ms: 22.374114
+  type: 'test'
+  ...
+# Subtest: input order remains observable, multiple axes in one stage
+ok 387 - input order remains observable, multiple axes in one stage
+  ---
+  duration_ms: 83.430059
+  type: 'test'
+  ...
+# Subtest: eviction on interleaved more than eight intermediate prefixes does not change traces
+ok 388 - eviction on interleaved more than eight intermediate prefixes does not change traces
+  ---
+  duration_ms: 179.75964
+  type: 'test'
+  ...
+# Subtest: early semantic failure: fallback preserves full intended plan
+ok 389 - early semantic failure: fallback preserves full intended plan
+  ---
+  duration_ms: 32.127902
+  type: 'test'
+  ...
+# Subtest: early rejection and archive exhaustion preserve full plans and budgets
+ok 390 - early rejection and archive exhaustion preserve full plans and budgets
+  ---
+  duration_ms: 122.129185
+  type: 'test'
+  ...
+# Subtest: semantic limits inherited by every shared continuation
+ok 391 - semantic limits inherited by every shared continuation
+  ---
+  duration_ms: 252.370631
+  type: 'test'
+  ...
+# Subtest: queued future admissions survive intermediate sharing
+ok 392 - queued future admissions survive intermediate sharing
+  ---
+  duration_ms: 29.500495
+  type: 'test'
+  ...
+# Subtest: pending result admitted on an intermediate stage and delivered after its barrier
+ok 393 - pending result admitted on an intermediate stage and delivered after its barrier
+  ---
+  duration_ms: 11.049275
+  type: 'test'
+  ...
+# Subtest: failed common root is not forked, new failure and different versions retained
+ok 394 - failed common root is not forked, new failure and different versions retained
+  ---
+  duration_ms: 38.472365
+  type: 'test'
+  ...
+# Subtest: generated small domains and two versions equal reference and independent arithmetic
+ok 395 - generated small domains and two versions equal reference and independent arithmetic
+  ---
+  duration_ms: 2528.275652
+  type: 'test'
+  ...
+# Subtest: metadata budget disables optimization, rather than skipping any combination
+ok 396 - metadata budget disables optimization, rather than skipping any combination
+  ---
+  duration_ms: 9.036122
+  type: 'test'
+  ...
+# Subtest: trusted specification and reference verification cover all optimized witness fields
+ok 397 - trusted specification and reference verification cover all optimized witness fields
+  ---
+  duration_ms: 249.059758
+  type: 'test'
+  ...
+# Subtest: structurally equal choices with different property insertion order retain exact evidence bytes
+ok 398 - structurally equal choices with different property insertion order retain exact evidence bytes
+  ---
+  duration_ms: 41.324311
+  type: 'test'
+  ...
+# Subtest: multiple stages with unique initial prefixes do not create unnecessary probes
+ok 399 - multiple stages with unique initial prefixes do not create unnecessary probes
+  ---
+  duration_ms: 17.674324
+  type: 'test'
+  ...
+# Subtest: HTTP: same-origin token, no arbitrary file route, invalid operations
+ok 400 - HTTP: same-origin token, no arbitrary file route, invalid operations
+  ---
+  duration_ms: 173.430536
+  type: 'test'
+  ...
+# Subtest: genesis and pinned inspection exactly match existing CLI record
+ok 401 - genesis and pinned inspection exactly match existing CLI record
+  ---
+  duration_ms: 608.579638
+  type: 'test'
+  ...
+# Subtest: AST positions from pinned current version
+ok 402 - AST positions from pinned current version
+  ---
+  duration_ms: 168.174658
+  type: 'test'
+  ...
+# Subtest: plan and bound verification; tampering and changed request rejected
+ok 403 - plan and bound verification; tampering and changed request rejected
+  ---
+  duration_ms: 783.121637
+  type: 'test'
+  ...
+# Subtest: partial search cannot be published even with a feasible candidate
+ok 404 - partial search cannot be published even with a feasible candidate
+  ---
+  duration_ms: 608.424949
+  type: 'test'
+  ...
+# Subtest: explicit selection; no publication of invalid choice; v2 matches archived record
+ok 405 - explicit selection; no publication of invalid choice; v2 matches archived record
+  ---
+  duration_ms: 857.970114
+  type: 'test'
+  ...
+# Subtest: second commit, historical decisions, persistence after server restart
+ok 406 - second commit, historical decisions, persistence after server restart
+  ---
+  duration_ms: 779.708136
+  type: 'test'
+  ...
+# Subtest: immutable workspace policy binding on restart
+ok 407 - immutable workspace policy binding on restart
+  ---
+  duration_ms: 2.886568
+  type: 'test'
+  ...
+# Subtest: future analysis equals stored result; bound verify and witness
+ok 408 - future analysis equals stored result; bound verify and witness
+  ---
+  duration_ms: 463.498105
+  type: 'test'
+  ...
+# Subtest: world creation, persistence, fork and exact portable checkpoint parity
+ok 409 - world creation, persistence, fork and exact portable checkpoint parity
+  ---
+  duration_ms: 590.531787
+  type: 'test'
+  ...
+# Subtest: world import pinned digest, corrupt content and path traversal
+ok 410 - world import pinned digest, corrupt content and path traversal
+  ---
+  duration_ms: 726.238866
+  type: 'test'
+  ...
+# Subtest: paused checkpoint can resume without replacing ancestor
+ok 411 - paused checkpoint can resume without replacing ancestor
+  ---
+  duration_ms: 231.197202
+  type: 'test'
+  ...
+# Subtest: resource synthesizes composed AST without a supplied replacement list
+ok 412 - resource synthesizes composed AST without a supplied replacement list
+  ---
+  duration_ms: 631.11616
+  type: 'test'
+  ...
+# Subtest: nested size-five expression synthesized compositionally
+ok 413 - nested size-five expression synthesized compositionally
+  ---
+  duration_ms: 34.879089
+  type: 'test'
+  ...
+# Subtest: duration search uses nearest-first order, smaller on ties and excludes original
+ok 414 - duration search uses nearest-first order, smaller on ties and excludes original
+  ---
+  duration_ms: 12.135469
+  type: 'test'
+  ...
+# Subtest: preservation blocks all candidates; full finite syntactic space exhausted
+ok 415 - preservation blocks all candidates; full finite syntactic space exhausted
+  ---
+  duration_ms: 4.596884
+  type: 'test'
+  ...
+# Subtest: unvisited grammar cannot be reported as exhausted
+ok 416 - unvisited grammar cannot be reported as exhausted
+  ---
+  duration_ms: 261.908964
+  type: 'test'
+  ...
+# Subtest: original expression excluded exactly once; no duplicate candidates
+ok 417 - original expression excluded exactly once; no duplicate candidates
+  ---
+  duration_ms: 1.217754
+  type: 'test'
+  ...
+# Subtest: independent enumeration and Catalan counts for small grammar
+ok 418 - independent enumeration and Catalan counts for small grammar
+  ---
+  duration_ms: 44.761616
+  type: 'test'
+  ...
+# Subtest: large grammar counts without materializing its space
+ok 419 - large grammar counts without materializing its space
+  ---
+  duration_ms: 1.64626
+  type: 'test'
+  ...
+# Subtest: timer bodies cannot use event-local captures; global names still permitted
+ok 420 - timer bodies cannot use event-local captures; global names still permitted
+  ---
+  duration_ms: 2.291571
+  type: 'test'
+  ...
+# Subtest: special identifiers remain ordinary permitted references
+ok 421 - special identifiers remain ordinary permitted references
+  ---
+  duration_ms: 1.414691
+  type: 'test'
+  ...
+# Subtest: duration range outside original and safe integer edge
+ok 422 - duration range outside original and safe integer edge
+  ---
+  duration_ms: 2.073594
+  type: 'test'
+  ...
+# Subtest: stale site, wrong kind, duplicate leaves/operators and malformed grammar rejected
+ok 423 - stale site, wrong kind, duplicate leaves/operators and malformed grammar rejected
+  ---
+  duration_ms: 13.149428
+  type: 'test'
+  ...
+# Subtest: grammar with only original candidate is explicitly rejected
+ok 424 - grammar with only original candidate is explicitly rejected
+  ---
+  duration_ms: 0.840827
+  type: 'test'
+  ...
+# Subtest: no target violation and incomplete original are not claimed repairs
+ok 425 - no target violation and incomplete original are not claimed repairs
+  ---
+  duration_ms: 17.007158
+  type: 'test'
+  ...
+# Subtest: candidate faults cannot be accepted
+ok 426 - candidate faults cannot be accepted
+  ---
+  duration_ms: 6.921516
+  type: 'test'
+  ...
+# Subtest: evidence deterministic, bound, and selected traces replay
+ok 427 - evidence deterministic, bound, and selected traces replay
+  ---
+  duration_ms: 93.881087
+  type: 'test'
+  ...
+# Subtest: all five demo documents verify, CLI roundtrip
+ok 428 - all five demo documents verify, CLI roundtrip
+  ---
+  duration_ms: 1270.617787
+  type: 'test'
+  ...
+# Subtest: twenty varying numeric domains agree with independent tripling formula
+ok 429 - twenty varying numeric domains agree with independent tripling formula
+  ---
+  duration_ms: 270.110077
+  type: 'test'
+  ...
+# Subtest: unresolved candidate validation is not proof no repair exists
+ok 430 - unresolved candidate validation is not proof no repair exists
+  ---
+  duration_ms: 4.723695
+  type: 'test'
+  ...
+# Subtest: bounded eventuality: witness exactly on deadline and stable record reference
+ok 431 - bounded eventuality: witness exactly on deadline and stable record reference
+  ---
+  duration_ms: 14.297616
+  type: 'test'
+  ...
+# Subtest: eventuality: initial state is observable, only sampled commits count
+ok 432 - eventuality: initial state is observable, only sampled commits count
+  ---
+  duration_ms: 3.881297
+  type: 'test'
+  ...
+# Subtest: eventuality: excludes witness after inclusive window
+ok 433 - eventuality: excludes witness after inclusive window
+  ---
+  duration_ms: 2.652185
+  type: 'test'
+  ...
+# Subtest: eventuality: horizon not closed is inconclusive, even if plan complete
+ok 434 - eventuality: horizon not closed is inconclusive, even if plan complete
+  ---
+  duration_ms: 1.317915
+  type: 'test'
+  ...
+# Subtest: eventuality: existential witness survives later program fault
+ok 435 - eventuality: existential witness survives later program fault
+  ---
+  duration_ms: 3.002853
+  type: 'test'
+  ...
+# Subtest: eventuality: unknown is not false; true witness overrides unknown
+ok 436 - eventuality: unknown is not false; true witness overrides unknown
+  ---
+  duration_ms: 3.810731
+  type: 'test'
+  ...
+# Subtest: eventuality: a later commit establishes closure even when plan faults
+ok 437 - eventuality: a later commit establishes closure even when plan faults
+  ---
+  duration_ms: 2.035296
+  type: 'test'
+  ...
+# Subtest: response: deadline inclusive; one millisecond late is a concrete violation
+ok 438 - response: deadline inclusive; one millisecond late is a concrete violation
+  ---
+  duration_ms: 3.219149
+  type: 'test'
+  ...
+# Subtest: response: exact closed deadline with no response fails even on idle horizon
+ok 439 - response: exact closed deadline with no response fails even on idle horizon
+  ---
+  duration_ms: 1.22139
+  type: 'test'
+  ...
+# Subtest: response: future response already queued does not count as observed
+ok 440 - response: future response already queued does not count as observed
+  ---
+  duration_ms: 2.840358
+  type: 'test'
+  ...
+# Subtest: response: an earlier ack cannot answer a future trigger at same timestamp
+ok 441 - response: an earlier ack cannot answer a future trigger at same timestamp
+  ---
+  duration_ms: 2.548569
+  type: 'test'
+  ...
+# Subtest: response: zero delay permits a later microstep at same timestamp
+ok 442 - response: zero delay permits a later microstep at same timestamp
+  ---
+  duration_ms: 1.363393
+  type: 'test'
+  ...
+# Subtest: response: FIFO one-to-one, no broadcast or banking unused acks
+ok 443 - response: FIFO one-to-one, no broadcast or banking unused acks
+  ---
+  duration_ms: 6.301422
+  type: 'test'
+  ...
+# Subtest: response: overdue trigger never consumes response intended for next live trigger
+ok 444 - response: overdue trigger never consumes response intended for next live trigger
+  ---
+  duration_ms: 1.471126
+  type: 'test'
+  ...
+# Subtest: response: trigger window ends before permitted response deadline
+ok 445 - response: trigger window ends before permitted response deadline
+  ---
+  duration_ms: 5.554817
+  type: 'test'
+  ...
+# Subtest: response: no trigger is explicitly vacuous only after closure
+ok 446 - response: no trigger is explicitly vacuous only after closure
+  ---
+  duration_ms: 1.233218
+  type: 'test'
+  ...
+# Subtest: response: rolled-back output cannot create or discharge obligations
+ok 447 - response: rolled-back output cannot create or discharge obligations
+  ---
+  duration_ms: 2.37643
+  type: 'test'
+  ...
+# Subtest: response: archive abort before deadline has no false failure
+ok 448 - response: archive abort before deadline has no false failure
+  ---
+  duration_ms: 5.571723
+  type: 'test'
+  ...
+# Subtest: response: earlier closed deadline remains fail after later fault
+ok 449 - response: earlier closed deadline remains fail after later fault
+  ---
+  duration_ms: 2.999869
+  type: 'test'
+  ...
+# Subtest: finite comparison matches independent table, all witnesses replay
+ok 450 - finite comparison matches independent table, all witnesses replay
+  ---
+  duration_ms: 36.074541
+  type: 'test'
+  ...
+# Subtest: temporal evidence identical with shared prefix, reference and slice sizes; indexed reproduction
+ok 451 - temporal evidence identical with shared prefix, reference and slice sizes; indexed reproduction
+  ---
+  duration_ms: 54.267845
+  type: 'test'
+  ...
+# Subtest: temporal evidence version and trusted spec binding; altered monitor output rejected
+ok 452 - temporal evidence version and trusted spec binding; altered monitor output rejected
+  ---
+  duration_ms: 66.7049
+  type: 'test'
+  ...
+# Subtest: legacy version cannot silently use temporal requirements; strict schema and safe deadline arithmetic
+ok 453 - legacy version cannot silently use temporal requirements; strict schema and safe deadline arithmetic
+  ---
+  duration_ms: 1.311656
+  type: 'test'
+  ...
+# Subtest: unvisited combinations still prevent all-pass on temporal contracts
+ok 454 - unvisited combinations still prevent all-pass on temporal contracts
+  ---
+  duration_ms: 0.794957
+  type: 'test'
+  ...
+# Subtest: 1,000 generated finite marker streams agree with independent quadratic matching oracle
+ok 455 - 1,000 generated finite marker streams agree with independent quadratic matching oracle
+  ---
+  duration_ms: 72.529063
+  type: 'test'
+  ...
+# Subtest: bounded always checks only sampled states in its window, including endpoints
+ok 456 - bounded always checks only sampled states in its window, including endpoints
+  ---
+  duration_ms: 3.022854
+  type: 'test'
+  ...
+# Subtest: bounded always is inconclusive for empty, open or unknown windows; early violation retained
+ok 457 - bounded always is inconclusive for empty, open or unknown windows; early violation retained
+  ---
+  duration_ms: 3.437518
+  type: 'test'
+  ...
+# Subtest: never expressed as bounded always-not; output markers can be non-string scalars
+ok 458 - never expressed as bounded always-not; output markers can be non-string scalars
+  ---
+  duration_ms: 4.534451
+  type: 'test'
+  ...
+# Subtest: lift example detects transient forbidden state despite identical final state and barrier projection
+ok 459 - lift example detects transient forbidden state despite identical final state and barrier projection
+  ---
+  duration_ms: 11.835939
+  type: 'test'
+  ...
+# Subtest: reference Flow and SDK IR match fixed oracle on 23 cases
+ok 460 - reference Flow and SDK IR match fixed oracle on 23 cases
+  ---
+  duration_ms: 122.410752
+  type: 'test'
+  ...
+# Subtest: candidate cannot supply weaker requirements or replace cases
+ok 461 - candidate cannot supply weaker requirements or replace cases
+  ---
+  duration_ms: 0.365711
+  type: 'test'
+  ...
+# Subtest: incorrect arithmetic, output, or extra pending work fail the independent oracle
+ok 462 - incorrect arithmetic, output, or extra pending work fail the independent oracle
+  ---
+  duration_ms: 151.270084
+  type: 'test'
+  ...
+# Subtest: sample-specific implementation cannot pass remaining fixtures
+ok 463 - sample-specific implementation cannot pass remaining fixtures
+  ---
+  duration_ms: 34.345997
+  type: 'test'
+  ...
+# deep AST: pretty=51453434 bytes; compact=3551634 bytes; CLI verify PASS
+# Subtest: compact versioned envelope contains no unverified summary; verification derives real FAIL
+ok 464 - compact versioned envelope contains no unverified summary; verification derives real FAIL
+  ---
+  duration_ms: 47.063083
+  type: 'test'
+  ...
+# Subtest: reject any inserted summary (even correct) and unsupported legacy envelope
+ok 465 - reject any inserted summary (even correct) and unsupported legacy envelope
+  ---
+  duration_ms: 12.503825
+  type: 'test'
+  ...
+# Subtest: external specification pins embedded spec; altered requirements and traces rejected
+ok 466 - external specification pins embedded spec; altered requirements and traces rejected
+  ---
+  duration_ms: 57.392599
+  type: 'test'
+  ...
+# Subtest: byte limit is UTF-8, inclusive, exact; no silent truncation
+ok 467 - byte limit is UTF-8, inclusive, exact; no silent truncation
+  ---
+  duration_ms: 17.766912
+  type: 'test'
+  ...
+# Subtest: faulted common prefix preserves trace, no branch or positive result
+ok 468 - faulted common prefix preserves trace, no branch or positive result
+  ---
+  duration_ms: 5.376759
+  type: 'test'
+  ...
+# Subtest: bootstrap fault, rejected admission, archive exhaustion preserve their prefixes
+ok 469 - bootstrap fault, rejected admission, archive exhaustion preserve their prefixes
+  ---
+  duration_ms: 16.615649
+  type: 'test'
+  ...
+# Subtest: plan-complete is distinct from quiescence; pending future violation not covered
+ok 470 - plan-complete is distinct from quiescence; pending future violation not covered
+  ---
+  duration_ms: 1.717908
+  type: 'test'
+  ...
+# Subtest: pending requests and admitted future deliveries are distinguished
+ok 471 - pending requests and admitted future deliveries are distinguished
+  ---
+  duration_ms: 2.530312
+  type: 'test'
+  ...
+# Subtest: CLI verifies a failed-prefix document and returns real status
+ok 472 - CLI verifies a failed-prefix document and returns real status
+  ---
+  duration_ms: 256.532385
+  type: 'test'
+  ...
+# Subtest: deep queued AST, four complete worlds: compact export accepted by actual CLI verifier
+ok 473 - deep queued AST, four complete worlds: compact export accepted by actual CLI verifier
+  ---
+  duration_ms: 5260.067551
+  type: 'test'
+  ...
+# Subtest: three reservoir worlds with intentional violation and counterexample
+ok 474 - three reservoir worlds with intentional violation and counterexample
+  ---
+  duration_ms: 24.0056
+  type: 'test'
+  ...
+# Subtest: all prefix and world traces survive persisted exact replay; common prefix exact
+ok 475 - all prefix and world traces survive persisted exact replay; common prefix exact
+  ---
+  duration_ms: 67.976726
+  type: 'test'
+  ...
+# Subtest: slicing independent for whole experiment
+ok 476 - slicing independent for whole experiment
+  ---
+  duration_ms: 11.967427
+  type: 'test'
+  ...
+# Subtest: full state and counters inherited; no budget reset
+ok 477 - full state and counters inherited; no budget reset
+  ---
+  duration_ms: 4.289092
+  type: 'test'
+  ...
+# Subtest: already admitted future inputs survive branch
+ok 478 - already admitted future inputs survive branch
+  ---
+  duration_ms: 2.749993
+  type: 'test'
+  ...
+# Subtest: pending request before cut can receive different future simulated replies
+ok 479 - pending request before cut can receive different future simulated replies
+  ---
+  duration_ms: 6.000148
+  type: 'test'
+  ...
+# Subtest: already admitted reply cannot be replaced; old reply preserved
+ok 480 - already admitted reply cannot be replaced; old reply preserved
+  ---
+  duration_ms: 3.866174
+  type: 'test'
+  ...
+# Subtest: retroactive inputs, equal frontier and empty suffix rejected
+ok 481 - retroactive inputs, equal frontier and empty suffix rejected
+  ---
+  duration_ms: 4.719339
+  type: 'test'
+  ...
+# Subtest: tampered and non-completed prefixes rejected
+ok 482 - tampered and non-completed prefixes rejected
+  ---
+  duration_ms: 3.725301
+  type: 'test'
+  ...
+# Subtest: branch mutation and siblings isolated
+ok 483 - branch mutation and siblings isolated
+  ---
+  duration_ms: 2.835211
+  type: 'test'
+  ...
+# Subtest: incomplete world does not pass a final or commit requirement
+ok 484 - incomplete world does not pass a final or commit requirement
+  ---
+  duration_ms: 7.690645
+  type: 'test'
+  ...
+# Subtest: no checks never counts as verified success
+ok 485 - no checks never counts as verified success
+  ---
+  duration_ms: 3.816569
+  type: 'test'
+  ...
+# Subtest: all checks pass with completed checked worlds
+ok 486 - all checks pass with completed checked worlds
+  ---
+  duration_ms: 3.570298
+  type: 'test'
+  ...
+# Subtest: finite contract violation retained on later archive abort
+ok 487 - finite contract violation retained on later archive abort
+  ---
+  duration_ms: 1.583395
+  type: 'test'
+  ...
+# Subtest: invalid specs return structured errors
+ok 488 - invalid specs return structured errors
+  ---
+  duration_ms: 2.574919
+  type: 'test'
+  ...
+# Subtest: comparison detects actual record/action/state changes; identical worlds exact
+ok 489 - comparison detects actual record/action/state changes; identical worlds exact
+  ---
+  duration_ms: 20.641147
+  type: 'test'
+  ...
+# Subtest: special identifier observations and strict equality
+ok 490 - special identifier observations and strict equality
+  ---
+  duration_ms: 0.741607
+  type: 'test'
+  ...
+# Subtest: 40 generated branch schedules preserve prefix and slicing
+ok 491 - 40 generated branch schedules preserve prefix and slicing
+  ---
+  duration_ms: 926.579788
+  type: 'test'
+  ...
+# Subtest: experiment evidence verifies full checks, branch membership and traces
+ok 492 - experiment evidence verifies full checks, branch membership and traces
+  ---
+  duration_ms: 53.675844
+  type: 'test'
+  ...
+1..492
+# tests 492
+# suites 0
+# pass 492
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 48454.038853

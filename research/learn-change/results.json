@@ -1,0 +1,150 @@
+{
+  "version": "learn-change-pilot-1",
+  "native": {
+    "termination": "frontier-established-in-pool",
+    "domainSize": 8,
+    "poolSize": 8,
+    "poolCoversGrammar": true,
+    "attempted": 8,
+    "untried": 0,
+    "unresolved": 0,
+    "duplicates": 0,
+    "rejected": 6,
+    "ranked": 3,
+    "frontierEstablishedInPool": true,
+    "frontierEstablishedInDeclaredGrammar": true,
+    "globalCorrectnessEstablished": false
+  },
+  "rows": [
+    {
+      "config": {
+        "a": 1,
+        "b": 1,
+        "wrongAuditA": false,
+        "wrongAuditB": false
+      },
+      "accepted": true,
+      "score": 7
+    },
+    {
+      "config": {
+        "a": 1,
+        "b": 2,
+        "wrongAuditA": false,
+        "wrongAuditB": false
+      },
+      "accepted": false,
+      "score": null
+    },
+    {
+      "config": {
+        "a": 1,
+        "b": 3,
+        "wrongAuditA": false,
+        "wrongAuditB": false
+      },
+      "accepted": false,
+      "score": null
+    },
+    {
+      "config": {
+        "a": 2,
+        "b": 1,
+        "wrongAuditA": false,
+        "wrongAuditB": false
+      },
+      "accepted": false,
+      "score": null
+    },
+    {
+      "config": {
+        "a": 2,
+        "b": 2,
+        "wrongAuditA": false,
+        "wrongAuditB": false
+      },
+      "accepted": true,
+      "score": 8
+    },
+    {
+      "config": {
+        "a": 2,
+        "b": 3,
+        "wrongAuditA": false,
+        "wrongAuditB": false
+      },
+      "accepted": false,
+      "score": null
+    },
+    {
+      "config": {
+        "a": 3,
+        "b": 1,
+        "wrongAuditA": false,
+        "wrongAuditB": false
+      },
+      "accepted": false,
+      "score": null
+    },
+    {
+      "config": {
+        "a": 3,
+        "b": 2,
+        "wrongAuditA": false,
+        "wrongAuditB": false
+      },
+      "accepted": false,
+      "score": null
+    },
+    {
+      "config": {
+        "a": 3,
+        "b": 3,
+        "wrongAuditA": false,
+        "wrongAuditB": false
+      },
+      "accepted": true,
+      "score": 9
+    }
+  ],
+  "selected": {
+    "a": 1,
+    "b": 1,
+    "wrongAuditA": false,
+    "wrongAuditB": false
+  },
+  "baselineScore": 8,
+  "selectedScore": 7,
+  "controls": [
+    {
+      "key": "wrongAuditA",
+      "flowAccepted": false,
+      "tsAccepted": false,
+      "flowExtraFailures": 0,
+      "tsExtraFailures": 0
+    },
+    {
+      "key": "wrongAuditB",
+      "flowAccepted": true,
+      "tsAccepted": true,
+      "flowExtraFailures": 1,
+      "tsExtraFailures": 1
+    }
+  ],
+  "strengthenedFlowStatus": "not-accepted",
+  "reference": {
+    "cases": 308,
+    "flowPass": 308,
+    "tsPass": 308,
+    "description": "implementation conformance including intentionally wrong configurations, not policy correctness"
+  },
+  "ledger": {
+    "versions": 2,
+    "head": "d15e79815f064ee310985ae160846fbffdcaecc3e130931d85087c1a3359a13e",
+    "bytes": 79617
+  },
+  "tsDecision": {
+    "id": "cf62eb5aec6b34fea3bae1d812a1be1861ea86616dba05d1acffaca90c7e62b3",
+    "bytes": 12864
+  }
+}

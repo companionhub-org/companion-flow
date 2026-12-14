@@ -1,0 +1,5 @@
+signal total = 0
+event act(n)
+event add(n)
+on act(n) { emit add(n) }
+on add(n) { total = total + n + 1 print(total) }

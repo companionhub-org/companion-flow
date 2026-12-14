@@ -1,0 +1,30 @@
+{
+  "status": "verified",
+  "scope": "bound-multi-site-and-exhaustive-consistency",
+  "summary": {
+    "termination": "budget-exhausted",
+    "domainSize": 3,
+    "poolSize": 15,
+    "poolCoversGrammar": false,
+    "attempted": 6,
+    "untried": 9,
+    "poolExhausted": false,
+    "unresolved": 0,
+    "duplicates": 0,
+    "protectedScenarios": [
+      0
+    ],
+    "targetScenarios": [
+      1,
+      2
+    ],
+    "selected": null,
+    "baselineRuns": 3,
+    "candidateRuns": 12,
+    "learnedIndices": [
+      1
+    ],
+    "globalCorrectnessEstablished": false
+  },
+  "referenceCandidateRuns": 18
+}

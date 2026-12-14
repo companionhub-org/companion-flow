@@ -1,0 +1,798 @@
+{
+  "version": "learn-advanced-pilot-1",
+  "publicCases": 64,
+  "generatedCases": 40,
+  "versions": [
+    {
+      "policy": {
+        "threshold": 2,
+        "timeout": 4
+      },
+      "cases": 104,
+      "flowPass": 104,
+      "tsPass": 104
+    },
+    {
+      "policy": {
+        "threshold": 3,
+        "timeout": 4
+      },
+      "cases": 104,
+      "flowPass": 104,
+      "tsPass": 104
+    },
+    {
+      "policy": {
+        "threshold": 2,
+        "timeout": 6
+      },
+      "cases": 104,
+      "flowPass": 104,
+      "tsPass": 104
+    }
+  ],
+  "mutants": [
+    {
+      "variant": "slide",
+      "flowDetected": 33,
+      "tsDetected": 33,
+      "first": {
+        "case": 1,
+        "at": 10,
+        "expected": {
+          "at": 10,
+          "inputs": [
+            {
+              "output": 3,
+              "state": {
+                "A": {
+                  "level": 2,
+                  "progress": 1,
+                  "streak": 1,
+                  "active": 3,
+                  "serial": 3,
+                  "deadline": 13,
+                  "expired": 1
+                },
+                "B": {
+                  "level": 2,
+                  "progress": 1,
+                  "streak": 1,
+                  "active": 3,
+                  "serial": 3,
+                  "deadline": 13,
+                  "expired": 1
+                }
+              }
+            }
+          ],
+          "state": {
+            "A": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 3,
+              "serial": 3,
+              "deadline": 13,
+              "expired": 1
+            },
+            "B": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 3,
+              "serial": 3,
+              "deadline": 13,
+              "expired": 1
+            }
+          }
+        },
+        "actual": {
+          "at": 10,
+          "inputs": [
+            {
+              "output": 3,
+              "state": {
+                "A": {
+                  "level": 2,
+                  "progress": 1,
+                  "streak": 1,
+                  "active": 3,
+                  "serial": 3,
+                  "deadline": 14,
+                  "expired": 1
+                },
+                "B": {
+                  "level": 2,
+                  "progress": 1,
+                  "streak": 1,
+                  "active": 3,
+                  "serial": 3,
+                  "deadline": 13,
+                  "expired": 1
+                }
+              }
+            }
+          ],
+          "state": {
+            "A": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 3,
+              "serial": 3,
+              "deadline": 14,
+              "expired": 1
+            },
+            "B": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 3,
+              "serial": 3,
+              "deadline": 13,
+              "expired": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "variant": "stale",
+      "flowDetected": 43,
+      "tsDetected": 43,
+      "first": {
+        "case": 1,
+        "at": 12,
+        "expected": {
+          "at": 12,
+          "inputs": [
+            {
+              "output": false,
+              "state": {
+                "A": {
+                  "level": 2,
+                  "progress": 1,
+                  "streak": 1,
+                  "active": 3,
+                  "serial": 3,
+                  "deadline": 13,
+                  "expired": 1
+                },
+                "B": {
+                  "level": 2,
+                  "progress": 1,
+                  "streak": 1,
+                  "active": 3,
+                  "serial": 3,
+                  "deadline": 13,
+                  "expired": 1
+                }
+              }
+            }
+          ],
+          "state": {
+            "A": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 3,
+              "serial": 3,
+              "deadline": 13,
+              "expired": 1
+            },
+            "B": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 3,
+              "serial": 3,
+              "deadline": 13,
+              "expired": 1
+            }
+          }
+        },
+        "actual": {
+          "at": 12,
+          "inputs": [
+            {
+              "output": true,
+              "state": {
+                "A": {
+                  "level": 3,
+                  "progress": 2,
+                  "streak": 0,
+                  "active": 0,
+                  "serial": 3,
+                  "deadline": 0,
+                  "expired": 1
+                },
+                "B": {
+                  "level": 2,
+                  "progress": 1,
+                  "streak": 1,
+                  "active": 3,
+                  "serial": 3,
+                  "deadline": 13,
+                  "expired": 1
+                }
+              }
+            }
+          ],
+          "state": {
+            "A": {
+              "level": 3,
+              "progress": 2,
+              "streak": 0,
+              "active": 0,
+              "serial": 3,
+              "deadline": 0,
+              "expired": 1
+            },
+            "B": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 3,
+              "serial": 3,
+              "deadline": 13,
+              "expired": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "variant": "bad-score",
+      "flowDetected": 18,
+      "tsDetected": 18,
+      "first": {
+        "case": 20,
+        "at": 11,
+        "expected": {
+          "at": 11,
+          "inputs": [
+            {
+              "output": false,
+              "state": {
+                "A": {
+                  "level": 2,
+                  "progress": 1,
+                  "streak": 1,
+                  "active": 0,
+                  "serial": 2,
+                  "deadline": 0,
+                  "expired": 0
+                },
+                "B": {
+                  "level": 2,
+                  "progress": 1,
+                  "streak": 1,
+                  "active": 2,
+                  "serial": 2,
+                  "deadline": 13,
+                  "expired": 0
+                }
+              }
+            }
+          ],
+          "state": {
+            "A": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 0,
+              "serial": 2,
+              "deadline": 0,
+              "expired": 0
+            },
+            "B": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 2,
+              "serial": 2,
+              "deadline": 13,
+              "expired": 0
+            }
+          }
+        },
+        "actual": {
+          "at": 11,
+          "inputs": [
+            {
+              "output": true,
+              "state": {
+                "A": {
+                  "level": 2,
+                  "progress": 1,
+                  "streak": 1,
+                  "active": 0,
+                  "serial": 2,
+                  "deadline": 0,
+                  "expired": 0
+                },
+                "B": {
+                  "level": 1,
+                  "progress": 1,
+                  "streak": 0,
+                  "active": 0,
+                  "serial": 2,
+                  "deadline": 0,
+                  "expired": 0
+                }
+              }
+            }
+          ],
+          "state": {
+            "A": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 0,
+              "serial": 2,
+              "deadline": 0,
+              "expired": 0
+            },
+            "B": {
+              "level": 1,
+              "progress": 1,
+              "streak": 0,
+              "active": 0,
+              "serial": 2,
+              "deadline": 0,
+              "expired": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "variant": "late",
+      "flowDetected": 59,
+      "tsDetected": 59,
+      "first": {
+        "case": 0,
+        "at": 8,
+        "expected": {
+          "at": 8,
+          "inputs": [],
+          "state": {
+            "A": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 0,
+              "serial": 2,
+              "deadline": 0,
+              "expired": 1
+            },
+            "B": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 2,
+              "serial": 2,
+              "deadline": 9,
+              "expired": 0
+            }
+          }
+        },
+        "actual": {
+          "at": 8,
+          "inputs": [],
+          "state": {
+            "A": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 2,
+              "serial": 2,
+              "deadline": 8,
+              "expired": 0
+            },
+            "B": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 2,
+              "serial": 2,
+              "deadline": 9,
+              "expired": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "variant": "lost-progress",
+      "flowDetected": 41,
+      "tsDetected": 41,
+      "first": {
+        "case": 0,
+        "at": 8,
+        "expected": {
+          "at": 8,
+          "inputs": [],
+          "state": {
+            "A": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 0,
+              "serial": 2,
+              "deadline": 0,
+              "expired": 1
+            },
+            "B": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 2,
+              "serial": 2,
+              "deadline": 9,
+              "expired": 0
+            }
+          }
+        },
+        "actual": {
+          "at": 8,
+          "inputs": [],
+          "state": {
+            "A": {
+              "level": 2,
+              "progress": 0,
+              "streak": 1,
+              "active": 0,
+              "serial": 2,
+              "deadline": 0,
+              "expired": 1
+            },
+            "B": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 2,
+              "serial": 2,
+              "deadline": 9,
+              "expired": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "variant": "uncapped",
+      "flowDetected": 8,
+      "tsDetected": 8,
+      "first": {
+        "case": 24,
+        "at": 7,
+        "expected": {
+          "at": 7,
+          "inputs": [
+            {
+              "output": true,
+              "state": {
+                "A": {
+                  "level": 4,
+                  "progress": 6,
+                  "streak": 0,
+                  "active": 0,
+                  "serial": 6,
+                  "deadline": 0,
+                  "expired": 0
+                },
+                "B": {
+                  "level": 2,
+                  "progress": 0,
+                  "streak": 0,
+                  "active": 0,
+                  "serial": 0,
+                  "deadline": 0,
+                  "expired": 0
+                }
+              }
+            }
+          ],
+          "state": {
+            "A": {
+              "level": 4,
+              "progress": 6,
+              "streak": 0,
+              "active": 0,
+              "serial": 6,
+              "deadline": 0,
+              "expired": 0
+            },
+            "B": {
+              "level": 2,
+              "progress": 0,
+              "streak": 0,
+              "active": 0,
+              "serial": 0,
+              "deadline": 0,
+              "expired": 0
+            }
+          }
+        },
+        "actual": {
+          "at": 7,
+          "inputs": [
+            {
+              "output": true,
+              "state": {
+                "A": {
+                  "level": 5,
+                  "progress": 6,
+                  "streak": 0,
+                  "active": 0,
+                  "serial": 6,
+                  "deadline": 0,
+                  "expired": 0
+                },
+                "B": {
+                  "level": 2,
+                  "progress": 0,
+                  "streak": 0,
+                  "active": 0,
+                  "serial": 0,
+                  "deadline": 0,
+                  "expired": 0
+                }
+              }
+            }
+          ],
+          "state": {
+            "A": {
+              "level": 5,
+              "progress": 6,
+              "streak": 0,
+              "active": 0,
+              "serial": 6,
+              "deadline": 0,
+              "expired": 0
+            },
+            "B": {
+              "level": 2,
+              "progress": 0,
+              "streak": 0,
+              "active": 0,
+              "serial": 0,
+              "deadline": 0,
+              "expired": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "variant": "wrong-cancel",
+      "flowDetected": 17,
+      "tsDetected": 17,
+      "first": {
+        "case": 5,
+        "at": 10,
+        "expected": {
+          "at": 10,
+          "inputs": [
+            {
+              "output": false,
+              "state": {
+                "A": {
+                  "level": 2,
+                  "progress": 1,
+                  "streak": 1,
+                  "active": 3,
+                  "serial": 3,
+                  "deadline": 13,
+                  "expired": 1
+                },
+                "B": {
+                  "level": 2,
+                  "progress": 1,
+                  "streak": 1,
+                  "active": 3,
+                  "serial": 3,
+                  "deadline": 13,
+                  "expired": 1
+                }
+              }
+            }
+          ],
+          "state": {
+            "A": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 3,
+              "serial": 3,
+              "deadline": 13,
+              "expired": 1
+            },
+            "B": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 3,
+              "serial": 3,
+              "deadline": 13,
+              "expired": 1
+            }
+          }
+        },
+        "actual": {
+          "at": 10,
+          "inputs": [
+            {
+              "output": true,
+              "state": {
+                "A": {
+                  "level": 2,
+                  "progress": 1,
+                  "streak": 1,
+                  "active": 0,
+                  "serial": 3,
+                  "deadline": 0,
+                  "expired": 1
+                },
+                "B": {
+                  "level": 2,
+                  "progress": 1,
+                  "streak": 1,
+                  "active": 3,
+                  "serial": 3,
+                  "deadline": 13,
+                  "expired": 1
+                }
+              }
+            }
+          ],
+          "state": {
+            "A": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 0,
+              "serial": 3,
+              "deadline": 0,
+              "expired": 1
+            },
+            "B": {
+              "level": 2,
+              "progress": 1,
+              "streak": 1,
+              "active": 3,
+              "serial": 3,
+              "deadline": 13,
+              "expired": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "variant": "cross-cancel",
+      "flowDetected": 19,
+      "tsDetected": 19,
+      "first": {
+        "case": 16,
+        "at": 2,
+        "expected": {
+          "at": 2,
+          "inputs": [
+            {
+              "output": true,
+              "state": {
+                "A": {
+                  "level": 2,
+                  "progress": 0,
+                  "streak": 0,
+                  "active": 0,
+                  "serial": 1,
+                  "deadline": 0,
+                  "expired": 0
+                },
+                "B": {
+                  "level": 2,
+                  "progress": 0,
+                  "streak": 0,
+                  "active": 1,
+                  "serial": 1,
+                  "deadline": 5,
+                  "expired": 0
+                }
+              }
+            }
+          ],
+          "state": {
+            "A": {
+              "level": 2,
+              "progress": 0,
+              "streak": 0,
+              "active": 0,
+              "serial": 1,
+              "deadline": 0,
+              "expired": 0
+            },
+            "B": {
+              "level": 2,
+              "progress": 0,
+              "streak": 0,
+              "active": 1,
+              "serial": 1,
+              "deadline": 5,
+              "expired": 0
+            }
+          }
+        },
+        "actual": {
+          "at": 2,
+          "inputs": [
+            {
+              "output": true,
+              "state": {
+                "A": {
+                  "level": 2,
+                  "progress": 0,
+                  "streak": 0,
+                  "active": 0,
+                  "serial": 1,
+                  "deadline": 0,
+                  "expired": 0
+                },
+                "B": {
+                  "level": 2,
+                  "progress": 0,
+                  "streak": 0,
+                  "active": 0,
+                  "serial": 1,
+                  "deadline": 0,
+                  "expired": 0
+                }
+              }
+            }
+          ],
+          "state": {
+            "A": {
+              "level": 2,
+              "progress": 0,
+              "streak": 0,
+              "active": 0,
+              "serial": 1,
+              "deadline": 0,
+              "expired": 0
+            },
+            "B": {
+              "level": 2,
+              "progress": 0,
+              "streak": 0,
+              "active": 0,
+              "serial": 1,
+              "deadline": 0,
+              "expired": 0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "policyChanges": [
+    {
+      "policy": {
+        "threshold": 3,
+        "timeout": 4
+      },
+      "changed": 12,
+      "unchanged": 52
+    },
+    {
+      "policy": {
+        "threshold": 2,
+        "timeout": 6
+      },
+      "changed": 64,
+      "unchanged": 0
+    }
+  ]
+}

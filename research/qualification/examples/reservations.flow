@@ -1,0 +1,7 @@
+// Simulated reservation: hold a resource, release one unit after 5 ms.
+signal balance = 0
+signal completed = 0
+event reserve(n)
+event audit()
+on reserve(n) { balance = balance + n after 5 ms { balance = balance - 1 completed = completed + 1 } }
+on audit() { print(balance) }

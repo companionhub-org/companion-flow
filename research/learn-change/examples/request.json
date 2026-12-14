@@ -1,0 +1,53 @@
+{
+  "sites": [
+    {
+      "target": {
+        "kind": "duration",
+        "path": [
+          "handlers",
+          0,
+          "body",
+          2,
+          "after"
+        ],
+        "expected": 2
+      },
+      "grammar": {
+        "kind": "duration",
+        "min": 1,
+        "max": 3
+      },
+      "maxAlternatives": 8
+    },
+    {
+      "target": {
+        "kind": "duration",
+        "path": [
+          "handlers",
+          1,
+          "body",
+          2,
+          "after"
+        ],
+        "expected": 2
+      },
+      "grammar": {
+        "kind": "duration",
+        "min": 1,
+        "max": 3
+      },
+      "maxAlternatives": 8
+    }
+  ],
+  "maxCandidates": 16,
+  "objectives": [
+    {
+      "id": "last",
+      "direction": "min",
+      "aggregate": "max",
+      "metric": {
+        "kind": "lastOutputTime"
+      }
+    }
+  ]
+}

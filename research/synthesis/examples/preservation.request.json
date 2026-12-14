@@ -1,0 +1,40 @@
+{
+  "requirement": "safe",
+  "target": {
+    "kind": "expression",
+    "path": [
+      "handlers",
+      0,
+      "body",
+      0,
+      "value"
+    ],
+    "expected": {
+      "op": "*",
+      "left": {
+        "ref": "n"
+      },
+      "right": {
+        "lit": 2
+      }
+    }
+  },
+  "maxCandidates": 8,
+  "preserve": [
+    {
+      "scope": "all",
+      "channel": "outputValues"
+    }
+  ],
+  "grammar": {
+    "kind": "expression",
+    "references": [
+      "n"
+    ],
+    "literals": [
+      0
+    ],
+    "operators": [],
+    "maxNodes": 1
+  }
+}

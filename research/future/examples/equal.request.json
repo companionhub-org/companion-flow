@@ -1,0 +1,23 @@
+{
+  "rules": [
+    "queue",
+    "effects",
+    "obligations",
+    "candidate-drained"
+  ],
+  "probes": [
+    {
+      "id": "late",
+      "stages": [
+        {
+          "until": 10,
+          "inputs": []
+        },
+        {
+          "until": 25,
+          "inputs": []
+        }
+      ]
+    }
+  ]
+}

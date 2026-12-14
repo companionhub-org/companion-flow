@@ -1,0 +1,89 @@
+{
+  "version": "flow-exploration-2-preview",
+  "baseline": "signal x=0 signal y=0 signal z=0 derive goal=x+x+x event set(v) on set(v){x=v y=v*4 z=v*5}",
+  "prefix": [
+    {
+      "until": 0,
+      "inputs": []
+    }
+  ],
+  "suffix": [
+    {
+      "until": 4,
+      "inputs": []
+    }
+  ],
+  "axes": [
+    {
+      "name": "work",
+      "stage": 0,
+      "choices": [
+        {
+          "label": "v0",
+          "inputs": []
+        },
+        {
+          "label": "v1",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                1
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v2",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                2
+              ],
+              "at": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observe": [
+    "y",
+    "z",
+    "goal"
+  ],
+  "requirements": [
+    {
+      "id": "tripleY",
+      "scope": "final",
+      "predicate": {
+        "op": "eq",
+        "left": {
+          "ref": "y"
+        },
+        "right": {
+          "ref": "goal"
+        }
+      }
+    },
+    {
+      "id": "tripleZ",
+      "scope": "final",
+      "predicate": {
+        "op": "eq",
+        "left": {
+          "ref": "z"
+        },
+        "right": {
+          "ref": "goal"
+        }
+      }
+    }
+  ],
+  "maxScenarios": 3,
+  "maxWitnesses": 1
+}

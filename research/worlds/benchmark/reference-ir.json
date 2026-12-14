@@ -1,0 +1,52 @@
+{
+  "format": "ir",
+  "program": {
+    "signals": {
+      "stock": 10
+    },
+    "derives": [
+      {
+        "name": "double",
+        "expr": {
+          "op": "*",
+          "left": {
+            "ref": "stock"
+          },
+          "right": {
+            "lit": 2
+          }
+        }
+      }
+    ],
+    "events": {
+      "adjust": [
+        "delta"
+      ]
+    },
+    "handlers": [
+      {
+        "event": "adjust",
+        "body": [
+          {
+            "set": "stock",
+            "value": {
+              "op": "+",
+              "left": {
+                "ref": "stock"
+              },
+              "right": {
+                "ref": "delta"
+              }
+            }
+          },
+          {
+            "print": {
+              "ref": "double"
+            }
+          }
+        ]
+      }
+    ],
+    "bootstrap": []
+  }
+}

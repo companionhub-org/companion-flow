@@ -1,0 +1,12 @@
+const stage=(until,inputs=[])=>({until,inputs});
+const inject=(name,args,at)=>({kind:'inject',name,args,at});
+const eq=(name,value)=>({op:'eq',left:{ref:name},right:{lit:value}});
+export const timer={version:'flow-exploration-2-preview',baseline:'signal x=0 event go(n) on go(n){x=n}',candidate:'signal x=0 event go(n) on go(n){x=n after 20 ms {x=0}}',prefix:[stage(0)],suffix:[stage(4)],axes:[{name:'work',stage:0,choices:[{label:'go',inputs:[inject('go',[2],1)]}]}],observe:['x'],requirements:[{id:'value',scope:'final',predicate:eq('x',2)}],maxScenarios:1,maxWitnesses:1};
+export const timerRequest={rules:['queue','effects','obligations','candidate-drained'],probes:[{id:'late',stages:[stage(10),stage(25)]}]};
+export const effects={...timer,baseline:'signal x=0 event go(n) event done(id,ok,v) on go(n){x=n request instrument(2) then done} on done(id,ok,v){x=v}',candidate:'signal x=0 event go(n) event done(id,ok,v) on go(n){x=n request instrument(2) then done} on done(id,ok,v){x=v*2}',capabilities:{instrument:'number'}};
+export const effectsRequest={rules:['queue','effects','obligations'],probes:[{id:'reply',stages:[stage(10,[{kind:'respond',id:1,ok:true,value:3,at:6}])]}]};
+export const service={...timer,baseline:'signal x=0 event go(n) on go(n){x=n print("request") after 4 ms {print("response")}}',candidate:'signal x=0 event go(n) on go(n){x=n print("request") after 6 ms {print("response")}}',requirements:[{id:'timely',scope:'response',from:0,through:4,within:4,trigger:'request',response:'response'}]};
+export const serviceRequest={rules:['queue','effects','obligations'],probes:[{id:'wait',stages:[stage(5),stage(8)]}]};
+export const repairInput={...timer,baseline:'signal x=0 signal amount=0 event go(n) on go(n){amount=n after 4 ms {x=0-amount print(x)}}',candidate:undefined,suffix:[stage(6)],axes:[{name:'arrival',stage:0,choices:[{label:'early',inputs:[inject('go',[2],1)]},{label:'late',inputs:[inject('go',[2],4)]}]}],observe:['x','amount'],requirements:[{id:'nonnegative',scope:'final',predicate:{op:'gte',left:{ref:'x'},right:{lit:0}}}],maxScenarios:2};
+delete repairInput.candidate;
+export const repairFutureRequest={rules:['queue'],probes:[{id:'wait',stages:[stage(10)]}]};

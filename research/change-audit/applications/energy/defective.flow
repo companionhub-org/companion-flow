@@ -1,0 +1,18 @@
+signal battery = 25
+signal served = 0
+signal deficit = 0
+signal samples = 0
+signal auditCount = 0
+derive depleted = battery < 4
+event act(n)
+event charge(n)
+event shed(n)
+on act(n) {
+ auditCount = auditCount + 2
+ served = served + if(battery < n, battery, n)
+ deficit = deficit + if(battery < n, n - battery, 0)
+ battery = if(battery < n, 0, battery - n)
+}
+on charge(n) { battery = if(40 < battery + n, 40, battery + n) }
+on shed(n) { deficit = if(deficit < n, 0, deficit - n) }
+every 4 ms { samples = samples + 1 battery = if(depleted, battery + 3, battery) print(battery) }

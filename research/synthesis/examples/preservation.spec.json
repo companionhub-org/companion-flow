@@ -1,0 +1,61 @@
+{
+  "version": "flow-exploration-2-preview",
+  "baseline": "signal x=10 signal charge=0 event spend(n) on spend(n){charge=n*2 x=x-charge print(charge)}",
+  "prefix": [
+    {
+      "until": 0,
+      "inputs": []
+    }
+  ],
+  "suffix": [
+    {
+      "until": 4,
+      "inputs": []
+    }
+  ],
+  "axes": [
+    {
+      "name": "work",
+      "stage": 0,
+      "choices": [
+        {
+          "label": "idle",
+          "inputs": []
+        },
+        {
+          "label": "work",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "spend",
+              "args": [
+                6
+              ],
+              "at": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observe": [
+    "x"
+  ],
+  "requirements": [
+    {
+      "id": "safe",
+      "scope": "final",
+      "predicate": {
+        "op": "gte",
+        "left": {
+          "ref": "x"
+        },
+        "right": {
+          "lit": 0
+        }
+      }
+    }
+  ],
+  "maxScenarios": 2,
+  "maxWitnesses": 1
+}

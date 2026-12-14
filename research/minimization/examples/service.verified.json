@@ -1,0 +1,22 @@
+{
+  "status": "verified",
+  "scope": "bound-deletion-search-consistency",
+  "target": {
+    "kind": "regression",
+    "requirement": "timely",
+    "reason": "response-deadline-missed"
+  },
+  "summary": {
+    "originalInputs": 2,
+    "retainedInputs": 1,
+    "removedInputs": 1,
+    "evaluations": 4,
+    "maxExecutions": 32,
+    "termination": "one-minimal",
+    "globalMinimumEstablished": false,
+    "unknownTrials": 0
+  },
+  "retained": [
+    "0:0"
+  ]
+}

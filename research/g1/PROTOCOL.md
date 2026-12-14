@@ -1,0 +1,14 @@
+# G1 pilot protocol (developer-authored, frozen before execution)
+
+Question: can one small educational model be represented with the same observable behavior in Flow text, typed TS construction of Flow IR, and a standalone JS discrete-event implementation? This is not a user study or a comparison with a mature simulator. No physical interpretation of units is claimed.
+
+Model: level=10, rate=2, scale=1. reserve=level*scale; low=level<8; ratio=100/level. Drain every 2 ms, refill +5 emitted at 4 ms (next microstep), marker at 8 ms, calibration request at 3 ms carrying level. Simulated successful response (scale=3) admitted after running through 3 ms, delivered at 4 ms. Refill handler stages a write and output; division by zero during final reconciliation rolls them back and faults. Equal timestamp work is ordered by (t, microstep, insertion sequence). Recurring timer reschedules at previous due time+2. No real effects. Host drives once to 3 and once to 10. In the fault case admit refill -7 at 9 before final drive. In the rate-change case use rate=1 with all other input unchanged. Initial queue order: periodic drain, refill timer, calibration timer, marker.
+
+Predeclared cases and expected end observations:
+- normal: level=5, reserve=15, low=true, ratio=20, ready at 10 ms; output includes calibration result and refill; one request with payload 8.
+- fault: level=7, reserve=21, low=true, ratio=100/7, E_DIV_ZERO at 9 ms; no refill output from fault; pending t=10 drain remains; one request with payload 8.
+- rate-change: level=10, reserve=30, low=false, ratio=10, ready at 10 ms; one request with payload 9.
+
+Compare every dispatched tag, kind, committed values and outputs, request payload/result delivery, error code and final pending queue tags. Compare exact JSON-roundtrip Replay on both Flow frontends. A standalone implementation has a different history format; compare projection, not byte equality. Check that a read-only viewer traversing a stored trace in arbitrary order does not mutate it. Test the known horizon-splitting counterexample separately; don't interpret a pass as a fix. All cases must match or report discrepancies. No post-hoc exclusions.
+
+Metrics: model-specific physical nonblank noncomment lines, separately infrastructure, build+run+export time over 100 warmed runs (median and p95), JSON history bytes. Timings only for this small workload, same process, no heap claim. Native baseline has only the scenario's required features and no general validation, resource governor, or generic replay. The builder is shared convenience infrastructure and must be counted separately. History sizes are not equivalent information. Code metrics do not establish developer productivity. Human study, mature-library comparison and independent replication remain required for strategic decision.

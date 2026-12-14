@@ -1,0 +1,17 @@
+{
+  "status": "verified",
+  "scope": "bound-finite-synthesis-consistency",
+  "summary": {
+    "termination": "no-acceptable-candidate-in-grammar",
+    "grammarSize": 2,
+    "originalExcluded": false,
+    "generated": 2,
+    "attempted": 2,
+    "untried": 0,
+    "domainSize": 2,
+    "searchComplete": true,
+    "unresolved": 0,
+    "selected": null,
+    "globalCorrectnessEstablished": false
+  }
+}

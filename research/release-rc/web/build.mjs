@@ -1,0 +1,13 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import {models,cases} from '../../change-audit/models.mjs';
+import {tasks,plan,scenarios} from '../tasks.mjs';
+const read=p=>readFileSync(new URL(p,import.meta.url),'utf8');
+const strip=s=>s.replace(/^(?:import |export \{).*\n/gm,'').replace(/^export /gm,'');
+const kernel=`const kernel=(()=>{${strip(read('../../g2/dist/kernel.js'))}\nreturn {Kernel,ArchiveAbort,FlowError,canonical};})();`;
+const parser=`const parser=(()=>{${strip(read('../../g2/dist/parser.js'))}\nreturn {parse};})();`;
+const session=`const api=(()=>{const {Kernel,ArchiveAbort,FlowError,canonical}=kernel;${strip(read('../../g2/dist/session.js'))}\nreturn {BatchSession,replayBatch};})();`;
+const worker=[kernel,parser,session,read('worker.js')].join('\n');
+const examples=[...tasks.map(t=>({id:t.id,title:t.title,source:t.source,plan:plan(t,scenarios[2])})),...models.map(m=>({id:'extended_'+m.id,title:'Extended: '+m.id,source:m.source,plan:cases(m)[0].plan}))];
+const lit=x=>JSON.stringify(x).replace(/</g,'\\u003c');
+const html=read('index.template.html').replace('/*CSS*/',()=>read('style.css')).replace('/*SCRIPT*/',()=>`const WORKER=${lit(worker)};const EXAMPLES=${lit(examples)};\n${read('app.js')}`);
+writeFileSync(new URL('index.html',import.meta.url),html);

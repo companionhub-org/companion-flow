@@ -1,0 +1,54 @@
+{
+  "sites": [
+    {
+      "target": {
+        "kind": "expression",
+        "path": [
+          "handlers",
+          0,
+          "body",
+          0,
+          "value",
+          "right"
+        ],
+        "expected": {
+          "lit": 1
+        }
+      },
+      "grammar": {
+        "kind": "expression",
+        "references": [],
+        "literals": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "operators": [],
+        "maxNodes": 1
+      },
+      "maxAlternatives": 8
+    }
+  ],
+  "maxCandidates": 16,
+  "objectives": [
+    {
+      "id": "cost",
+      "direction": "min",
+      "aggregate": "sum",
+      "metric": {
+        "kind": "final",
+        "name": "cost"
+      }
+    },
+    {
+      "id": "benefit",
+      "direction": "max",
+      "aggregate": "sum",
+      "metric": {
+        "kind": "final",
+        "name": "x"
+      }
+    }
+  ]
+}

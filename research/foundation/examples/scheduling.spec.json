@@ -1,0 +1,107 @@
+{
+  "version": "flow-exploration-2-preview",
+  "maxWitnesses": 3,
+  "baseline": "signal size=0 signal work=0 derive expected=size*2 event job(v) on job(v){size=v work=v*4 print(\"request\") after 4 ms {print(\"response\")}}",
+  "prefix": [
+    {
+      "until": 0,
+      "inputs": []
+    }
+  ],
+  "suffix": [
+    {
+      "until": 10,
+      "inputs": []
+    }
+  ],
+  "axes": [
+    {
+      "name": "job",
+      "stage": 0,
+      "choices": [
+        {
+          "label": "c0",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "job",
+              "args": [
+                1
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "c1",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "job",
+              "args": [
+                3
+              ],
+              "at": 2
+            }
+          ]
+        },
+        {
+          "label": "c2",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "job",
+              "args": [
+                5
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "c3",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "job",
+              "args": [
+                7
+              ],
+              "at": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observe": [
+    "size",
+    "work",
+    "expected"
+  ],
+  "requirements": [
+    {
+      "id": "amount",
+      "scope": "final",
+      "predicate": {
+        "op": "eq",
+        "left": {
+          "ref": "work"
+        },
+        "right": {
+          "ref": "expected"
+        }
+      }
+    },
+    {
+      "id": "timely",
+      "scope": "response",
+      "from": 0,
+      "through": 4,
+      "within": 3,
+      "trigger": "request",
+      "response": "response"
+    }
+  ],
+  "maxScenarios": 4
+}

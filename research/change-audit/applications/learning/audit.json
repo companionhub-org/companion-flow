@@ -1,0 +1,461 @@
+{
+  "baseline": "signal mastery = 10\nsignal attempts = 0\nsignal passed = 0\nsignal reviews = 0\nsignal auditCount = 0\nderive ready = 49 < mastery\nevent act(n)\nevent practice(n)\nevent revise(n)\non act(n) {\n auditCount = auditCount + 1\n attempts = attempts + 1\n passed = passed + if(5 < n, 1, 0)\n mastery = if(100 < mastery + n, 100, mastery + n)\n after 7 ms { reviews = reviews + if(ready, 1, 2) print(reviews) }\n}\non practice(n) { mastery = if(100 < mastery + n, 100, mastery + n) }\non revise(n) { mastery = if(mastery < n, 0, mastery - n) }\n",
+  "candidate": "signal mastery = 10\nsignal attempts = 0\nsignal passed = 0\nsignal reviews = 0\nsignal auditCount = 0\nderive ready = 49 < mastery\nevent act(n)\nevent practice(n)\nevent revise(n)\non act(n) {\n auditCount = auditCount + 2\n attempts = attempts + 1\n passed = passed + if(5 < n, 1, 0)\n mastery = if(100 < mastery + n, 100, mastery + n)\n after 7 ms { reviews = reviews + if(ready, 1, 3) print(reviews) }\n}\non practice(n) { mastery = if(100 < mastery + n, 100, mastery + n) }\non revise(n) { mastery = if(mastery < n, 0, mastery - n) }\n",
+  "observe": [
+    "mastery",
+    "attempts",
+    "passed",
+    "reviews"
+  ],
+  "prefix": [
+    {
+      "until": 4,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "act",
+          "args": [
+            6
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "act",
+          "args": [
+            8
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "practice",
+          "args": [
+            3
+          ],
+          "at": 3
+        },
+        {
+          "kind": "inject",
+          "name": "act",
+          "args": [
+            7
+          ],
+          "at": 4
+        }
+      ]
+    },
+    {
+      "until": 8,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "act",
+          "args": [
+            3
+          ],
+          "at": 5
+        },
+        {
+          "kind": "inject",
+          "name": "revise",
+          "args": [
+            2
+          ],
+          "at": 6
+        },
+        {
+          "kind": "inject",
+          "name": "act",
+          "args": [
+            9
+          ],
+          "at": 7
+        },
+        {
+          "kind": "inject",
+          "name": "act",
+          "args": [
+            4
+          ],
+          "at": 8
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "case0",
+      "plan": [
+        {
+          "until": 12,
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "act",
+              "args": [
+                1
+              ],
+              "at": 9
+            },
+            {
+              "kind": "inject",
+              "name": "practice",
+              "args": [
+                0
+              ],
+              "at": 10
+            },
+            {
+              "kind": "inject",
+              "name": "act",
+              "args": [
+                10
+              ],
+              "at": 11
+            }
+          ]
+        },
+        {
+          "until": 16,
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "revise",
+              "args": [
+                0
+              ],
+              "at": 13
+            },
+            {
+              "kind": "inject",
+              "name": "act",
+              "args": [
+                2
+              ],
+              "at": 15
+            }
+          ]
+        },
+        {
+          "until": 30,
+          "inputs": []
+        }
+      ],
+      "expect": {
+        "auditCount": 18
+      }
+    },
+    {
+      "id": "case1",
+      "plan": [
+        {
+          "until": 12,
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "act",
+              "args": [
+                2
+              ],
+              "at": 9
+            },
+            {
+              "kind": "inject",
+              "name": "practice",
+              "args": [
+                2
+              ],
+              "at": 10
+            },
+            {
+              "kind": "inject",
+              "name": "act",
+              "args": [
+                9
+              ],
+              "at": 11
+            }
+          ]
+        },
+        {
+          "until": 16,
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "revise",
+              "args": [
+                1
+              ],
+              "at": 13
+            },
+            {
+              "kind": "inject",
+              "name": "act",
+              "args": [
+                3
+              ],
+              "at": 15
+            }
+          ]
+        },
+        {
+          "until": 30,
+          "inputs": []
+        }
+      ],
+      "expect": {
+        "auditCount": 18
+      }
+    },
+    {
+      "id": "case2",
+      "plan": [
+        {
+          "until": 12,
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "act",
+              "args": [
+                3
+              ],
+              "at": 9
+            },
+            {
+              "kind": "inject",
+              "name": "practice",
+              "args": [
+                4
+              ],
+              "at": 10
+            },
+            {
+              "kind": "inject",
+              "name": "act",
+              "args": [
+                8
+              ],
+              "at": 11
+            }
+          ]
+        },
+        {
+          "until": 16,
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "revise",
+              "args": [
+                2
+              ],
+              "at": 13
+            },
+            {
+              "kind": "inject",
+              "name": "act",
+              "args": [
+                4
+              ],
+              "at": 15
+            }
+          ]
+        },
+        {
+          "until": 30,
+          "inputs": []
+        }
+      ],
+      "expect": {
+        "auditCount": 18
+      }
+    },
+    {
+      "id": "case3",
+      "plan": [
+        {
+          "until": 12,
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "act",
+              "args": [
+                4
+              ],
+              "at": 9
+            },
+            {
+              "kind": "inject",
+              "name": "practice",
+              "args": [
+                6
+              ],
+              "at": 10
+            },
+            {
+              "kind": "inject",
+              "name": "act",
+              "args": [
+                7
+              ],
+              "at": 11
+            }
+          ]
+        },
+        {
+          "until": 16,
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "revise",
+              "args": [
+                3
+              ],
+              "at": 13
+            },
+            {
+              "kind": "inject",
+              "name": "act",
+              "args": [
+                5
+              ],
+              "at": 15
+            }
+          ]
+        },
+        {
+          "until": 30,
+          "inputs": []
+        }
+      ],
+      "expect": {
+        "auditCount": 18
+      }
+    },
+    {
+      "id": "case4",
+      "plan": [
+        {
+          "until": 12,
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "act",
+              "args": [
+                5
+              ],
+              "at": 9
+            },
+            {
+              "kind": "inject",
+              "name": "practice",
+              "args": [
+                8
+              ],
+              "at": 10
+            },
+            {
+              "kind": "inject",
+              "name": "act",
+              "args": [
+                6
+              ],
+              "at": 11
+            }
+          ]
+        },
+        {
+          "until": 16,
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "revise",
+              "args": [
+                4
+              ],
+              "at": 13
+            },
+            {
+              "kind": "inject",
+              "name": "act",
+              "args": [
+                6
+              ],
+              "at": 15
+            }
+          ]
+        },
+        {
+          "until": 30,
+          "inputs": []
+        }
+      ],
+      "expect": {
+        "auditCount": 18
+      }
+    },
+    {
+      "id": "case5",
+      "plan": [
+        {
+          "until": 12,
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "act",
+              "args": [
+                6
+              ],
+              "at": 9
+            },
+            {
+              "kind": "inject",
+              "name": "practice",
+              "args": [
+                10
+              ],
+              "at": 10
+            },
+            {
+              "kind": "inject",
+              "name": "act",
+              "args": [
+                5
+              ],
+              "at": 11
+            }
+          ]
+        },
+        {
+          "until": 16,
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "revise",
+              "args": [
+                5
+              ],
+              "at": 13
+            },
+            {
+              "kind": "inject",
+              "name": "act",
+              "args": [
+                7
+              ],
+              "at": 15
+            }
+          ]
+        },
+        {
+          "until": 30,
+          "inputs": []
+        }
+      ],
+      "expect": {
+        "auditCount": 18
+      }
+    }
+  ],
+  "maxTrials": 8
+}

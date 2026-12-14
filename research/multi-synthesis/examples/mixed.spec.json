@@ -1,0 +1,71 @@
+{
+  "version": "flow-exploration-2-preview",
+  "baseline": "signal x=0 signal y=0 event go(v) on go(v){x=v y=v*2 print(\"request\") after 4 ms {print(\"response\")}}",
+  "prefix": [
+    {
+      "until": 0,
+      "inputs": []
+    }
+  ],
+  "suffix": [
+    {
+      "until": 8,
+      "inputs": []
+    }
+  ],
+  "axes": [
+    {
+      "name": "work",
+      "stage": 0,
+      "choices": [
+        {
+          "label": "idle",
+          "inputs": []
+        },
+        {
+          "label": "work",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "go",
+              "args": [
+                3
+              ],
+              "at": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observe": [
+    "x",
+    "y"
+  ],
+  "requirements": [
+    {
+      "id": "value",
+      "scope": "final",
+      "predicate": {
+        "op": "eq",
+        "left": {
+          "ref": "x"
+        },
+        "right": {
+          "ref": "y"
+        }
+      }
+    },
+    {
+      "id": "deadline",
+      "scope": "response",
+      "from": 0,
+      "through": 4,
+      "within": 3,
+      "trigger": "request",
+      "response": "response"
+    }
+  ],
+  "maxScenarios": 2,
+  "maxWitnesses": 1
+}

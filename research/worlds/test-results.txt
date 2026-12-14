@@ -1,0 +1,124 @@
+TAP version 13
+# Subtest: three reservoir worlds with intentional violation and counterexample
+ok 1 - three reservoir worlds with intentional violation and counterexample
+  ---
+  duration_ms: 21.084491
+  type: 'test'
+  ...
+# Subtest: all prefix and world traces survive persisted exact replay; common prefix exact
+ok 2 - all prefix and world traces survive persisted exact replay; common prefix exact
+  ---
+  duration_ms: 14.941294
+  type: 'test'
+  ...
+# Subtest: slicing independent for whole experiment
+ok 3 - slicing independent for whole experiment
+  ---
+  duration_ms: 14.754093
+  type: 'test'
+  ...
+# Subtest: full state and counters inherited; no budget reset
+ok 4 - full state and counters inherited; no budget reset
+  ---
+  duration_ms: 2.803661
+  type: 'test'
+  ...
+# Subtest: already admitted future inputs survive branch
+ok 5 - already admitted future inputs survive branch
+  ---
+  duration_ms: 2.124892
+  type: 'test'
+  ...
+# Subtest: pending request before cut can receive different future simulated replies
+ok 6 - pending request before cut can receive different future simulated replies
+  ---
+  duration_ms: 4.426078
+  type: 'test'
+  ...
+# Subtest: already admitted reply cannot be replaced; old reply preserved
+ok 7 - already admitted reply cannot be replaced; old reply preserved
+  ---
+  duration_ms: 2.880757
+  type: 'test'
+  ...
+# Subtest: retroactive inputs, equal frontier and empty suffix rejected
+ok 8 - retroactive inputs, equal frontier and empty suffix rejected
+  ---
+  duration_ms: 1.653253
+  type: 'test'
+  ...
+# Subtest: tampered and non-completed prefixes rejected
+ok 9 - tampered and non-completed prefixes rejected
+  ---
+  duration_ms: 2.511863
+  type: 'test'
+  ...
+# Subtest: branch mutation and siblings isolated
+ok 10 - branch mutation and siblings isolated
+  ---
+  duration_ms: 1.628586
+  type: 'test'
+  ...
+# Subtest: incomplete world does not pass a final or commit requirement
+ok 11 - incomplete world does not pass a final or commit requirement
+  ---
+  duration_ms: 12.829702
+  type: 'test'
+  ...
+# Subtest: no checks never counts as verified success
+ok 12 - no checks never counts as verified success
+  ---
+  duration_ms: 7.597823
+  type: 'test'
+  ...
+# Subtest: all checks pass with completed checked worlds
+ok 13 - all checks pass with completed checked worlds
+  ---
+  duration_ms: 5.181183
+  type: 'test'
+  ...
+# Subtest: finite contract violation retained on later archive abort
+ok 14 - finite contract violation retained on later archive abort
+  ---
+  duration_ms: 2.307786
+  type: 'test'
+  ...
+# Subtest: invalid specs return structured errors
+ok 15 - invalid specs return structured errors
+  ---
+  duration_ms: 2.624412
+  type: 'test'
+  ...
+# Subtest: comparison detects actual record/action/state changes; identical worlds exact
+ok 16 - comparison detects actual record/action/state changes; identical worlds exact
+  ---
+  duration_ms: 6.840986
+  type: 'test'
+  ...
+# Subtest: special identifier observations and strict equality
+ok 17 - special identifier observations and strict equality
+  ---
+  duration_ms: 1.321105
+  type: 'test'
+  ...
+# Subtest: 40 generated branch schedules preserve prefix and slicing
+ok 18 - 40 generated branch schedules preserve prefix and slicing
+  ---
+  duration_ms: 688.890352
+  type: 'test'
+  ...
+# Subtest: experiment evidence verifies full checks, branch membership and traces
+ok 19 - experiment evidence verifies full checks, branch membership and traces
+  ---
+  duration_ms: 51.658348
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 923.581945

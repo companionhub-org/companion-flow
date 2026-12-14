@@ -1,0 +1,61 @@
+{
+  "requirement": "nonnegative",
+  "target": {
+    "kind": "expression",
+    "path": [
+      "handlers",
+      2,
+      "body",
+      0,
+      "value"
+    ],
+    "expected": {
+      "op": "-",
+      "left": {
+        "ref": "x"
+      },
+      "right": {
+        "op": "*",
+        "left": {
+          "ref": "factor"
+        },
+        "right": {
+          "ref": "n"
+        }
+      }
+    }
+  },
+  "alternatives": [
+    {
+      "id": "noop",
+      "replacement": {
+        "ref": "x"
+      }
+    },
+    {
+      "id": "unknown",
+      "replacement": {
+        "ref": "missing"
+      }
+    },
+    {
+      "id": "restore",
+      "replacement": {
+        "op": "-",
+        "left": {
+          "ref": "x"
+        },
+        "right": {
+          "ref": "n"
+        }
+      }
+    }
+  ],
+  "maxCandidates": 3,
+  "preserve": [
+    {
+      "scope": "all",
+      "channel": "outputs"
+    }
+  ]
+}

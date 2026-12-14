@@ -1,0 +1,50 @@
+{
+  "version": "flow-exploration-3-preview",
+  "baseline": "signal x=-1 after 10 ms { x=1 }",
+  "prefix": [
+    {
+      "until": 0,
+      "inputs": []
+    }
+  ],
+  "suffix": [
+    {
+      "until": 12,
+      "inputs": []
+    }
+  ],
+  "axes": [
+    {
+      "name": "case",
+      "stage": 0,
+      "choices": [
+        {
+          "label": "a",
+          "inputs": []
+        }
+      ]
+    }
+  ],
+  "observe": [
+    "x"
+  ],
+  "maxScenarios": 1,
+  "maxWitnesses": 1,
+  "requirements": [
+    {
+      "id": "safe",
+      "scope": "always_commits",
+      "from": 2,
+      "through": 12,
+      "predicate": {
+        "op": "gte",
+        "left": {
+          "ref": "x"
+        },
+        "right": {
+          "lit": 0
+        }
+      }
+    }
+  ]
+}

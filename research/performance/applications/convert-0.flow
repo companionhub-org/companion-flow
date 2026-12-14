@@ -1,0 +1,4 @@
+signal units = 1
+derive converted = units * 10
+event act(n)
+on act(n) { units = n print(converted) }

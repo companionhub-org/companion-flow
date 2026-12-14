@@ -1,0 +1,4 @@
+reservoir: PASS (run, full evidence verification, read-only history, evidence export, structured error)
+calibration: PASS (run, full evidence verification, read-only history, evidence export, structured error)
+faulted prefix: PASS (export, history, full evidence verification)
+Chromium 144.0.7559.96; page errors: 0

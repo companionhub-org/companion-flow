@@ -1,0 +1,18 @@
+signal waiting = 0
+signal completed = 0
+signal priority = 0
+signal credits = 10
+signal auditCount = 0
+derive busy = 4 < waiting
+event act(n)
+event topup(n)
+event promote(n)
+on act(n) {
+ auditCount = auditCount + 2
+ waiting = waiting + 1
+ priority = priority + if(5 < n, 1, 0)
+ credits = credits - if(0 < credits, 1, 0)
+ after 6 ms { waiting = waiting - 1 completed = completed + 1 print(completed) }
+}
+on topup(n) { credits = credits + n }
+on promote(n) { priority = priority + if(busy, n, 0) }

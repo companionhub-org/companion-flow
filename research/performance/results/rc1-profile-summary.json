@@ -1,0 +1,385 @@
+{
+  "sampleMicroseconds": 798056,
+  "selfSampleMicroseconds": [
+    {
+      "function": "walk",
+      "file": "kernel.js",
+      "microseconds": 255279
+    },
+    {
+      "function": "structuredClone",
+      "file": "js_transferable",
+      "microseconds": 211606
+    },
+    {
+      "function": "(garbage collector)",
+      "file": "",
+      "microseconds": 55226
+    },
+    {
+      "function": "encodeCanonical",
+      "file": "kernel.js",
+      "microseconds": 40263
+    },
+    {
+      "function": "prop",
+      "file": "kernel.js",
+      "microseconds": 31594
+    },
+    {
+      "function": "transaction",
+      "file": "kernel.js",
+      "microseconds": 22980
+    },
+    {
+      "function": "(program)",
+      "file": "",
+      "microseconds": 15724
+    },
+    {
+      "function": "structuredClone",
+      "file": "",
+      "microseconds": 13217
+    },
+    {
+      "function": "Kernel",
+      "file": "kernel.js",
+      "microseconds": 10842
+    },
+    {
+      "function": "BatchSession",
+      "file": "session.js",
+      "microseconds": 10072
+    },
+    {
+      "function": "parse",
+      "file": "parser.js",
+      "microseconds": 9729
+    },
+    {
+      "function": "flow",
+      "file": "benchmark.mjs",
+      "microseconds": 9614
+    },
+    {
+      "function": "inject",
+      "file": "kernel.js",
+      "microseconds": 5364
+    },
+    {
+      "function": "dispatch",
+      "file": "kernel.js",
+      "microseconds": 4762
+    },
+    {
+      "function": "",
+      "file": "kernel.js",
+      "microseconds": 4328
+    },
+    {
+      "function": "dict",
+      "file": "kernel.js",
+      "microseconds": 4298
+    },
+    {
+      "function": "exec",
+      "file": "kernel.js",
+      "microseconds": 3270
+    },
+    {
+      "function": "durationMilliseconds",
+      "file": "parser.js",
+      "microseconds": 3255
+    },
+    {
+      "function": "",
+      "file": "benchmark.mjs",
+      "microseconds": 3254
+    },
+    {
+      "function": "compileSourceTextModule",
+      "file": "utils",
+      "microseconds": 3249
+    },
+    {
+      "function": "own",
+      "file": "kernel.js",
+      "microseconds": 3244
+    },
+    {
+      "function": "compileForInternalLoader",
+      "file": "realm",
+      "microseconds": 3193
+    },
+    {
+      "function": "normalizeString",
+      "file": "node:path",
+      "microseconds": 2354
+    },
+    {
+      "function": "fields",
+      "file": "kernel.js",
+      "microseconds": 2240
+    },
+    {
+      "function": "refs",
+      "file": "kernel.js",
+      "microseconds": 2219
+    },
+    {
+      "function": "body",
+      "file": "kernel.js",
+      "microseconds": 2194
+    },
+    {
+      "function": "read",
+      "file": "kernel.js",
+      "microseconds": 2187
+    },
+    {
+      "function": "record",
+      "file": "kernel.js",
+      "microseconds": 2183
+    },
+    {
+      "function": "evalExpr",
+      "file": "kernel.js",
+      "microseconds": 2176
+    },
+    {
+      "function": "componentCanonical",
+      "file": "kernel.js",
+      "microseconds": 2176
+    },
+    {
+      "function": "validatePlan",
+      "file": "session.js",
+      "microseconds": 2170
+    },
+    {
+      "function": "trace",
+      "file": "session.js",
+      "microseconds": 2166
+    },
+    {
+      "function": "",
+      "file": "tasks.mjs",
+      "microseconds": 2160
+    },
+    {
+      "function": "id",
+      "file": "parser.js",
+      "microseconds": 2158
+    },
+    {
+      "function": "suite",
+      "file": "benchmark.mjs",
+      "microseconds": 2156
+    },
+    {
+      "function": "RegExp: ^\\s|^\\/\\/",
+      "file": "",
+      "microseconds": 2153
+    },
+    {
+      "function": "writeBuffer",
+      "file": "",
+      "microseconds": 1228
+    },
+    {
+      "function": "consoleCall",
+      "file": "",
+      "microseconds": 1174
+    },
+    {
+      "function": "getPackageScopeConfig",
+      "file": "",
+      "microseconds": 1133
+    },
+    {
+      "function": "expr",
+      "file": "kernel.js",
+      "microseconds": 1113
+    },
+    {
+      "function": "FlowError",
+      "file": "kernel.js",
+      "microseconds": 1101
+    },
+    {
+      "function": "name",
+      "file": "kernel.js",
+      "microseconds": 1097
+    },
+    {
+      "function": "after",
+      "file": "benchmark.mjs",
+      "microseconds": 1096
+    },
+    {
+      "function": "dispatchOne",
+      "file": "kernel.js",
+      "microseconds": 1094
+    },
+    {
+      "function": "admit",
+      "file": "kernel.js",
+      "microseconds": 1093
+    },
+    {
+      "function": "",
+      "file": "watchers",
+      "microseconds": 1092
+    },
+    {
+      "function": "asyncRunEntryPointWithESMLoader",
+      "file": "run_main",
+      "microseconds": 1091
+    },
+    {
+      "function": "evaluate",
+      "file": "",
+      "microseconds": 1091
+    },
+    {
+      "function": "ordinary",
+      "file": "benchmark.mjs",
+      "microseconds": 1090
+    },
+    {
+      "function": "",
+      "file": "duplexpair",
+      "microseconds": 1089
+    },
+    {
+      "function": "run",
+      "file": "module_job",
+      "microseconds": 1088
+    },
+    {
+      "function": "Socket",
+      "file": "node:net",
+      "microseconds": 1088
+    },
+    {
+      "function": "advance",
+      "file": "session.js",
+      "microseconds": 1088
+    },
+    {
+      "function": "plan",
+      "file": "tasks.mjs",
+      "microseconds": 1088
+    },
+    {
+      "function": "literal",
+      "file": "parser.js",
+      "microseconds": 1087
+    },
+    {
+      "function": "charge",
+      "file": "kernel.js",
+      "microseconds": 1086
+    },
+    {
+      "function": "validateProgram",
+      "file": "kernel.js",
+      "microseconds": 1086
+    },
+    {
+      "function": "keys",
+      "file": "session.js",
+      "microseconds": 1083
+    },
+    {
+      "function": "atomic",
+      "file": "kernel.js",
+      "microseconds": 1082
+    },
+    {
+      "function": "RegExp: \\s+|\\/\\/[^\\n]*|\"(?:[^\"\\\\\\n]|\\\\.)*\"|\\d+(?:\\.\\d+)?|[A-Za-z_][A-Za-z_0-9]*|==|&&|\\|\\||[=+*/<(){},;\\-]",
+      "file": "",
+      "microseconds": 1082
+    },
+    {
+      "function": "",
+      "file": "readable",
+      "microseconds": 1080
+    },
+    {
+      "function": "",
+      "file": "abort_controller",
+      "microseconds": 1079
+    },
+    {
+      "function": "#unit",
+      "file": "session.js",
+      "microseconds": 1079
+    },
+    {
+      "function": "validate",
+      "file": "kernel.js",
+      "microseconds": 1079
+    },
+    {
+      "function": "appendAction",
+      "file": "kernel.js",
+      "microseconds": 1078
+    },
+    {
+      "function": "",
+      "file": "node:net",
+      "microseconds": 1075
+    },
+    {
+      "function": "source",
+      "file": "tasks.mjs",
+      "microseconds": 1072
+    },
+    {
+      "function": "fileURLToPath",
+      "file": "url",
+      "microseconds": 1070
+    },
+    {
+      "function": "position",
+      "file": "session.js",
+      "microseconds": 1070
+    },
+    {
+      "function": "readFile",
+      "file": "promises",
+      "microseconds": 1069
+    },
+    {
+      "function": "initializeDeprecations",
+      "file": "pre_execution",
+      "microseconds": 1059
+    },
+    {
+      "function": "fstat",
+      "file": "",
+      "microseconds": 1056
+    },
+    {
+      "function": "replayBatch",
+      "file": "session.js",
+      "microseconds": 1056
+    },
+    {
+      "function": "stmt",
+      "file": "parser.js",
+      "microseconds": 1056
+    },
+    {
+      "function": "checkEvent",
+      "file": "kernel.js",
+      "microseconds": 964
+    },
+    {
+      "function": "(idle)",
+      "file": "",
+      "microseconds": 619
+    }
+  ]
+}

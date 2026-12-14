@@ -1,0 +1,3 @@
+signal x = 0
+event go(n)
+on go(n) { x = n; print("request"); after 1 ms { print("response"); }; }

@@ -1,0 +1,43 @@
+{
+  "sites": [
+    {
+      "target": {
+        "kind": "expression",
+        "path": [
+          "handlers",
+          0,
+          "body",
+          0,
+          "value",
+          "right"
+        ],
+        "expected": {
+          "lit": 1
+        }
+      },
+      "grammar": {
+        "kind": "expression",
+        "references": [],
+        "literals": [
+          1,
+          2
+        ],
+        "operators": [],
+        "maxNodes": 1
+      },
+      "maxAlternatives": 8
+    }
+  ],
+  "maxCandidates": 16,
+  "objectives": [
+    {
+      "id": "benefit",
+      "direction": "max",
+      "aggregate": "sum",
+      "metric": {
+        "kind": "final",
+        "name": "x"
+      }
+    }
+  ]
+}

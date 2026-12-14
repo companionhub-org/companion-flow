@@ -1,0 +1,2 @@
+#!/usr/bin/env node
+if(process.argv.length===2||['--help','-h','help'].includes(process.argv[2])){console.log('Companion Flow G2 / RC3\nUsage:\n  node bin/flow-g2.mjs run SOURCE PLAN [CONFIG] > trace.json\n  node bin/flow-g2.mjs replay TRACE\nExit: 0 completed/verified, 1 invalid input or replay, 2 terminal noncomplete execution. Trusted local files only.');}else if(process.argv[2]==='--version'){console.log('Companion Flow RC3 (tstm-batch-1-preview)');}else{await import('../research/qualification/cli.mjs')}

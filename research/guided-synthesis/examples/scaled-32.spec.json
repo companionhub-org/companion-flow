@@ -1,0 +1,452 @@
+{
+  "version": "flow-exploration-2-preview",
+  "baseline": "signal x=0 signal y=0 derive goal=x+x+x event set(v) on set(v){x=v y=v*4}",
+  "prefix": [
+    {
+      "until": 0,
+      "inputs": []
+    }
+  ],
+  "suffix": [
+    {
+      "until": 4,
+      "inputs": []
+    }
+  ],
+  "axes": [
+    {
+      "name": "work",
+      "stage": 0,
+      "choices": [
+        {
+          "label": "v0",
+          "inputs": []
+        },
+        {
+          "label": "v1",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                1
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v2",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                2
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v3",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                3
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v4",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                4
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v5",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                5
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v6",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                6
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v7",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                7
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v8",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                8
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v9",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                9
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v10",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                10
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v11",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                11
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v12",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                12
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v13",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                13
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v14",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                14
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v15",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                15
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v16",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                16
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v17",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                17
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v18",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                18
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v19",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                19
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v20",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                20
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v21",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                21
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v22",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                22
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v23",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                23
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v24",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                24
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v25",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                25
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v26",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                26
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v27",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                27
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v28",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                28
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v29",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                29
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v30",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                30
+              ],
+              "at": 1
+            }
+          ]
+        },
+        {
+          "label": "v31",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                31
+              ],
+              "at": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observe": [
+    "y",
+    "goal"
+  ],
+  "requirements": [
+    {
+      "id": "triple",
+      "scope": "final",
+      "predicate": {
+        "op": "eq",
+        "left": {
+          "ref": "y"
+        },
+        "right": {
+          "ref": "goal"
+        }
+      }
+    }
+  ],
+  "maxScenarios": 32,
+  "maxWitnesses": 1
+}

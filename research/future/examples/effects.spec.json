@@ -1,0 +1,61 @@
+{
+  "version": "flow-exploration-2-preview",
+  "baseline": "signal x=0 event go(n) event done(id,ok,v) on go(n){x=n request instrument(2) then done} on done(id,ok,v){x=v}",
+  "candidate": "signal x=0 event go(n) event done(id,ok,v) on go(n){x=n request instrument(2) then done} on done(id,ok,v){x=v*2}",
+  "prefix": [
+    {
+      "until": 0,
+      "inputs": []
+    }
+  ],
+  "suffix": [
+    {
+      "until": 4,
+      "inputs": []
+    }
+  ],
+  "axes": [
+    {
+      "name": "work",
+      "stage": 0,
+      "choices": [
+        {
+          "label": "go",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "go",
+              "args": [
+                2
+              ],
+              "at": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observe": [
+    "x"
+  ],
+  "requirements": [
+    {
+      "id": "value",
+      "scope": "final",
+      "predicate": {
+        "op": "eq",
+        "left": {
+          "ref": "x"
+        },
+        "right": {
+          "lit": 2
+        }
+      }
+    }
+  ],
+  "maxScenarios": 1,
+  "maxWitnesses": 1,
+  "capabilities": {
+    "instrument": "number"
+  }
+}

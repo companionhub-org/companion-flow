@@ -1,0 +1,6 @@
+{
+  "index": 3,
+  "target": "regression",
+  "requirement": "nonnegative",
+  "maxExecutions": 64
+}

@@ -1,0 +1,11 @@
+{
+  "version":"flow-exploration-2-preview",
+  "baseline":"signal doorOpen = true\nsignal moving = false\nevent depart()\non depart() { doorOpen = false moving = true after 2 ms { moving = false doorOpen = true } }",
+  "candidate":"signal doorOpen = true\nsignal moving = false\nevent depart()\non depart() { moving = true after 1 ms { doorOpen = false } after 2 ms { moving = false doorOpen = true } }",
+  "prefix":[{"until":1,"inputs":[]}],
+  "suffix":[{"until":8,"inputs":[]}],
+  "axes":[{"name":"departure","stage":0,"choices":[{"label":"idle","inputs":[]},{"label":"early","inputs":[{"kind":"inject","name":"depart","args":[],"at":2}]},{"label":"late","inputs":[{"kind":"inject","name":"depart","args":[],"at":4}]}]}],
+  "observe":["doorOpen","moving"],
+  "requirements":[{"id":"never_move_open","scope":"always","from":0,"through":8,"predicate":{"not":{"all":[{"op":"eq","left":{"ref":"doorOpen"},"right":{"lit":true}},{"op":"eq","left":{"ref":"moving"},"right":{"lit":true}}]}}}],
+  "maxScenarios":3,"maxWitnesses":2
+}

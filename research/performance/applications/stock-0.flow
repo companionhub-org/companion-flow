@@ -1,0 +1,3 @@
+signal stock = 20
+event act(n)
+on act(n) { stock = stock - n after 3 ms { stock = stock + 2 } }

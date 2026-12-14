@@ -1,0 +1,679 @@
+{
+  "id": 4,
+  "index": 1,
+  "source": "signal x = 0\nsignal y = 0\nsignal z = 0\nderive goal = x\nderive cost = (y * y)\nevent set(v)\non set(v) { x = v; y = (v * 4); z = v; }\n",
+  "before": {
+    "trace": {
+      "version": "tstm-batch-1-preview",
+      "program": {
+        "signals": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "derives": [
+          {
+            "name": "goal",
+            "expr": {
+              "ref": "x"
+            }
+          },
+          {
+            "name": "cost",
+            "expr": {
+              "op": "*",
+              "left": {
+                "ref": "y"
+              },
+              "right": {
+                "ref": "y"
+              }
+            }
+          }
+        ],
+        "events": {
+          "set": [
+            "v"
+          ]
+        },
+        "handlers": [
+          {
+            "event": "set",
+            "body": [
+              {
+                "set": "x",
+                "value": {
+                  "ref": "v"
+                }
+              },
+              {
+                "set": "y",
+                "value": {
+                  "op": "*",
+                  "left": {
+                    "ref": "v"
+                  },
+                  "right": {
+                    "lit": 4
+                  }
+                }
+              },
+              {
+                "set": "z",
+                "value": {
+                  "op": "*",
+                  "left": {
+                    "ref": "v"
+                  },
+                  "right": {
+                    "lit": 5
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "bootstrap": []
+      },
+      "limits": {
+        "fuel": 100000,
+        "perTransaction": 10000,
+        "queue": 1000,
+        "microstep": 1000,
+        "string": 4096,
+        "journal": 256,
+        "outputs": 1000,
+        "recordChars": 100000,
+        "historyChars": 1000000,
+        "programChars": 100000,
+        "stateChars": 100000,
+        "pendingEffects": 128,
+        "outputChars": 100000
+      },
+      "capabilities": {},
+      "records": [
+        {
+          "kind": "initialize",
+          "status": "commit",
+          "outputs": [],
+          "state": {
+            "memory": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "derived": {
+              "goal": 0,
+              "cost": 0
+            },
+            "queue": [],
+            "time": [
+              0,
+              0
+            ],
+            "next": 0,
+            "fuel": 99984,
+            "lifecycle": "ready"
+          }
+        },
+        {
+          "kind": "bootstrap",
+          "status": "commit",
+          "outputs": [],
+          "state": {
+            "memory": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "derived": {
+              "goal": 0,
+              "cost": 0
+            },
+            "queue": [],
+            "time": [
+              0,
+              0
+            ],
+            "next": 0,
+            "fuel": 99974,
+            "lifecycle": "ready"
+          }
+        },
+        {
+          "kind": "boundary",
+          "status": "accepted",
+          "action": {
+            "kind": "inject",
+            "name": "set",
+            "args": [
+              1
+            ],
+            "at": 1
+          },
+          "state": {
+            "memory": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "derived": {
+              "goal": 0,
+              "cost": 0
+            },
+            "queue": [
+              {
+                "kind": "event",
+                "name": "set",
+                "args": [
+                  1
+                ],
+                "key": [
+                  1,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "time": [
+              0,
+              0
+            ],
+            "next": 1,
+            "fuel": 99971,
+            "lifecycle": "ready"
+          }
+        },
+        {
+          "kind": "transition",
+          "status": "commit",
+          "item": {
+            "kind": "event",
+            "name": "set",
+            "args": [
+              1
+            ],
+            "key": [
+              1,
+              0,
+              0
+            ]
+          },
+          "outputs": [],
+          "state": {
+            "memory": {
+              "x": 1,
+              "y": 4,
+              "z": 5
+            },
+            "derived": {
+              "goal": 1,
+              "cost": 16
+            },
+            "queue": [],
+            "time": [
+              1,
+              0
+            ],
+            "next": 1,
+            "fuel": 99927,
+            "lifecycle": "ready"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "kind": "inject",
+          "name": "set",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "finalState": {
+        "memory": {
+          "x": 1,
+          "y": 4,
+          "z": 5
+        },
+        "derived": {
+          "goal": 1,
+          "cost": 16
+        },
+        "queue": [],
+        "time": [
+          1,
+          0
+        ],
+        "next": 1,
+        "fuel": 99927,
+        "lifecycle": "ready"
+      },
+      "plan": [
+        {
+          "until": 0,
+          "inputs": []
+        },
+        {
+          "until": 4,
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                1
+              ],
+              "at": 1
+            }
+          ]
+        }
+      ],
+      "position": {
+        "stage": 2,
+        "input": 0,
+        "frontier": 4,
+        "progress": 4,
+        "status": "complete",
+        "diagnostic": null
+      }
+    },
+    "summary": {
+      "executed": true,
+      "status": "complete",
+      "diagnostic": null,
+      "frontier": 4,
+      "final": {
+        "y": 4,
+        "z": 5,
+        "goal": 1,
+        "cost": 16
+      },
+      "queued": 0,
+      "pending": 0,
+      "checks": [
+        {
+          "id": "minimum",
+          "status": "pass",
+          "reason": "all-selected-observations-match",
+          "observed": 1,
+          "unknown": 0,
+          "counterexample": null
+        },
+        {
+          "id": "exact",
+          "status": "fail",
+          "reason": "observed-violation",
+          "observed": 1,
+          "unknown": 0,
+          "counterexample": {
+            "record": null,
+            "time": [
+              1,
+              0
+            ],
+            "values": {
+              "y": 4,
+              "z": 5,
+              "goal": 1,
+              "cost": 16
+            },
+            "queued": 0,
+            "pending": 0
+          }
+        }
+      ]
+    },
+    "projection": {
+      "barriers": [
+        {
+          "until": 0,
+          "values": {
+            "y": 0,
+            "z": 0,
+            "goal": 0,
+            "cost": 0
+          }
+        },
+        {
+          "until": 4,
+          "values": {
+            "y": 4,
+            "z": 5,
+            "goal": 1,
+            "cost": 16
+          }
+        }
+      ],
+      "outputs": [],
+      "requests": []
+    }
+  },
+  "after": {
+    "trace": {
+      "version": "tstm-batch-1-preview",
+      "program": {
+        "signals": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "derives": [
+          {
+            "name": "goal",
+            "expr": {
+              "ref": "x"
+            }
+          },
+          {
+            "name": "cost",
+            "expr": {
+              "op": "*",
+              "left": {
+                "ref": "y"
+              },
+              "right": {
+                "ref": "y"
+              }
+            }
+          }
+        ],
+        "events": {
+          "set": [
+            "v"
+          ]
+        },
+        "handlers": [
+          {
+            "event": "set",
+            "body": [
+              {
+                "set": "x",
+                "value": {
+                  "ref": "v"
+                }
+              },
+              {
+                "set": "y",
+                "value": {
+                  "op": "*",
+                  "left": {
+                    "ref": "v"
+                  },
+                  "right": {
+                    "lit": 4
+                  }
+                }
+              },
+              {
+                "set": "z",
+                "value": {
+                  "ref": "v"
+                }
+              }
+            ]
+          }
+        ],
+        "bootstrap": []
+      },
+      "limits": {
+        "fuel": 100000,
+        "perTransaction": 10000,
+        "queue": 1000,
+        "microstep": 1000,
+        "string": 4096,
+        "journal": 256,
+        "outputs": 1000,
+        "recordChars": 100000,
+        "historyChars": 1000000,
+        "programChars": 100000,
+        "stateChars": 100000,
+        "pendingEffects": 128,
+        "outputChars": 100000
+      },
+      "capabilities": {},
+      "records": [
+        {
+          "kind": "initialize",
+          "status": "commit",
+          "outputs": [],
+          "state": {
+            "memory": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "derived": {
+              "goal": 0,
+              "cost": 0
+            },
+            "queue": [],
+            "time": [
+              0,
+              0
+            ],
+            "next": 0,
+            "fuel": 99984,
+            "lifecycle": "ready"
+          }
+        },
+        {
+          "kind": "bootstrap",
+          "status": "commit",
+          "outputs": [],
+          "state": {
+            "memory": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "derived": {
+              "goal": 0,
+              "cost": 0
+            },
+            "queue": [],
+            "time": [
+              0,
+              0
+            ],
+            "next": 0,
+            "fuel": 99974,
+            "lifecycle": "ready"
+          }
+        },
+        {
+          "kind": "boundary",
+          "status": "accepted",
+          "action": {
+            "kind": "inject",
+            "name": "set",
+            "args": [
+              1
+            ],
+            "at": 1
+          },
+          "state": {
+            "memory": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "derived": {
+              "goal": 0,
+              "cost": 0
+            },
+            "queue": [
+              {
+                "kind": "event",
+                "name": "set",
+                "args": [
+                  1
+                ],
+                "key": [
+                  1,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "time": [
+              0,
+              0
+            ],
+            "next": 1,
+            "fuel": 99971,
+            "lifecycle": "ready"
+          }
+        },
+        {
+          "kind": "transition",
+          "status": "commit",
+          "item": {
+            "kind": "event",
+            "name": "set",
+            "args": [
+              1
+            ],
+            "key": [
+              1,
+              0,
+              0
+            ]
+          },
+          "outputs": [],
+          "state": {
+            "memory": {
+              "x": 1,
+              "y": 4,
+              "z": 1
+            },
+            "derived": {
+              "goal": 1,
+              "cost": 16
+            },
+            "queue": [],
+            "time": [
+              1,
+              0
+            ],
+            "next": 1,
+            "fuel": 99929,
+            "lifecycle": "ready"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "kind": "inject",
+          "name": "set",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "finalState": {
+        "memory": {
+          "x": 1,
+          "y": 4,
+          "z": 1
+        },
+        "derived": {
+          "goal": 1,
+          "cost": 16
+        },
+        "queue": [],
+        "time": [
+          1,
+          0
+        ],
+        "next": 1,
+        "fuel": 99929,
+        "lifecycle": "ready"
+      },
+      "plan": [
+        {
+          "until": 0,
+          "inputs": []
+        },
+        {
+          "until": 4,
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "set",
+              "args": [
+                1
+              ],
+              "at": 1
+            }
+          ]
+        }
+      ],
+      "position": {
+        "stage": 2,
+        "input": 0,
+        "frontier": 4,
+        "progress": 4,
+        "status": "complete",
+        "diagnostic": null
+      }
+    },
+    "summary": {
+      "executed": true,
+      "status": "complete",
+      "diagnostic": null,
+      "frontier": 4,
+      "final": {
+        "y": 4,
+        "z": 1,
+        "goal": 1,
+        "cost": 16
+      },
+      "queued": 0,
+      "pending": 0,
+      "checks": [
+        {
+          "id": "minimum",
+          "status": "pass",
+          "reason": "all-selected-observations-match",
+          "observed": 1,
+          "unknown": 0,
+          "counterexample": null
+        },
+        {
+          "id": "exact",
+          "status": "pass",
+          "reason": "all-selected-observations-match",
+          "observed": 1,
+          "unknown": 0,
+          "counterexample": null
+        }
+      ]
+    },
+    "projection": {
+      "barriers": [
+        {
+          "until": 0,
+          "values": {
+            "y": 0,
+            "z": 0,
+            "goal": 0,
+            "cost": 0
+          }
+        },
+        {
+          "until": 4,
+          "values": {
+            "y": 4,
+            "z": 1,
+            "goal": 1,
+            "cost": 16
+          }
+        }
+      ],
+      "outputs": [],
+      "requests": []
+    }
+  }
+}

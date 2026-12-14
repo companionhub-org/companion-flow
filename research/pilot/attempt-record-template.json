@@ -1,0 +1,18 @@
+{
+  "task": null,
+  "model_id": null,
+  "configuration": null,
+  "repeat": null,
+  "date_utc": null,
+  "prompt_sha256": null,
+  "generation_settings": null,
+  "raw_response": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cost": null,
+  "generation_ms": null,
+  "source_sha256": null,
+  "status": null,
+  "cause": null,
+  "repair_attempts": []
+}

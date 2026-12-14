@@ -1,0 +1,5 @@
+Source archive SHA256: 13f47b4ebb67478614cc7bb291c4793995bced418a42b853ec2c4f16e5c493cf
+Original files: 292
+Unchanged: 291
+Changed: companion-flow/research/exploration/engine.mjs
+Missing: 0

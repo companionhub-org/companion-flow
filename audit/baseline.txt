@@ -1,0 +1,144 @@
+
+> companion-flow-runtime-poc@0.0.1 test
+> npm run build && node --test tests/*.test.mjs
+
+
+> companion-flow-runtime-poc@0.0.1 build
+> tsc -p tsconfig.json
+
+TAP version 13
+# Subtest: C01 diamond consistent commit
+ok 1 - C01 diamond consistent commit
+  ---
+  duration_ms: 3.418079
+  type: 'test'
+  ...
+# Subtest: C02 read your writes
+ok 2 - C02 read your writes
+  ---
+  duration_ms: 1.286126
+  type: 'test'
+  ...
+# Subtest: C03 registration order
+ok 3 - C03 registration order
+  ---
+  duration_ms: 0.626934
+  type: 'test'
+  ...
+# Subtest: C04 whole event rollback; future queue preserved; fuel and sequence not refunded
+ok 4 - C04 whole event rollback; future queue preserved; fuel and sequence not refunded
+  ---
+  duration_ms: 1.226745
+  type: 'test'
+  ...
+# Subtest: C05 emitted event runs after commit
+ok 5 - C05 emitted event runs after commit
+  ---
+  duration_ms: 1.192804
+  type: 'test'
+  ...
+# Subtest: C06 same-time timers before nested event
+ok 6 - C06 same-time timers before nested event
+  ---
+  duration_ms: 1.24676
+  type: 'test'
+  ...
+# Subtest: C07 static cycle including inactive branch
+ok 7 - C07 static cycle including inactive branch
+  ---
+  duration_ms: 0.321779
+  type: 'test'
+  ...
+# Subtest: C09 zero time loop bounded
+ok 8 - C09 zero time loop bounded
+  ---
+  duration_ms: 0.652011
+  type: 'test'
+  ...
+# Subtest: C12 independent traces and replay
+ok 9 - C12 independent traces and replay
+  ---
+  duration_ms: 1.692311
+  type: 'test'
+  ...
+# Subtest: C13 altered transition, action or program rejected
+ok 10 - C13 altered transition, action or program rejected
+  ---
+  duration_ms: 2.075075
+  type: 'test'
+  ...
+# Subtest: C15 no early timer dispatch
+ok 11 - C15 no early timer dispatch
+  ---
+  duration_ms: 0.423221
+  type: 'test'
+  ...
+# Subtest: C16 invalid timer delay and period
+ok 12 - C16 invalid timer delay and period
+  ---
+  duration_ms: 0.367918
+  type: 'test'
+  ...
+# Subtest: C18 fixed repeat times
+ok 13 - C18 fixed repeat times
+  ---
+  duration_ms: 0.390655
+  type: 'test'
+  ...
+# Subtest: C19 conservative branch dependencies
+ok 14 - C19 conservative branch dependencies
+  ---
+  duration_ms: 0.53645
+  type: 'test'
+  ...
+# Subtest: C20 journal and output limit no partial commit (fault-record size deferred)
+ok 15 - C20 journal and output limit no partial commit (fault-record size deferred)
+  ---
+  duration_ms: 0.560773
+  type: 'test'
+  ...
+# Subtest: C21 same timestamp host admission increments microstep
+ok 16 - C21 same timestamp host admission increments microstep
+  ---
+  duration_ms: 0.255901
+  type: 'test'
+  ...
+# Subtest: C22 past input rejected without mutation
+ok 17 - C22 past input rejected without mutation
+  ---
+  duration_ms: 0.429906
+  type: 'test'
+  ...
+# Subtest: C23 idle advance
+ok 18 - C23 idle advance
+  ---
+  duration_ms: 0.179474
+  type: 'test'
+  ...
+# Subtest: seeded DAGs compare with full recomputation (100 cases)
+ok 19 - seeded DAGs compare with full recomputation (100 cases)
+  ---
+  duration_ms: 23.843167
+  type: 'test'
+  ...
+# Subtest: seeded schedules compare with sorted independent keys (50 cases)
+ok 20 - seeded schedules compare with sorted independent keys (50 cases)
+  ---
+  duration_ms: 263.461187
+  type: 'test'
+  ...
+# Subtest: strict values and independent returned snapshots
+ok 21 - strict values and independent returned snapshots
+  ---
+  duration_ms: 0.39753
+  type: 'test'
+  ...
+1..21
+# tests 21
+# suites 0
+# pass 21
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 405.461482

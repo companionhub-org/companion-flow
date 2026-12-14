@@ -1,0 +1,5 @@
+{
+  "source": "signal x=0 event done(id,ok,v) on done(id,ok,v){x=v print(x)} request mock(1) then done after 12 ms {print(x)}",
+  "plan": [{"until":4,"inputs":[]}],
+  "capabilities": {"mock":"number"}
+}

@@ -1,0 +1,3841 @@
+{
+  "protocol": "Q1",
+  "node": "v22.16.0",
+  "implementationAgreement": 294,
+  "sliceChecks": 21,
+  "forkChecks": 21,
+  "replayChecks": 21,
+  "summaries": [
+    {
+      "candidate": "identity",
+      "scenarios": 21,
+      "prefixDetected": 0,
+      "anyDetected": 0,
+      "extraDetected": 0,
+      "queueOnly": 0
+    },
+    {
+      "candidate": "commuted",
+      "scenarios": 21,
+      "prefixDetected": 0,
+      "anyDetected": 0,
+      "extraDetected": 0,
+      "queueOnly": 0
+    },
+    {
+      "candidate": "amount",
+      "scenarios": 21,
+      "prefixDetected": 20,
+      "anyDetected": 20,
+      "extraDetected": 0,
+      "queueOnly": 0
+    },
+    {
+      "candidate": "early",
+      "scenarios": 21,
+      "prefixDetected": 0,
+      "anyDetected": 0,
+      "extraDetected": 0,
+      "queueOnly": 20
+    },
+    {
+      "candidate": "late",
+      "scenarios": 21,
+      "prefixDetected": 0,
+      "anyDetected": 0,
+      "extraDetected": 0,
+      "queueOnly": 20
+    },
+    {
+      "candidate": "hidden",
+      "scenarios": 21,
+      "prefixDetected": 0,
+      "anyDetected": 20,
+      "extraDetected": 20,
+      "queueOnly": 0
+    },
+    {
+      "candidate": "audit",
+      "scenarios": 21,
+      "prefixDetected": 0,
+      "anyDetected": 14,
+      "extraDetected": 14,
+      "queueOnly": 0
+    }
+  ],
+  "rows": [
+    {
+      "candidate": "identity",
+      "scenario": 0,
+      "inputs": [],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 1,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 2,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 3,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 4,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 5,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 6,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 7,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 8,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 9,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 10,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 11,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 12,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 13,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 14,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 15,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 16,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 17,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 18,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 19,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "identity",
+      "scenario": 20,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 0,
+      "inputs": [],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 1,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 2,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 3,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 4,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 5,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 6,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 7,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 8,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 9,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 10,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 11,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 12,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 13,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 14,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 15,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 16,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 17,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 18,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 19,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "commuted",
+      "scenario": 20,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 0,
+      "inputs": [],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 1,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 2,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 3,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 4,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 5,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 6,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 7,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 8,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 9,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 10,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 11,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 12,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 13,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 14,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 15,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 16,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 17,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 18,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 19,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "amount",
+      "scenario": 20,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": true,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": true,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "early",
+      "scenario": 0,
+      "inputs": [],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "early",
+      "scenario": 1,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "early",
+      "scenario": 2,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "early",
+      "scenario": 3,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "early",
+      "scenario": 4,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "early",
+      "scenario": 5,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "early",
+      "scenario": 6,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "early",
+      "scenario": 7,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "early",
+      "scenario": 8,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "early",
+      "scenario": 9,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "early",
+      "scenario": 10,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "early",
+      "scenario": 11,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "early",
+      "scenario": 12,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "early",
+      "scenario": 13,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "early",
+      "scenario": 14,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "early",
+      "scenario": 15,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "early",
+      "scenario": 16,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "early",
+      "scenario": 17,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "early",
+      "scenario": 18,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "early",
+      "scenario": 19,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "early",
+      "scenario": 20,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 0,
+      "inputs": [],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "late",
+      "scenario": 1,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 2,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 3,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 4,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 5,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 6,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 7,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 8,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 9,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 10,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 11,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 12,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 13,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 14,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 15,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 16,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 17,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 18,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 19,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "late",
+      "scenario": 20,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 0,
+      "inputs": [],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 1,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 2,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 3,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 4,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 5,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 6,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 7,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 8,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 9,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 10,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 11,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 12,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 13,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 14,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 15,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 16,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 17,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 18,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 19,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "hidden",
+      "scenario": 20,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": true
+    },
+    {
+      "candidate": "audit",
+      "scenario": 0,
+      "inputs": [],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 1,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 2,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 3,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 4,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 5,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 6,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 7,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 8,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 9,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 10,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 11,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 12,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 13,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 14,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 15,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 16,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 17,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 18,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 1
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 19,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            1
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": true,
+      "joint": true,
+      "nativePrefix": false,
+      "nativeProbe": true,
+      "nativeQueue": false
+    },
+    {
+      "candidate": "audit",
+      "scenario": 20,
+      "inputs": [
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        },
+        {
+          "kind": "inject",
+          "name": "reserve",
+          "args": [
+            2
+          ],
+          "at": 2
+        }
+      ],
+      "prefixDiff": false,
+      "extendedDiff": false,
+      "joint": false,
+      "nativePrefix": false,
+      "nativeProbe": false,
+      "nativeQueue": false
+    }
+  ]
+}

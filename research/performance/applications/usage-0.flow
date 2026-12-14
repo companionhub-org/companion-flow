@@ -1,0 +1,3 @@
+signal usage = 0
+event act(n)
+on act(n) { usage = usage + n * 2 print(usage) }

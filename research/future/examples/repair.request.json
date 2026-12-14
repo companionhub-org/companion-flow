@@ -1,0 +1,16 @@
+{
+  "rules": [
+    "queue"
+  ],
+  "probes": [
+    {
+      "id": "wait",
+      "stages": [
+        {
+          "until": 10,
+          "inputs": []
+        }
+      ]
+    }
+  ]
+}

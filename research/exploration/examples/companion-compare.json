@@ -1,0 +1,137 @@
+{
+  "version": "flow-exploration-1-preview",
+  "baseline": "signal energy = 6\nsignal cost = 1\nevent move(n)\non move(n) { energy = energy - n print(energy) }\nevent charge(n)\non charge(n) { energy = energy + n print(energy) }\nevery 1 ms { energy = energy - cost }",
+  "candidate": "signal energy = 6\nsignal cost = 1\nevent move(n)\non move(n) { energy = energy - n print(energy) }\nevent charge(n)\non charge(n) { energy = energy + n / 4 print(energy) }\nevery 1 ms { energy = energy - cost }",
+  "prefix": [
+    {
+      "until": 1,
+      "inputs": []
+    }
+  ],
+  "suffix": [
+    {
+      "until": 2,
+      "inputs": []
+    },
+    {
+      "until": 4,
+      "inputs": []
+    }
+  ],
+  "axes": [
+    {
+      "name": "movement",
+      "stage": 0,
+      "choices": [
+        {
+          "label": "m0",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "move",
+              "args": [
+                0
+              ],
+              "at": 2
+            }
+          ]
+        },
+        {
+          "label": "m1",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "move",
+              "args": [
+                1
+              ],
+              "at": 2
+            }
+          ]
+        },
+        {
+          "label": "m2",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "move",
+              "args": [
+                2
+              ],
+              "at": 2
+            }
+          ]
+        },
+        {
+          "label": "m3",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "move",
+              "args": [
+                3
+              ],
+              "at": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "charging",
+      "stage": 1,
+      "choices": [
+        {
+          "label": "c0",
+          "inputs": []
+        },
+        {
+          "label": "c2",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "charge",
+              "args": [
+                2
+              ],
+              "at": 3
+            }
+          ]
+        },
+        {
+          "label": "c4",
+          "inputs": [
+            {
+              "kind": "inject",
+              "name": "charge",
+              "args": [
+                4
+              ],
+              "at": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observe": [
+    "energy"
+  ],
+  "requirements": [
+    {
+      "id": "energy_nonnegative",
+      "scope": "commits",
+      "predicate": {
+        "op": "gte",
+        "left": {
+          "ref": "energy"
+        },
+        "right": {
+          "lit": 0
+        }
+      }
+    }
+  ],
+  "maxScenarios": 12,
+  "maxWitnesses": 3
+}

@@ -1,0 +1,3 @@
+signal balance = 10
+event act(n)
+on act(n) { balance = balance + n print(balance) }

@@ -1,0 +1,112 @@
+{
+  "spec": {
+    "version": "flow-exploration-2-preview",
+    "baseline": "signal x=0 derive cost=x*x event go(n) on go(n){x=n*1 print(\"done\")}",
+    "prefix": [
+      {
+        "until": 0,
+        "inputs": []
+      }
+    ],
+    "suffix": [
+      {
+        "until": 4,
+        "inputs": []
+      }
+    ],
+    "axes": [
+      {
+        "name": "work",
+        "stage": 0,
+        "choices": [
+          {
+            "label": "n0",
+            "inputs": [
+              {
+                "kind": "inject",
+                "name": "go",
+                "args": [
+                  0
+                ],
+                "at": 1
+              }
+            ]
+          },
+          {
+            "label": "n1",
+            "inputs": [
+              {
+                "kind": "inject",
+                "name": "go",
+                "args": [
+                  1
+                ],
+                "at": 1
+              }
+            ]
+          },
+          {
+            "label": "n2",
+            "inputs": [
+              {
+                "kind": "inject",
+                "name": "go",
+                "args": [
+                  2
+                ],
+                "at": 1
+              }
+            ]
+          },
+          {
+            "label": "n3",
+            "inputs": [
+              {
+                "kind": "inject",
+                "name": "go",
+                "args": [
+                  3
+                ],
+                "at": 1
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "observe": [
+      "x",
+      "cost"
+    ],
+    "requirements": [
+      {
+        "id": "nonnegative",
+        "scope": "commits",
+        "predicate": {
+          "op": "gte",
+          "left": {
+            "ref": "x"
+          },
+          "right": {
+            "lit": 0
+          }
+        }
+      }
+    ],
+    "maxScenarios": 4,
+    "maxWitnesses": 1
+  },
+  "preserve": [
+    "outputs",
+    "requests"
+  ],
+  "future": {
+    "rules": [
+      "queue",
+      "effects",
+      "obligations",
+      "candidate-drained"
+    ],
+    "probes": []
+  }
+}

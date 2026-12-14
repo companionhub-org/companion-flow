@@ -1,0 +1,971 @@
+{
+  "version": "flow-evolution-search-1-preview",
+  "policyId": "aa678f2c4405664eb6b5f5f26b4d38eec3d620647351b545027984c3c8b2c9c5",
+  "parent": "3c7666443552f431635aff0e60af85f33d151c1ced7c80c5bb11e673dba6fbf2",
+  "request": {
+    "sites": [
+      {
+        "target": {
+          "kind": "expression",
+          "path": [
+            "handlers",
+            0,
+            "body",
+            0,
+            "value",
+            "right"
+          ],
+          "expected": {
+            "lit": 1
+          }
+        },
+        "grammar": {
+          "kind": "expression",
+          "references": [],
+          "literals": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "operators": [],
+          "maxNodes": 1
+        },
+        "maxAlternatives": 8
+      }
+    ],
+    "maxCandidates": 16,
+    "objectives": [
+      {
+        "id": "cost",
+        "direction": "min",
+        "aggregate": "sum",
+        "metric": {
+          "kind": "final",
+          "name": "cost"
+        }
+      },
+      {
+        "id": "benefit",
+        "direction": "max",
+        "aggregate": "sum",
+        "metric": {
+          "kind": "final",
+          "name": "x"
+        }
+      }
+    ]
+  },
+  "result": {
+    "version": "flow-evolution-search-1-preview",
+    "summary": {
+      "termination": "frontier-established-in-pool",
+      "domainSize": 4,
+      "poolSize": 3,
+      "poolCoversGrammar": true,
+      "attempted": 3,
+      "untried": 0,
+      "unresolved": 0,
+      "duplicates": 0,
+      "rejected": 0,
+      "ranked": 4,
+      "frontierEstablishedInPool": true,
+      "frontierEstablishedInDeclaredGrammar": true,
+      "globalCorrectnessEstablished": false
+    },
+    "objectives": [
+      {
+        "id": "cost",
+        "direction": "min",
+        "aggregate": "sum",
+        "metric": {
+          "kind": "final",
+          "name": "cost"
+        }
+      },
+      {
+        "id": "benefit",
+        "direction": "max",
+        "aggregate": "sum",
+        "metric": {
+          "kind": "final",
+          "name": "x"
+        }
+      }
+    ],
+    "pools": [
+      {
+        "target": {
+          "kind": "expression",
+          "path": [
+            "handlers",
+            0,
+            "body",
+            0,
+            "value",
+            "right"
+          ],
+          "expected": {
+            "lit": 1
+          }
+        },
+        "grammarSize": 3,
+        "alternatives": [
+          {
+            "lit": 0
+          },
+          {
+            "lit": 2
+          },
+          {
+            "lit": 3
+          }
+        ]
+      }
+    ],
+    "baseline": {
+      "id": 0,
+      "source": "signal x=0 derive cost=x*x event go(n) on go(n){x=n*1 print(\"done\")}",
+      "edits": [],
+      "values": [
+        14,
+        6
+      ]
+    },
+    "trials": [
+      {
+        "id": 1,
+        "edits": [
+          {
+            "site": 0,
+            "alternative": 0
+          }
+        ],
+        "outcome": "feasible-ranked",
+        "assessment": {
+          "status": "accepted-in-finite-domain",
+          "domainSize": 4,
+          "rows": [
+            {
+              "index": 0,
+              "baselinePass": true,
+              "candidatePass": true,
+              "preservationDifferences": [],
+              "triggerHistoryMatches": true,
+              "comparison": {
+                "status": "unchanged",
+                "differences": [],
+                "newViolations": [],
+                "resolvedViolations": [],
+                "newExecutionFailure": false,
+                "resolvedExecutionFailure": false
+              },
+              "baselineChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ],
+              "candidateChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ]
+            },
+            {
+              "index": 1,
+              "baselinePass": true,
+              "candidatePass": true,
+              "preservationDifferences": [],
+              "triggerHistoryMatches": true,
+              "comparison": {
+                "status": "changed",
+                "differences": [
+                  "barriers"
+                ],
+                "newViolations": [],
+                "resolvedViolations": [],
+                "newExecutionFailure": false,
+                "resolvedExecutionFailure": false
+              },
+              "baselineChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ],
+              "candidateChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "baselinePass": true,
+              "candidatePass": true,
+              "preservationDifferences": [],
+              "triggerHistoryMatches": true,
+              "comparison": {
+                "status": "changed",
+                "differences": [
+                  "barriers"
+                ],
+                "newViolations": [],
+                "resolvedViolations": [],
+                "newExecutionFailure": false,
+                "resolvedExecutionFailure": false
+              },
+              "baselineChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ],
+              "candidateChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "baselinePass": true,
+              "candidatePass": true,
+              "preservationDifferences": [],
+              "triggerHistoryMatches": true,
+              "comparison": {
+                "status": "changed",
+                "differences": [
+                  "barriers"
+                ],
+                "newViolations": [],
+                "resolvedViolations": [],
+                "newExecutionFailure": false,
+                "resolvedExecutionFailure": false
+              },
+              "baselineChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ],
+              "candidateChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ]
+            }
+          ],
+          "future": {
+            "summary": {
+              "domainSize": 4,
+              "visited": 4,
+              "unvisited": 0,
+              "passing": 4,
+              "failing": 0,
+              "inconclusive": 0,
+              "historyUnchanged": 1,
+              "hiddenDifferences": 0,
+              "verdict": "all-pass-in-finite-domain",
+              "globalEquivalenceEstablished": false
+            },
+            "rows": [
+              {
+                "index": 0,
+                "status": "pass",
+                "checks": [
+                  {
+                    "id": "candidate-requirements",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "queue",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "effects",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "obligations",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "candidate-drained",
+                    "status": "pass"
+                  }
+                ],
+                "probes": []
+              },
+              {
+                "index": 1,
+                "status": "pass",
+                "checks": [
+                  {
+                    "id": "candidate-requirements",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "queue",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "effects",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "obligations",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "candidate-drained",
+                    "status": "pass"
+                  }
+                ],
+                "probes": []
+              },
+              {
+                "index": 2,
+                "status": "pass",
+                "checks": [
+                  {
+                    "id": "candidate-requirements",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "queue",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "effects",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "obligations",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "candidate-drained",
+                    "status": "pass"
+                  }
+                ],
+                "probes": []
+              },
+              {
+                "index": 3,
+                "status": "pass",
+                "checks": [
+                  {
+                    "id": "candidate-requirements",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "queue",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "effects",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "obligations",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "candidate-drained",
+                    "status": "pass"
+                  }
+                ],
+                "probes": []
+              }
+            ],
+            "digest": "1375a6791056a8a907671ce3adec2e3ab363b8f3267b0a87cbc8903388660545"
+          },
+          "globalCorrectnessEstablished": false
+        },
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": 2,
+        "edits": [
+          {
+            "site": 0,
+            "alternative": 1
+          }
+        ],
+        "outcome": "feasible-ranked",
+        "assessment": {
+          "status": "accepted-in-finite-domain",
+          "domainSize": 4,
+          "rows": [
+            {
+              "index": 0,
+              "baselinePass": true,
+              "candidatePass": true,
+              "preservationDifferences": [],
+              "triggerHistoryMatches": true,
+              "comparison": {
+                "status": "unchanged",
+                "differences": [],
+                "newViolations": [],
+                "resolvedViolations": [],
+                "newExecutionFailure": false,
+                "resolvedExecutionFailure": false
+              },
+              "baselineChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ],
+              "candidateChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ]
+            },
+            {
+              "index": 1,
+              "baselinePass": true,
+              "candidatePass": true,
+              "preservationDifferences": [],
+              "triggerHistoryMatches": true,
+              "comparison": {
+                "status": "changed",
+                "differences": [
+                  "barriers"
+                ],
+                "newViolations": [],
+                "resolvedViolations": [],
+                "newExecutionFailure": false,
+                "resolvedExecutionFailure": false
+              },
+              "baselineChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ],
+              "candidateChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "baselinePass": true,
+              "candidatePass": true,
+              "preservationDifferences": [],
+              "triggerHistoryMatches": true,
+              "comparison": {
+                "status": "changed",
+                "differences": [
+                  "barriers"
+                ],
+                "newViolations": [],
+                "resolvedViolations": [],
+                "newExecutionFailure": false,
+                "resolvedExecutionFailure": false
+              },
+              "baselineChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ],
+              "candidateChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "baselinePass": true,
+              "candidatePass": true,
+              "preservationDifferences": [],
+              "triggerHistoryMatches": true,
+              "comparison": {
+                "status": "changed",
+                "differences": [
+                  "barriers"
+                ],
+                "newViolations": [],
+                "resolvedViolations": [],
+                "newExecutionFailure": false,
+                "resolvedExecutionFailure": false
+              },
+              "baselineChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ],
+              "candidateChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ]
+            }
+          ],
+          "future": {
+            "summary": {
+              "domainSize": 4,
+              "visited": 4,
+              "unvisited": 0,
+              "passing": 4,
+              "failing": 0,
+              "inconclusive": 0,
+              "historyUnchanged": 1,
+              "hiddenDifferences": 0,
+              "verdict": "all-pass-in-finite-domain",
+              "globalEquivalenceEstablished": false
+            },
+            "rows": [
+              {
+                "index": 0,
+                "status": "pass",
+                "checks": [
+                  {
+                    "id": "candidate-requirements",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "queue",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "effects",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "obligations",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "candidate-drained",
+                    "status": "pass"
+                  }
+                ],
+                "probes": []
+              },
+              {
+                "index": 1,
+                "status": "pass",
+                "checks": [
+                  {
+                    "id": "candidate-requirements",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "queue",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "effects",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "obligations",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "candidate-drained",
+                    "status": "pass"
+                  }
+                ],
+                "probes": []
+              },
+              {
+                "index": 2,
+                "status": "pass",
+                "checks": [
+                  {
+                    "id": "candidate-requirements",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "queue",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "effects",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "obligations",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "candidate-drained",
+                    "status": "pass"
+                  }
+                ],
+                "probes": []
+              },
+              {
+                "index": 3,
+                "status": "pass",
+                "checks": [
+                  {
+                    "id": "candidate-requirements",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "queue",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "effects",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "obligations",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "candidate-drained",
+                    "status": "pass"
+                  }
+                ],
+                "probes": []
+              }
+            ],
+            "digest": "1375a6791056a8a907671ce3adec2e3ab363b8f3267b0a87cbc8903388660545"
+          },
+          "globalCorrectnessEstablished": false
+        },
+        "values": [
+          56,
+          12
+        ]
+      },
+      {
+        "id": 3,
+        "edits": [
+          {
+            "site": 0,
+            "alternative": 2
+          }
+        ],
+        "outcome": "feasible-ranked",
+        "assessment": {
+          "status": "accepted-in-finite-domain",
+          "domainSize": 4,
+          "rows": [
+            {
+              "index": 0,
+              "baselinePass": true,
+              "candidatePass": true,
+              "preservationDifferences": [],
+              "triggerHistoryMatches": true,
+              "comparison": {
+                "status": "unchanged",
+                "differences": [],
+                "newViolations": [],
+                "resolvedViolations": [],
+                "newExecutionFailure": false,
+                "resolvedExecutionFailure": false
+              },
+              "baselineChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ],
+              "candidateChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ]
+            },
+            {
+              "index": 1,
+              "baselinePass": true,
+              "candidatePass": true,
+              "preservationDifferences": [],
+              "triggerHistoryMatches": true,
+              "comparison": {
+                "status": "changed",
+                "differences": [
+                  "barriers"
+                ],
+                "newViolations": [],
+                "resolvedViolations": [],
+                "newExecutionFailure": false,
+                "resolvedExecutionFailure": false
+              },
+              "baselineChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ],
+              "candidateChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "baselinePass": true,
+              "candidatePass": true,
+              "preservationDifferences": [],
+              "triggerHistoryMatches": true,
+              "comparison": {
+                "status": "changed",
+                "differences": [
+                  "barriers"
+                ],
+                "newViolations": [],
+                "resolvedViolations": [],
+                "newExecutionFailure": false,
+                "resolvedExecutionFailure": false
+              },
+              "baselineChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ],
+              "candidateChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "baselinePass": true,
+              "candidatePass": true,
+              "preservationDifferences": [],
+              "triggerHistoryMatches": true,
+              "comparison": {
+                "status": "changed",
+                "differences": [
+                  "barriers"
+                ],
+                "newViolations": [],
+                "resolvedViolations": [],
+                "newExecutionFailure": false,
+                "resolvedExecutionFailure": false
+              },
+              "baselineChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ],
+              "candidateChecks": [
+                {
+                  "id": "nonnegative",
+                  "status": "pass"
+                }
+              ]
+            }
+          ],
+          "future": {
+            "summary": {
+              "domainSize": 4,
+              "visited": 4,
+              "unvisited": 0,
+              "passing": 4,
+              "failing": 0,
+              "inconclusive": 0,
+              "historyUnchanged": 1,
+              "hiddenDifferences": 0,
+              "verdict": "all-pass-in-finite-domain",
+              "globalEquivalenceEstablished": false
+            },
+            "rows": [
+              {
+                "index": 0,
+                "status": "pass",
+                "checks": [
+                  {
+                    "id": "candidate-requirements",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "queue",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "effects",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "obligations",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "candidate-drained",
+                    "status": "pass"
+                  }
+                ],
+                "probes": []
+              },
+              {
+                "index": 1,
+                "status": "pass",
+                "checks": [
+                  {
+                    "id": "candidate-requirements",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "queue",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "effects",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "obligations",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "candidate-drained",
+                    "status": "pass"
+                  }
+                ],
+                "probes": []
+              },
+              {
+                "index": 2,
+                "status": "pass",
+                "checks": [
+                  {
+                    "id": "candidate-requirements",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "queue",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "effects",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "obligations",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "candidate-drained",
+                    "status": "pass"
+                  }
+                ],
+                "probes": []
+              },
+              {
+                "index": 3,
+                "status": "pass",
+                "checks": [
+                  {
+                    "id": "candidate-requirements",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "queue",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "effects",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "obligations",
+                    "status": "pass"
+                  },
+                  {
+                    "id": "candidate-drained",
+                    "status": "pass"
+                  }
+                ],
+                "probes": []
+              }
+            ],
+            "digest": "1375a6791056a8a907671ce3adec2e3ab363b8f3267b0a87cbc8903388660545"
+          },
+          "globalCorrectnessEstablished": false
+        },
+        "values": [
+          126,
+          18
+        ]
+      }
+    ],
+    "frontier": [
+      {
+        "id": 0,
+        "source": "signal x=0 derive cost=x*x event go(n) on go(n){x=n*1 print(\"done\")}",
+        "edits": [],
+        "values": [
+          14,
+          6
+        ]
+      },
+      {
+        "id": 1,
+        "source": "signal x = 0\nderive cost = (x * x)\nevent go(n)\non go(n) { x = (n * 0); print(\"done\"); }\n",
+        "edits": [
+          {
+            "site": 0,
+            "alternative": 0
+          }
+        ],
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": 2,
+        "source": "signal x = 0\nderive cost = (x * x)\nevent go(n)\non go(n) { x = (n * 2); print(\"done\"); }\n",
+        "edits": [
+          {
+            "site": 0,
+            "alternative": 1
+          }
+        ],
+        "values": [
+          56,
+          12
+        ]
+      },
+      {
+        "id": 3,
+        "source": "signal x = 0\nderive cost = (x * x)\nevent go(n)\non go(n) { x = (n * 3); print(\"done\"); }\n",
+        "edits": [
+          {
+            "site": 0,
+            "alternative": 2
+          }
+        ],
+        "values": [
+          126,
+          18
+        ]
+      }
+    ]
+  }
+}
